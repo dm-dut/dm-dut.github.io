@@ -1,0 +1,66 @@
+name: Update homepage data
+
+on:
+  push:
+    paths:
+      - "data/publications.json"
+      - "scripts/update_publication_citations.py"
+  workflow_dispatch:
+  schedule:
+    - cron: "30 22 * * 3,5"
+
+permissions:
+  contents: write
+
+jobs:
+  update-publication-citations:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Update publication citation counts
+        run: python scripts/update_publication_citations.py
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SCHOLAR_AUTHOR_ID: ${{ vars.SCHOLAR_AUTHOR_ID || 'vBSJplMAAAAJ' }}
+
+      - name: Commit publication citation updates
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update publication citation counts"
+          file_pattern: "data/publications.json"
+
+  update-scholar-profile:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Update Google Scholar profile stats
+        run: python scripts/update_scholar.py
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SCHOLAR_AUTHOR_ID: ${{ vars.SCHOLAR_AUTHOR_ID || 'vBSJplMAAAAJ' }}
+
+      - name: Commit Scholar profile stats
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update Google Scholar profile stats"
+          file_pattern: "data/scholar_stats.json"
