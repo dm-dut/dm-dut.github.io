@@ -23,6 +23,14 @@
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "于文玉",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "李卓琳",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "李卓琳"
+    ],
     "venue": "Chinese Journal of Management Science",
     "venue_en": "Chinese Journal of Management Science",
     "venue_zh": "中国管理科学",
@@ -43,15 +51,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 35,
+    "database_id": 31,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:p2g8aNsByqUC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:p2g8aNsByqUC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "异构偏好信息下考虑自信水平的多准则分类方法",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 32
   },
   {
     "type": "Journal Article",
@@ -74,12 +83,20 @@
     ],
     "authors_zh": [
       "Gao, Yuan",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Chen, Yu-wang",
       "Kadziński, Miłosz"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Gao, Yuan",
+    "first_author_cn": "Gao, Yuan",
+    "first_authors_en": [
+      "Gao, Yuan"
+    ],
+    "first_authors_zh": [
+      "Gao, Yuan"
+    ],
     "venue": "European Journal of Operational Research",
     "venue_en": "European Journal of Operational Research",
     "venue_zh": "European Journal of Operational Research",
@@ -93,7 +110,7 @@
       "EI",
       "FMS A",
       "ABS 4",
-      "2025 IF=7"
+      "2025 IF=7.0"
     ],
     "labels": [],
     "note": "",
@@ -103,15 +120,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 36,
+    "database_id": 32,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:OU6Ihb5iCvQC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:OU6Ihb5iCvQC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 33
   },
   {
     "type": "Journal Article",
@@ -132,11 +150,19 @@
     ],
     "authors_zh": [
       "Li, Zhuolin",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Kadziński, Miłosz"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "Computers & Operations Research",
     "venue_en": "Computers & Operations Research",
     "venue_zh": "Computers & Operations Research",
@@ -160,15 +186,73 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 37,
+    "database_id": 33,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:uWQEDVKXjbEC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:uWQEDVKXjbEC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Group compromise rankings with indirect preference information: Maximizing pairwise- and rank-based support",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 34
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2026",
+    "title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "title_en": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "title_zh": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "authors": [
+      "Jia, Zihang",
+      "Zhang, Zhen*"
+    ],
+    "authors_en": [
+      "Jia, Zihang",
+      "Zhang, Zhen*"
+    ],
+    "authors_zh": [
+      "Jia, Zihang",
+      "Zhang, Zhen*"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Jia, Zihang",
+    "first_author_cn": "Jia, Zihang",
+    "first_authors_en": [
+      "Jia, Zihang"
+    ],
+    "first_authors_zh": [
+      "Jia, Zihang"
+    ],
+    "venue": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
+    "venue_en": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
+    "venue_zh": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "link": "",
+    "indexes": [],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "16-18 October 2026",
+    "conference_address": "Chongqing, China",
+    "database_id": 34,
+    "google_scholar_citations": "",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
+    "google_scholar_cited_by_url": "",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "citation_source": "author_profile",
+    "source_row": 35
   },
   {
     "type": "Journal Article",
@@ -197,6 +281,14 @@
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "张震",
+    "first_author_en": "Liang, Qian",
+    "first_author_cn": "梁倩",
+    "first_authors_en": [
+      "Liang, Qian"
+    ],
+    "first_authors_zh": [
+      "梁倩"
+    ],
     "venue": "Chinese Journal of Management Science",
     "venue_en": "Chinese Journal of Management Science",
     "venue_zh": "中国管理科学",
@@ -217,15 +309,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 39,
+    "database_id": 35,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:CHSYGLWDkRkC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:CHSYGLWDkRkC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "考虑情境依赖决策行为的多准则决策偏好学习方法",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 36
   },
   {
     "type": "Journal Article",
@@ -247,10 +340,18 @@
     "authors_zh": [
       "Zhang, Zhen",
       "Xu, Ziyu",
-      "Yu, Wenyu"
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Annals of Operations Research",
     "venue_en": "Annals of Operations Research",
     "venue_zh": "Annals of Operations Research",
@@ -273,15 +374,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 40,
+    "database_id": 36,
     "google_scholar_citations": "6",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:nb7KW1ujOQ8C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:nb7KW1ujOQ8C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18318214796210161605",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Tourism demand forecasting with multi-source data: A hybrid model incorporating seasonal-trend decomposition",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 37
   },
   {
     "type": "Journal Article",
@@ -304,12 +406,20 @@
     ],
     "authors_zh": [
       "Liang, Qian",
-      "Yu, Wenyu",
+      "Yu, Wenyu*",
       "Zhang, Zhen",
       "Chiclana, Francisco"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Liang, Qian",
+    "first_author_cn": "Liang, Qian",
+    "first_authors_en": [
+      "Liang, Qian"
+    ],
+    "first_authors_zh": [
+      "Liang, Qian"
+    ],
     "venue": "European Journal of Operational Research",
     "venue_en": "European Journal of Operational Research",
     "venue_zh": "European Journal of Operational Research",
@@ -323,7 +433,7 @@
       "EI",
       "FMS A",
       "ABS 4",
-      "2025 IF=7"
+      "2025 IF=7.0"
     ],
     "labels": [],
     "note": "",
@@ -333,15 +443,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 41,
+    "database_id": 37,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:UxriW0iASnsC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:UxriW0iASnsC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Targeting the right person: An optimization-driven framework for persuader selection in social networks with opinion evolution",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 38
   },
   {
     "type": "Journal Article",
@@ -369,13 +480,21 @@
     "authors_zh": [
       "Liu, Yaya",
       "Li, Jiaming",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Wu, Jian",
       "Rodríguez, Rosa M",
       "Martínez, Luis"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Liu, Yaya",
+    "first_author_cn": "Liu, Yaya",
+    "first_authors_en": [
+      "Liu, Yaya"
+    ],
+    "first_authors_zh": [
+      "Liu, Yaya"
+    ],
     "venue": "Expert Systems with Applications",
     "venue_en": "Expert Systems with Applications",
     "venue_zh": "Expert Systems with Applications",
@@ -397,15 +516,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 42,
+    "database_id": 38,
     "google_scholar_citations": "8",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:dshw04ExmUIC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:dshw04ExmUIC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17626213635107590697",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Identification and management of non-cooperative behaviors in large-scale group decision-making: Review, taxonomy and challenges from an LLM perspective",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 39
   },
   {
     "type": "Journal Article",
@@ -424,10 +544,18 @@
     ],
     "authors_zh": [
       "Jin, Yuan",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Jin, Yuan",
+    "first_author_cn": "Jin, Yuan",
+    "first_authors_en": [
+      "Jin, Yuan"
+    ],
+    "first_authors_zh": [
+      "Jin, Yuan"
+    ],
     "venue": "Expert Systems with Applications",
     "venue_en": "Expert Systems with Applications",
     "venue_zh": "Expert Systems with Applications",
@@ -449,15 +577,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 43,
+    "database_id": 39,
     "google_scholar_citations": "2",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:KxtntwgDAa4C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:KxtntwgDAa4C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16706267626234916656",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "KRAM: Knowledge-driven robust training against label noise for medication recommendation",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 40
   },
   {
     "type": "Journal Article",
@@ -483,12 +612,20 @@
     "authors_zh": [
       "Zhang, Zhen",
       "Luo, Jize",
-      "Yu, Wenyu",
+      "Yu, Wenyu*",
       "Li, Zhuolin",
       "Chiclana, Francisco"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
@@ -512,15 +649,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 44,
+    "database_id": 40,
     "google_scholar_citations": "9",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:1sJd4Hv_s6UC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:1sJd4Hv_s6UC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7858813332657430550",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Integrating personalized individual semantics and consistency control to support consensus reaching in 2-rank group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 41
   },
   {
     "type": "Journal Article",
@@ -541,11 +679,19 @@
     ],
     "authors_zh": [
       "Gao, Yuan",
-      "Zhang, Zhen",
-      "Yu, Wenyu"
+      "Zhang, Zhen*",
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Zhang, Zhen; Yu, Wenyu",
     "corresponding_author_cn": "Zhang, Zhen; Yu, Wenyu",
+    "first_author_en": "Gao, Yuan",
+    "first_author_cn": "Gao, Yuan",
+    "first_authors_en": [
+      "Gao, Yuan"
+    ],
+    "first_authors_zh": [
+      "Gao, Yuan"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -567,63 +713,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 45,
+    "database_id": 41,
     "google_scholar_citations": "12",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:xtRiw3GOFMkC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:xtRiw3GOFMkC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10497490382733319518",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Preference learning for multi-criteria sorting with interacting criteria: A framework integrating threshold-based value-driven sorting procedure with attention network",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2026",
-    "title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "title_en": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "title_zh": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "authors": [
-      "Jia, Zihang",
-      "Zhang, Zhen*"
-    ],
-    "authors_en": [
-      "Jia, Zihang",
-      "Zhang, Zhen*"
-    ],
-    "authors_zh": [
-      "Jia, Zihang",
-      "Zhang, Zhen"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
-    "venue_en": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
-    "venue_zh": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "doi": "",
-    "link": "",
-    "indexes": [],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "16-18 October 2026",
-    "conference_address": "Chongqing, China",
-    "source_row": 38,
-    "google_scholar_citations": "",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
-    "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 42
   },
   {
     "type": "Journal Article",
@@ -644,11 +743,19 @@
     ],
     "authors_zh": [
       "Li, Zhuolin",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Pedrycz, Witold"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "European Journal of Operational Research",
     "venue_en": "European Journal of Operational Research",
     "venue_zh": "European Journal of Operational Research",
@@ -662,7 +769,7 @@
       "EI",
       "FMS A",
       "ABS 4",
-      "2025 IF=7"
+      "2025 IF=7.0"
     ],
     "labels": [],
     "note": "",
@@ -672,15 +779,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 46,
+    "database_id": 42,
     "google_scholar_citations": "33",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:yD5IFk8b50cC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:yD5IFk8b50cC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14956663437983944803",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "An incremental preference elicitation-based approach to learning potentially non-monotonic preferences in multi-criteria sorting",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 43
   },
   {
     "type": "Journal Article",
@@ -701,11 +809,19 @@
     ],
     "authors_zh": [
       "Li, Zhuolin",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Pedrycz, Witold"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "Omega",
     "venue_en": "Omega",
     "venue_zh": "Omega",
@@ -730,15 +846,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 47,
+    "database_id": 43,
     "google_scholar_citations": "25",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:D03iK_w7-QYC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:D03iK_w7-QYC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4855147358248197123",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Integrating machine learning models to learn potentially non-monotonic preferences for multi-criteria sorting from large-scale assignment examples",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 44
   },
   {
     "type": "Journal Article",
@@ -759,11 +876,19 @@
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu"
+      "Li, Zhuolin*",
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Li, Zhuolin; Yu, Wenyu",
     "corresponding_author_cn": "Li, Zhuolin; Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Computers & Operations Research",
     "venue_en": "Computers & Operations Research",
     "venue_zh": "Computers & Operations Research",
@@ -787,15 +912,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 48,
+    "database_id": 44,
     "google_scholar_citations": "16",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:f2IySw72cVMC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:f2IySw72cVMC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15724029725714693652",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Lexicographic optimization-based approaches to learning a representative model for multi-criteria sorting with non-monotonic criteria",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 45
   },
   {
     "type": "Journal Article",
@@ -814,10 +940,18 @@
     ],
     "authors_zh": [
       "Li, Zhuolin",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
@@ -841,15 +975,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 49,
+    "database_id": 45,
     "google_scholar_citations": "33",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:a0OBvERweLwC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:a0OBvERweLwC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11811417846335134327",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Modeling personalized individual semantics in multicriteria decision making with incomplete linguistic preference relations: A preference disaggregation perspective",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 46
   },
   {
     "type": "Journal Article",
@@ -870,11 +1005,19 @@
     ],
     "authors_zh": [
       "Jia, Zihang",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Pedrycz, Witold"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Jia, Zihang",
+    "first_author_cn": "Jia, Zihang",
+    "first_authors_en": [
+      "Jia, Zihang"
+    ],
+    "first_authors_zh": [
+      "Jia, Zihang"
+    ],
     "venue": "IEEE Transactions on Cybernetics",
     "venue_en": "IEEE Transactions on Cybernetics",
     "venue_zh": "IEEE Transactions on Cybernetics",
@@ -898,15 +1041,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 50,
+    "database_id": 46,
     "google_scholar_citations": "50",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:pqnbT2bcN3wC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:pqnbT2bcN3wC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4859540152466627277",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Generation of Granular-Balls for Clustering Based on the Principle of Justifiable Granularity",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 47
   },
   {
     "type": "Journal Article",
@@ -933,11 +1077,19 @@
       "Liu, Yaya",
       "Wang, Yue",
       "Rodríguez, Rosa M",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Martínez, Luis"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Liu, Yaya",
+    "first_author_cn": "Liu, Yaya",
+    "first_authors_en": [
+      "Liu, Yaya"
+    ],
+    "first_authors_zh": [
+      "Liu, Yaya"
+    ],
     "venue": "Information Sciences",
     "venue_en": "Information Sciences",
     "venue_zh": "Information Sciences",
@@ -950,7 +1102,7 @@
       "SCI",
       "EI",
       "FMS B",
-      "2025 IF=6"
+      "2025 IF=6.0"
     ],
     "labels": [],
     "note": "",
@@ -960,15 +1112,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 51,
+    "database_id": 47,
     "google_scholar_citations": "3",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:abG-DnoFyZgC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:abG-DnoFyZgC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9991073985469816254",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Automatic consensus models to balance consensus cost, consistency level and consensus degree with attitudinal trust mechanism",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 48
   },
   {
     "type": "Journal Article",
@@ -989,11 +1142,19 @@
     ],
     "authors_zh": [
       "Liang, Qian",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Su, Yingsheng"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Liang, Qian",
+    "first_author_cn": "Liang, Qian",
+    "first_authors_en": [
+      "Liang, Qian"
+    ],
+    "first_authors_zh": [
+      "Liang, Qian"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -1015,15 +1176,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 52,
-    "google_scholar_citations": "22",
+    "database_id": 48,
+    "google_scholar_citations": "21",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:bFI3QPDXJZMC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:bFI3QPDXJZMC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3396838084104887545",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Constructive preference elicitation for multi-criteria decision analysis using an estimate-then-select strategy",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 49
   },
   {
     "type": "Journal Article",
@@ -1055,7 +1217,7 @@
     "authors_zh": [
       "Cao, Mingshuo",
       "Gai, Tiantian",
-      "Wu, Jian",
+      "Wu, Jian*",
       "Chiclana, Francisco",
       "Zhang, Zhen",
       "Dong, Yucheng",
@@ -1064,6 +1226,14 @@
     ],
     "corresponding_author_en": "Wu, Jian",
     "corresponding_author_cn": "Wu, Jian",
+    "first_author_en": "Cao, Mingshuo",
+    "first_author_cn": "Cao, Mingshuo",
+    "first_authors_en": [
+      "Cao, Mingshuo"
+    ],
+    "first_authors_zh": [
+      "Cao, Mingshuo"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -1075,11 +1245,12 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=17.4",
+      "2025 IF=17.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1087,15 +1258,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 53,
-    "google_scholar_citations": "103",
+    "database_id": 49,
+    "google_scholar_citations": "101",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_xSYboBqXhAC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_xSYboBqXhAC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6554698071003470383",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Social network group decision making: Characterization, taxonomy, challenges and future directions from an AI and LLMs perspective",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 50
   },
   {
     "type": "Journal Article",
@@ -1117,10 +1289,18 @@
     "authors_zh": [
       "Chai, Shanglei",
       "Zhang, Zixuan",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Chai, Shanglei",
+    "first_author_cn": "Chai, Shanglei",
+    "first_authors_en": [
+      "Chai, Shanglei"
+    ],
+    "first_authors_zh": [
+      "Chai, Shanglei"
+    ],
     "venue": "Annals of Operations Research",
     "venue_en": "Annals of Operations Research",
     "venue_zh": "Annals of Operations Research",
@@ -1143,15 +1323,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 54,
+    "database_id": 50,
     "google_scholar_citations": "61",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:JV2RwH3_ST0C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:JV2RwH3_ST0C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10498048851820770025",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Carbon price prediction for China's ETS pilots using variational mode decomposition and optimized extreme learning machine",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 51
   },
   {
     "type": "Journal Article",
@@ -1179,10 +1360,18 @@
       "Chu, Wenjun",
       "Zhang, Zhen",
       "Li, Zhilong",
-      "Abedin, Mohammad Zoynul"
+      "Abedin, Mohammad Zoynul*"
     ],
     "corresponding_author_en": "Abedin, Mohammad Zoynul",
     "corresponding_author_cn": "Abedin, Mohammad Zoynul",
+    "first_author_en": "Chai, Shanglei",
+    "first_author_cn": "Chai, Shanglei",
+    "first_authors_en": [
+      "Chai, Shanglei"
+    ],
+    "first_authors_zh": [
+      "Chai, Shanglei"
+    ],
     "venue": "Annals of Operations Research",
     "venue_en": "Annals of Operations Research",
     "venue_zh": "Annals of Operations Research",
@@ -1195,10 +1384,11 @@
       "SCI",
       "FMS B",
       "ABS 3",
-      "2025 IF=4.1",
+      "2025 IF=4.1"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1206,15 +1396,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 55,
+    "database_id": 51,
     "google_scholar_citations": "163",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:blknAaTinKkC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:blknAaTinKkC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12082163830205466706",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Dynamic nonlinear connectedness between the green bonds, clean energy, and stock price: The impact of the COVID-19 pandemic",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 52
   },
   {
     "type": "Journal Article",
@@ -1236,10 +1427,18 @@
     "authors_zh": [
       "Yu, Gaofeng",
       "Zhang, Zhen",
-      "Wu, Jian"
+      "Wu, Jian*"
     ],
     "corresponding_author_en": "Wu, Jian",
     "corresponding_author_cn": "Wu, Jian",
+    "first_author_en": "Yu, Gaofeng",
+    "first_author_cn": "Yu, Gaofeng",
+    "first_authors_en": [
+      "Yu, Gaofeng"
+    ],
+    "first_authors_zh": [
+      "Yu, Gaofeng"
+    ],
     "venue": "Applied Intelligence",
     "venue_en": "Applied Intelligence",
     "venue_zh": "Applied Intelligence",
@@ -1261,15 +1460,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 56,
+    "database_id": 52,
     "google_scholar_citations": "1",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:P5F9QuxV20EC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:P5F9QuxV20EC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17040680072996483262",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A stability analysis for the online retailing cyber security situation piecewise variable weight rating method",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 53
   },
   {
     "type": "Monograph",
@@ -1295,6 +1495,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Springer Nature",
     "venue_en": "Springer Nature",
     "venue_zh": "Springer Nature",
@@ -1312,15 +1520,16 @@
     "address": "Singapore",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 57,
+    "database_id": 53,
     "google_scholar_citations": "11",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HoB7MX3m0LUC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HoB7MX3m0LUC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2149861765766021984,7844461162793212216",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty: Theories, Methods and Applications",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 54
   },
   {
     "type": "Journal Article",
@@ -1345,13 +1554,21 @@
     ],
     "authors_zh": [
       "Gai, Tiantian",
-      "Wu, Jian",
+      "Wu, Jian*",
       "Liang, Changyong",
       "Cao, Mingshuo",
       "Zhang, Zhen"
     ],
     "corresponding_author_en": "Wu, Jian",
     "corresponding_author_cn": "Wu, Jian",
+    "first_author_en": "Gai, Tiantian",
+    "first_author_cn": "Gai, Tiantian",
+    "first_authors_en": [
+      "Gai, Tiantian"
+    ],
+    "first_authors_zh": [
+      "Gai, Tiantian"
+    ],
     "venue": "Engineering Applications of Artificial Intelligence",
     "venue_en": "Engineering Applications of Artificial Intelligence",
     "venue_zh": "Engineering Applications of Artificial Intelligence",
@@ -1363,7 +1580,7 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=9"
+      "2025 IF=9.0"
     ],
     "labels": [],
     "note": "",
@@ -1373,15 +1590,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 58,
+    "database_id": 54,
     "google_scholar_citations": "62",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:M05iB0D1s5AC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:M05iB0D1s5AC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11816149206645442866",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A quality function deployment model by social network and group decision making: Application to product design of e-commerce platforms",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 55
   },
   {
     "type": "Journal Article",
@@ -1406,10 +1624,18 @@
       "Liang, Qian",
       "Luo, Chenyu",
       "Zhang, Zhen",
-      "Cheng, Dong"
+      "Cheng, Dong*"
     ],
     "corresponding_author_en": "Cheng, Dong",
     "corresponding_author_cn": "Cheng, Dong",
+    "first_author_en": "Liang, Qian",
+    "first_author_cn": "Liang, Qian",
+    "first_authors_en": [
+      "Liang, Qian"
+    ],
+    "first_authors_zh": [
+      "Liang, Qian"
+    ],
     "venue": "IEEE Transactions on Fuzzy Systems",
     "venue_en": "IEEE Transactions on Fuzzy Systems",
     "venue_zh": "IEEE Transactions on Fuzzy Systems",
@@ -1431,15 +1657,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 59,
+    "database_id": 55,
     "google_scholar_citations": "54",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ldfaerwXgEUC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ldfaerwXgEUC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3309345725267243940",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Mining maximum ordinal-cardinal consensus for large-scale group decision making with incomplete fuzzy preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 56
   },
   {
     "type": "Journal Article",
@@ -1461,10 +1688,18 @@
     "authors_zh": [
       "Li, Zhuolin",
       "Zhang, Zhen",
-      "Yu, Wenyu"
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "Journal of the Operational Research Society",
     "venue_en": "Journal of the Operational Research Society",
     "venue_zh": "Journal of the Operational Research Society",
@@ -1479,10 +1714,11 @@
       "EI",
       "FMS B",
       "ABS 3",
-      "2025 IF=2.6",
+      "2025 IF=2.6"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1490,15 +1726,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 60,
+    "database_id": 56,
     "google_scholar_citations": "95",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:70eg2SAEIzsC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:70eg2SAEIzsC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5530584121048737619",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching for ordinal classification-based group decision making with heterogeneous preference information",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 57
   },
   {
     "type": "Journal Article",
@@ -1517,10 +1754,18 @@
     ],
     "authors_zh": [
       "Li, Zhuolin",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "IEEE Transactions on Computational Social Systems",
     "venue_en": "IEEE Transactions on Computational Social Systems",
     "venue_zh": "IEEE Transactions on Computational Social Systems",
@@ -1532,10 +1777,11 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=4.6",
+      "2025 IF=4.6"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1543,15 +1789,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 61,
+    "database_id": 57,
     "google_scholar_citations": "89",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:35N4QoGY0k4C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:35N4QoGY0k4C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11811168757566776526",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Threshold-based value-driven method to support consensus reaching in multicriteria group sorting problems: A minimum adjustment perspective",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 58
   },
   {
     "type": "Journal Article",
@@ -1577,12 +1824,20 @@
     "authors_zh": [
       "Li, Peng",
       "Xu, Zhiwei",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Li, Zhuolin",
       "Wei, Cuiping"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Li, Peng",
+    "first_author_cn": "Li, Peng",
+    "first_authors_en": [
+      "Li, Peng"
+    ],
+    "first_authors_zh": [
+      "Li, Peng"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -1594,10 +1849,11 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=17.4",
+      "2025 IF=17.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1605,15 +1861,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 62,
-    "google_scholar_citations": "93",
+    "database_id": 58,
+    "google_scholar_citations": "92",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:2P1L_qKh6hAC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:2P1L_qKh6hAC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7880248039120947300",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching in multi-criteria social network group decision making: A stochastic multicriteria acceptability analysis-based method",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 59
   },
   {
     "type": "Journal Article",
@@ -1644,13 +1901,21 @@
       "Wu, Jian",
       "Zhang, Guangyin",
       "Xing, Yumei",
-      "Liu, Yujia",
+      "Liu, Yujia*",
       "Zhang, Zhen",
       "Dong, Yucheng",
       "Herrera-Viedma, Enrique"
     ],
     "corresponding_author_en": "Liu, Yujia",
     "corresponding_author_cn": "Liu, Yujia",
+    "first_author_en": "Wu, Jian",
+    "first_author_cn": "Wu, Jian",
+    "first_authors_en": [
+      "Wu, Jian"
+    ],
+    "first_authors_zh": [
+      "Wu, Jian"
+    ],
     "venue": "Applied Intelligence",
     "venue_en": "Applied Intelligence",
     "venue_zh": "Applied Intelligence",
@@ -1672,15 +1937,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 63,
+    "database_id": 59,
     "google_scholar_citations": "29",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:NaGl4SEjCO4C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:NaGl4SEjCO4C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12859421367650020932",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A sentiment analysis driven method based on public and personal preferences with correlated attributes to select online doctors",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 60
   },
   {
     "type": "Journal Article",
@@ -1711,10 +1977,18 @@
       "Cao, Mingshuo",
       "Zhang, Zhen",
       "Zhang, Hengjie",
-      "Wu, Jian"
+      "Wu, Jian*"
     ],
     "corresponding_author_en": "Wu, Jian",
     "corresponding_author_cn": "Wu, Jian",
+    "first_author_en": "Yang, Yiling",
+    "first_author_cn": "Yang, Yiling",
+    "first_authors_en": [
+      "Yang, Yiling"
+    ],
+    "first_authors_zh": [
+      "Yang, Yiling"
+    ],
     "venue": "Systems",
     "venue_en": "Systems",
     "venue_zh": "Systems",
@@ -1726,11 +2000,12 @@
     "indexes": [
       "SSCI",
       "EI",
-      "2025 IF=3.8",
+      "2025 IF=3.8"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1738,15 +2013,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 64,
+    "database_id": 60,
     "google_scholar_citations": "63",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:J_g5lzvAfSwC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:J_g5lzvAfSwC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4853487003125460037",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Application of group decision making in shipping industry 4.0: Bibliometric analysis, trends and future directions",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 61
   },
   {
     "type": "Journal Article",
@@ -1764,11 +2040,19 @@
       "Li, Zhuolin"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Li, Zhuolin"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Annals of Operations Research",
     "venue_en": "Annals of Operations Research",
     "venue_zh": "Annals of Operations Research",
@@ -1781,10 +2065,11 @@
       "SCI",
       "FMS B",
       "ABS 3",
-      "2025 IF=4.1",
+      "2025 IF=4.1"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1792,15 +2077,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 65,
+    "database_id": 61,
     "google_scholar_citations": "152",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:RGFaLdJalmkC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:RGFaLdJalmkC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1192270607859653258",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus-based TOPSIS-Sort-B for multi-criteria sorting in the context of group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 62
   },
   {
     "type": "Journal Article",
@@ -1834,10 +2120,18 @@
       "Zhang, Zhen",
       "Dong, Yucheng",
       "Herrera-Viedma, Enrique",
-      "Wu, Jian"
+      "Wu, Jian*"
     ],
     "corresponding_author_en": "Wu, Jian",
     "corresponding_author_cn": "Wu, Jian",
+    "first_author_en": "Gai, Tiantian",
+    "first_author_cn": "Gai, Tiantian",
+    "first_authors_en": [
+      "Gai, Tiantian"
+    ],
+    "first_authors_zh": [
+      "Gai, Tiantian"
+    ],
     "venue": "Group Decision and Negotiation",
     "venue_en": "Group Decision and Negotiation",
     "venue_zh": "Group Decision and Negotiation",
@@ -1849,11 +2143,12 @@
     "indexes": [
       "SSCI",
       "FMS B",
-      "2025 IF=2.8",
+      "2025 IF=2.8"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -1861,15 +2156,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 66,
+    "database_id": 62,
     "google_scholar_citations": "189",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:GnPB-g6toBAC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:GnPB-g6toBAC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9766487420422989026",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus-trust driven bidirectional feedback mechanism for improving consensus in social network large-group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 63
   },
   {
     "type": "Journal Article",
@@ -1892,6 +2188,14 @@
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "张震",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "张震",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "张震"
+    ],
     "venue": "Journal of Industrial Engineering and Engineering Management",
     "venue_en": "Journal of Industrial Engineering and Engineering Management",
     "venue_zh": "管理工程学报",
@@ -1912,15 +2216,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 67,
+    "database_id": 63,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:NMxIlDl6LWMC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:NMxIlDl6LWMC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "考虑个性化语义和一致性的群体决策共识模型",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 64
   },
   {
     "type": "Journal Article",
@@ -1944,7 +2249,7 @@
       "Guo, Yuqi"
     ],
     "authors_zh": [
-      "Chen, Youwei",
+      "Chen, Youwei*",
       "Zhao, Pengwei",
       "Zhang, Zhen",
       "Bai, Juncheng",
@@ -1952,6 +2257,14 @@
     ],
     "corresponding_author_en": "Chen, Youwei",
     "corresponding_author_cn": "Chen, Youwei",
+    "first_author_en": "Chen, Youwei",
+    "first_author_cn": "Chen, Youwei",
+    "first_authors_en": [
+      "Chen, Youwei"
+    ],
+    "first_authors_zh": [
+      "Chen, Youwei"
+    ],
     "venue": "International Journal of Computational Intelligence Systems",
     "venue_en": "International Journal of Computational Intelligence Systems",
     "venue_zh": "International Journal of Computational Intelligence Systems",
@@ -1963,7 +2276,7 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=4"
+      "2025 IF=4.0"
     ],
     "labels": [],
     "note": "",
@@ -1973,15 +2286,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 68,
+    "database_id": 64,
     "google_scholar_citations": "28",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ns9cj8rnVeAC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ns9cj8rnVeAC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14272540749383347553",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A stock price forecasting model integrating complementary ensemble empirical mode decomposition and independent component analysis",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 65
   },
   {
     "type": "Journal Article",
@@ -2008,11 +2322,19 @@
       "Chai, Shanglei",
       "Yang, Xiaoli",
       "Zhang, Zhen",
-      "Abedin, Mohammad Zoynul",
+      "Abedin, Mohammad Zoynul*",
       "Lucey, Brian"
     ],
     "corresponding_author_en": "Abedin, Mohammad Zoynul",
     "corresponding_author_cn": "Abedin, Mohammad Zoynul",
+    "first_author_en": "Chai, Shanglei",
+    "first_author_cn": "Chai, Shanglei",
+    "first_authors_en": [
+      "Chai, Shanglei"
+    ],
+    "first_authors_zh": [
+      "Chai, Shanglei"
+    ],
     "venue": "Research in International Business and Finance",
     "venue_en": "Research in International Business and Finance",
     "venue_zh": "Research in International Business and Finance",
@@ -2033,15 +2355,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 69,
+    "database_id": 65,
     "google_scholar_citations": "32",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:O3NaXMp0MMsC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:O3NaXMp0MMsC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17207587281153236321",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Regional imbalances of market efficiency in China's pilot emission trading schemes (ETS): A multifractal perspective",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 66
   },
   {
     "type": "Journal Article",
@@ -2065,11 +2388,19 @@
     "authors_zh": [
       "Tang, Lin",
       "Sun, Leilei",
-      "Guo, Chonghui",
+      "Guo, Chonghui*",
       "Zhang, Zhen"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Tang, Lin",
+    "first_author_cn": "Tang, Lin",
+    "first_authors_en": [
+      "Tang, Lin"
+    ],
+    "first_authors_zh": [
+      "Tang, Lin"
+    ],
     "venue": "Journal of Systems Engineering and Electronics",
     "venue_en": "Journal of Systems Engineering and Electronics",
     "venue_zh": "Journal of Systems Engineering and Electronics",
@@ -2091,15 +2422,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 70,
+    "database_id": 66,
     "google_scholar_citations": "17",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:k_IJM867U9cC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:k_IJM867U9cC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3592788409803879385",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Adaptive spectral affinity propagation clustering",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 67
   },
   {
     "type": "Journal Article",
@@ -2121,10 +2453,18 @@
     "authors_zh": [
       "Li, Zhuolin",
       "Zhang, Zhen",
-      "Yu, Wenyu"
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "Li, Zhuolin",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "Li, Zhuolin"
+    ],
     "venue": "Computers & Industrial Engineering",
     "venue_en": "Computers & Industrial Engineering",
     "venue_zh": "Computers & Industrial Engineering",
@@ -2137,10 +2477,11 @@
       "SCI",
       "EI",
       "FMS B",
-      "2025 IF=7.3",
+      "2025 IF=7.3"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2148,15 +2489,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 71,
+    "database_id": 67,
     "google_scholar_citations": "99",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:BqipwSGYUEgC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:BqipwSGYUEgC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12306384402349936680",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching with consistency control in group decision making with incomplete hesitant fuzzy linguistic preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 68
   },
   {
     "type": "Journal Article",
@@ -2182,12 +2524,20 @@
     "authors_zh": [
       "Liu, Yating",
       "Li, Yao",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Xu, Yi",
       "Dong, Yucheng"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Liu, Yating",
+    "first_author_cn": "Liu, Yating",
+    "first_authors_en": [
+      "Liu, Yating"
+    ],
+    "first_authors_zh": [
+      "Liu, Yating"
+    ],
     "venue": "Expert Systems with Applications",
     "venue_en": "Expert Systems with Applications",
     "venue_zh": "Expert Systems with Applications",
@@ -2209,15 +2559,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 72,
+    "database_id": 68,
     "google_scholar_citations": "34",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YFjsv_pBGBYC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YFjsv_pBGBYC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1968249163342373138",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Classification-based strategic weight manipulation in multiple attribute decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 69
   },
   {
     "type": "Journal Article",
@@ -2235,11 +2586,19 @@
       "Li, Zhuolin"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Li, Zhuolin"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
@@ -2253,11 +2612,12 @@
       "EI",
       "FMS B",
       "ABS 3",
-      "2025 IF=8.4",
+      "2025 IF=8.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2265,15 +2625,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 73,
+    "database_id": 69,
     "google_scholar_citations": "181",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hMod-77fHWUC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hMod-77fHWUC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11873108629222556932",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Personalized individual semantics-based consistency control and consensus reaching in linguistic group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 70
   },
   {
     "type": "Journal Article",
@@ -2292,10 +2653,18 @@
     ],
     "authors_zh": [
       "Gao, Yuan",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Gao, Yuan",
+    "first_author_cn": "Gao, Yuan",
+    "first_authors_en": [
+      "Gao, Yuan"
+    ],
+    "first_authors_zh": [
+      "Gao, Yuan"
+    ],
     "venue": "Journal of the Operational Research Society",
     "venue_en": "Journal of the Operational Research Society",
     "venue_zh": "Journal of the Operational Research Society",
@@ -2310,11 +2679,12 @@
       "EI",
       "FMS B",
       "ABS 3",
-      "2025 IF=2.6",
+      "2025 IF=2.6"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2322,15 +2692,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 74,
+    "database_id": 70,
     "google_scholar_citations": "166",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:M3NEmzRMIkIC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:M3NEmzRMIkIC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1130612972950234933",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching with non-cooperative behavior management for personalized individual semantics-based social network group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 71
   },
   {
     "type": "Journal Article",
@@ -2352,13 +2723,21 @@
       "Zhang, Zhen*"
     ],
     "authors_zh": [
-      "Dong, Qingxing",
+      "Dong, Qingxing*",
       "Sheng, Qi",
       "Martínez, Luis",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Dong, Qingxing; Zhang, Zhen",
     "corresponding_author_cn": "Dong, Qingxing; Zhang, Zhen",
+    "first_author_en": "Dong, Qingxing",
+    "first_author_cn": "Dong, Qingxing",
+    "first_authors_en": [
+      "Dong, Qingxing"
+    ],
+    "first_authors_zh": [
+      "Dong, Qingxing"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -2381,15 +2760,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 75,
+    "database_id": 71,
     "google_scholar_citations": "91",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:maZDTaKrznsC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:maZDTaKrznsC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10498677810612935206",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "An adaptive group decision making framework: Individual and local world opinion based opinion dynamics",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 72
   },
   {
     "type": "Journal Article",
@@ -2409,12 +2789,20 @@
       "Gao, Yuan"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Li, Zhuolin",
       "Gao, Yuan"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -2426,10 +2814,11 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=17.4",
+      "2025 IF=17.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2437,15 +2826,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 76,
+    "database_id": 72,
     "google_scholar_citations": "234",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:isC4tDSrTZIC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:isC4tDSrTZIC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16290649516562706707",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching for group decision making with multi-granular unbalanced linguistic information: A bounded confidence and minimum adjustment-based approach",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 73
   },
   {
     "type": "Journal Article",
@@ -2489,6 +2879,14 @@
     ],
     "corresponding_author_en": "Dong, Yucheng",
     "corresponding_author_cn": "董玉成",
+    "first_author_en": "Zhang, Hengjie",
+    "first_author_cn": "张恒杰",
+    "first_authors_en": [
+      "Zhang, Hengjie"
+    ],
+    "first_authors_zh": [
+      "张恒杰"
+    ],
     "venue": "Journal of University of Electronic Science and Technology of China (Social Sciences Edition)",
     "venue_en": "Journal of University of Electronic Science and Technology of China (Social Sciences Edition)",
     "venue_zh": "电子科技大学学报（社科版）",
@@ -2506,15 +2904,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 77,
+    "database_id": 73,
     "google_scholar_citations": "31",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:lSLTfruPkqcC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:lSLTfruPkqcC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14623022874477536556,3583522880524885069",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 0.935,
     "citation_matched_title": "Consensus in group decision making: Research progress and prospect",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 74
   },
   {
     "type": "Journal Article",
@@ -2540,12 +2939,20 @@
     "authors_zh": [
       "Tang, Lin",
       "Sun, Leilei",
-      "Guo, Chonghui",
+      "Guo, Chonghui*",
       "Zuo, Yuqian",
       "Zhang, Zhen"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Tang, Lin",
+    "first_author_cn": "Tang, Lin",
+    "first_authors_en": [
+      "Tang, Lin"
+    ],
+    "first_authors_zh": [
+      "Tang, Lin"
+    ],
     "venue": "Journal of Systems Science and Systems Engineering",
     "venue_en": "Journal of Systems Science and Systems Engineering",
     "venue_zh": "Journal of Systems Science and Systems Engineering",
@@ -2567,15 +2974,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 78,
+    "database_id": 74,
     "google_scholar_citations": "4",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:bEWYMUwI8FkC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:bEWYMUwI8FkC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9293327379002729660",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A simulation research towards better leverage of sales ranking",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 75
   },
   {
     "type": "Journal Article",
@@ -2600,10 +3008,18 @@
       "Zhang, Zhen",
       "Gao, Junliang",
       "Gao, Yuan",
-      "Yu, Wenyu"
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Expert Systems with Applications",
     "venue_en": "Expert Systems with Applications",
     "venue_zh": "Expert Systems with Applications",
@@ -2616,10 +3032,11 @@
       "SCI",
       "SSCI",
       "EI",
-      "2025 IF=9.4",
+      "2025 IF=9.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2627,15 +3044,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 80,
+    "database_id": 76,
     "google_scholar_citations": "173",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:r0BpntZqJG4C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:r0BpntZqJG4C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=384158409122409430",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Two-sided matching decision making with multi-granular hesitant fuzzy linguistic term sets and incomplete criteria weight information",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 77
   },
   {
     "type": "Journal Article",
@@ -2671,11 +3089,19 @@
       "Zhang, Hengjie",
       "Chao, Xiangrui",
       "Li, Cong-Cong",
-      "Dong, Yucheng",
+      "Dong, Yucheng*",
       "Herrera, Francisco"
     ],
     "corresponding_author_en": "Dong, Yucheng",
     "corresponding_author_cn": "Dong, Yucheng",
+    "first_author_en": "Wu, Yuzhu",
+    "first_author_cn": "Wu, Yuzhu",
+    "first_authors_en": [
+      "Wu, Yuzhu"
+    ],
+    "first_authors_zh": [
+      "Wu, Yuzhu"
+    ],
     "venue": "Information Fusion",
     "venue_en": "Information Fusion",
     "venue_zh": "Information Fusion",
@@ -2688,10 +3114,11 @@
       "SCI",
       "SSCI",
       "EI",
-      "2025 IF=17.4",
+      "2025 IF=17.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2699,15 +3126,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 81,
-    "google_scholar_citations": "214",
+    "database_id": 77,
+    "google_scholar_citations": "215",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:j3f4tGmQtD8C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:j3f4tGmQtD8C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5638761391199740274",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Distributed Linguistic Representations in Decision Making: Taxonomy, Key Elements and Applications, and Challenges in Data Science and Explainable Artificial Intelligence",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 78
   },
   {
     "type": "Journal Article",
@@ -2731,11 +3159,19 @@
     "authors_zh": [
       "Zhang, Zhen",
       "Kou, Xinyue",
-      "Yu, Wenyu",
+      "Yu, Wenyu*",
       "Gao, Yuan"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Journal of the Operational Research Society",
     "venue_en": "Journal of the Operational Research Society",
     "venue_zh": "Journal of the Operational Research Society",
@@ -2750,10 +3186,11 @@
       "EI",
       "FMS B",
       "ABS 3",
-      "2025 IF=2.6",
+      "2025 IF=2.6"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2761,15 +3198,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 82,
+    "database_id": 78,
     "google_scholar_citations": "149",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_Qo2XoVZTnwC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_Qo2XoVZTnwC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4305334997314263726",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consistency improvement for fuzzy preference relations with self-confidence: An application in two-sided matching decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 79
   },
   {
     "type": "Journal Article",
@@ -2790,11 +3228,19 @@
     ],
     "authors_zh": [
       "Yu, Wenyu",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Zhong, Qiuyan"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Yu, Wenyu",
+    "first_author_cn": "Yu, Wenyu",
+    "first_authors_en": [
+      "Yu, Wenyu"
+    ],
+    "first_authors_zh": [
+      "Yu, Wenyu"
+    ],
     "venue": "Annals of Operations Research",
     "venue_en": "Annals of Operations Research",
     "venue_zh": "Annals of Operations Research",
@@ -2807,10 +3253,11 @@
       "SCI",
       "FMS B",
       "ABS 3",
-      "2025 IF=4.1",
+      "2025 IF=4.1"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2818,15 +3265,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 83,
+    "database_id": 79,
     "google_scholar_citations": "236",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:TQgYirikUcIC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:TQgYirikUcIC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12477698614571599735",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching for MAGDM with multi-granular hesitant fuzzy linguistic term sets: a minimum adjustment-based approach",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 80
   },
   {
     "type": "Journal Article",
@@ -2849,12 +3297,20 @@
     ],
     "authors_zh": [
       "Chai, Shanglei",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Du, Mo",
       "Jiang, Lei"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Chai, Shanglei",
+    "first_author_cn": "Chai, Shanglei",
+    "first_authors_en": [
+      "Chai, Shanglei"
+    ],
+    "first_authors_zh": [
+      "Chai, Shanglei"
+    ],
     "venue": "Complexity",
     "venue_en": "Complexity",
     "venue_zh": "Complexity",
@@ -2877,15 +3333,78 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 79,
+    "database_id": 75,
     "google_scholar_citations": "6",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:iH-uZ7U-co4C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:iH-uZ7U-co4C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1421205420360580917",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 0.996,
     "citation_matched_title": "Volatility similarity and spillover effects in G20 stock market co-movements: An ICA-based ARMA-APARCH-M approach",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 76
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2020",
+    "title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "title_en": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "title_zh": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "authors": [
+      "Zhang, Zhen",
+      "Li, Zhuolin",
+      "Yu, Wenyu*"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Li, Zhuolin",
+      "Yu, Wenyu*"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Li, Zhuolin",
+      "Yu, Wenyu*"
+    ],
+    "corresponding_author_en": "Yu, Wenyu",
+    "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "venue_en": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "venue_zh": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "volume": "",
+    "issue": "",
+    "pages": "327-335",
+    "doi": "10.1142/9789811223334_0040",
+    "link": "https://doi.org/10.1142/9789811223334_0040",
+    "indexes": [
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "18-21 August 2020",
+    "conference_address": "Cologne, Germany",
+    "database_id": 80,
+    "google_scholar_citations": "1",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15983602671244127513",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "citation_source": "author_profile",
+    "source_row": 81
   },
   {
     "type": "Journal Article",
@@ -2905,12 +3424,20 @@
       "Li, Zhuolin"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Gao, Yuan",
       "Li, Zhuolin"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Knowledge-Based Systems",
     "venue_en": "Knowledge-Based Systems",
     "venue_zh": "Knowledge-Based Systems",
@@ -2922,10 +3449,11 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=8",
+      "2025 IF=8.0"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2933,15 +3461,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 85,
+    "database_id": 81,
     "google_scholar_citations": "265",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:RHpTSmoSYBkC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:RHpTSmoSYBkC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11986906729262690241",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consensus reaching for social network group decision making by considering leadership and bounded confidence",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 82
   },
   {
     "type": "Journal Article",
@@ -2964,12 +3493,20 @@
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Yu, Wenyu",
+      "Yu, Wenyu*",
       "Martínez, Luis",
       "Gao, Yuan"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "IEEE Transactions on Fuzzy Systems",
     "venue_en": "IEEE Transactions on Fuzzy Systems",
     "venue_zh": "IEEE Transactions on Fuzzy Systems",
@@ -2981,11 +3518,12 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=10.2",
+      "2025 IF=10.2"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -2993,49 +3531,62 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 86,
+    "database_id": 82,
     "google_scholar_citations": "252",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:R3hNpaxXUhUC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:R3hNpaxXUhUC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13088376223868522672",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Managing multigranular unbalanced hesitant fuzzy linguistic information in multiattribute large-scale group decision making: A linguistic distribution-based approach",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 83
   },
   {
     "type": "Conference Paper",
     "language": "en",
-    "year": "2020",
-    "title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "title_en": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "title_zh": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "year": "2019",
+    "title": "Grey group QUALIFLEX method: Application in project management",
+    "title_en": "Grey group QUALIFLEX method: Application in project management",
+    "title_zh": "Grey group QUALIFLEX method: Application in project management",
     "authors": [
-      "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu*"
+      "Mahmoudi, Amin",
+      "Javed, Saad Ahmed",
+      "Zhang, Zhen*",
+      "Deng, Xiaopeng"
     ],
     "authors_en": [
-      "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu*"
+      "Mahmoudi, Amin",
+      "Javed, Saad Ahmed",
+      "Zhang, Zhen*",
+      "Deng, Xiaopeng"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu"
+      "Mahmoudi, Amin",
+      "Javed, Saad Ahmed",
+      "Zhang, Zhen*",
+      "Deng, Xiaopeng"
     ],
-    "corresponding_author_en": "Yu, Wenyu",
-    "corresponding_author_cn": "Yu, Wenyu",
-    "venue": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
-    "venue_en": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
-    "venue_zh": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Mahmoudi, Amin",
+    "first_author_cn": "Mahmoudi, Amin",
+    "first_authors_en": [
+      "Mahmoudi, Amin"
+    ],
+    "first_authors_zh": [
+      "Mahmoudi, Amin"
+    ],
+    "venue": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
+    "venue_en": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
+    "venue_zh": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
     "volume": "",
     "issue": "",
-    "pages": "327-335",
-    "doi": "doi:10.1142/9789811223334_0040",
-    "link": "https://doi.org/doi:10.1142/9789811223334_0040",
+    "pages": "189-195",
+    "doi": "10.1109/ISKE47853.2019.9170357",
+    "link": "https://doi.org/10.1109/ISKE47853.2019.9170357",
     "indexes": [
+      "EI",
       "ISTP"
     ],
     "labels": [],
@@ -3044,17 +3595,81 @@
     "note_zh": "",
     "isbn": "",
     "address": "",
-    "conference_date": "18-21 August 2020",
-    "conference_address": "Cologne, Germany",
-    "source_row": 84,
-    "google_scholar_citations": "1",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15983602671244127513",
-    "citation_updated": "2026-12-03",
+    "conference_date": "14-16 November, 2019",
+    "conference_address": "Dalian, China",
+    "database_id": 83,
+    "google_scholar_citations": "13",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HDshCWvjkbEC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HDshCWvjkbEC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4115734431285521069",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
-    "citation_matched_title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "citation_source": "author_profile"
+    "citation_matched_title": "Grey group QUALIFLEX method: Application in project management",
+    "citation_source": "author_profile",
+    "source_row": 84
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2019",
+    "title": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
+    "title_en": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
+    "title_zh": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
+    "authors": [
+      "Zhang, Zhen",
+      "Gao, Yuan",
+      "Yu, Wenyu*"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Gao, Yuan",
+      "Yu, Wenyu*"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Gao, Yuan",
+      "Yu, Wenyu*"
+    ],
+    "corresponding_author_en": "Yu, Wenyu",
+    "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
+    "venue_en": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
+    "venue_zh": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
+    "volume": "",
+    "issue": "",
+    "pages": "125-128",
+    "doi": "10.1109/ISKE47853.2019.9170205",
+    "link": "https://doi.org/10.1109/ISKE47853.2019.9170205",
+    "indexes": [
+      "EI",
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "14-16 November, 2019",
+    "conference_address": "Dalian, China",
+    "database_id": 84,
+    "google_scholar_citations": "",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hFOr9nPyWt4C",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hFOr9nPyWt4C",
+    "google_scholar_cited_by_url": "",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
+    "citation_source": "author_profile",
+    "source_row": 85
   },
   {
     "type": "Journal Article",
@@ -3081,11 +3696,19 @@
       "Zhang, Zhen",
       "Kou, Xinyue",
       "Palomares, Iván",
-      "Yu, Wenyu",
+      "Yu, Wenyu*",
       "Gao, Junliang"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Applied Soft Computing",
     "venue_en": "Applied Soft Computing",
     "venue_zh": "Applied Soft Computing",
@@ -3108,126 +3731,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 89,
+    "database_id": 85,
     "google_scholar_citations": "73",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mB3voiENLucC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mB3voiENLucC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1434391883244941711",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 0.93,
     "citation_matched_title": "Stable two-sided matching with incomplete fuzzy preference relations: A disappointment theory based approach",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2019",
-    "title": "Grey group QUALIFLEX method: Application in project management",
-    "title_en": "Grey group QUALIFLEX method: Application in project management",
-    "title_zh": "Grey group QUALIFLEX method: Application in project management",
-    "authors": [
-      "Mahmoudi, Amin",
-      "Javed, Saad Ahmed",
-      "Zhang, Zhen*",
-      "Deng, Xiaopeng"
-    ],
-    "authors_en": [
-      "Mahmoudi, Amin",
-      "Javed, Saad Ahmed",
-      "Zhang, Zhen*",
-      "Deng, Xiaopeng"
-    ],
-    "authors_zh": [
-      "Mahmoudi, Amin",
-      "Javed, Saad Ahmed",
-      "Zhang, Zhen",
-      "Deng, Xiaopeng"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-    "venue_en": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-    "venue_zh": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-    "volume": "",
-    "issue": "",
-    "pages": "189-195",
-    "doi": "10.1109/ISKE47853.2019.9170357",
-    "link": "https://doi.org/10.1109/ISKE47853.2019.9170357",
-    "indexes": [
-      "EI",
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "14-16 November, 2019",
-    "conference_address": "Dalian, China",
-    "source_row": 87,
-    "google_scholar_citations": "13",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HDshCWvjkbEC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HDshCWvjkbEC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4115734431285521069",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Grey group QUALIFLEX method: Application in project management",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2019",
-    "title": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
-    "title_en": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
-    "title_zh": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
-    "authors": [
-      "Zhang, Zhen",
-      "Gao, Yuan",
-      "Yu, Wenyu*"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Gao, Yuan",
-      "Yu, Wenyu*"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Gao, Yuan",
-      "Yu, Wenyu"
-    ],
-    "corresponding_author_en": "Yu, Wenyu",
-    "corresponding_author_cn": "Yu, Wenyu",
-    "venue": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-    "venue_en": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-    "venue_zh": "the 14th International Conference on Intelligent Systems and Knowledge Engineering (ISKE)",
-    "volume": "",
-    "issue": "",
-    "pages": "125-128",
-    "doi": "10.1109/ISKE47853.2019.9170205",
-    "link": "https://doi.org/10.1109/ISKE47853.2019.9170205",
-    "indexes": [
-      "EI",
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "14-16 November, 2019",
-    "conference_address": "Dalian, China",
-    "source_row": 88,
-    "google_scholar_citations": "",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hFOr9nPyWt4C",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hFOr9nPyWt4C",
-    "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 86
   },
   {
     "type": "Conference Paper",
@@ -3249,10 +3762,18 @@
     "authors_zh": [
       "Zhang, Zhen",
       "Gao, Junliang",
-      "Yu, Wenyu"
+      "Yu, Wenyu*"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 11th Conference of the European Society for Fuzzy Logic and Technology (EUSFLAT 2019)",
     "venue_en": "the 11th Conference of the European Society for Fuzzy Logic and Technology (EUSFLAT 2019)",
     "venue_zh": "the 11th Conference of the European Society for Fuzzy Logic and Technology (EUSFLAT 2019)",
@@ -3273,15 +3794,16 @@
     "address": "",
     "conference_date": "9-13 September, 2019",
     "conference_address": "Prague, Czech",
-    "source_row": 90,
+    "database_id": 86,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:-f6ydRqryjwC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:-f6ydRqryjwC",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Evaluating collaboration ability of R&D team members: A multi-granular hesitant fuzzy linguistic approach",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 87
   },
   {
     "type": "Journal Article",
@@ -3306,10 +3828,18 @@
       "Zheng, Yue",
       "Zhang, Guangquan",
       "Zhang, Zhen",
-      "Lu, Jie"
+      "Lu, Jie*"
     ],
     "corresponding_author_en": "Lu, Jie",
     "corresponding_author_cn": "Lu, Jie",
+    "first_author_en": "Zheng, Yue",
+    "first_author_cn": "Zheng, Yue",
+    "first_authors_en": [
+      "Zheng, Yue"
+    ],
+    "first_authors_zh": [
+      "Zheng, Yue"
+    ],
     "venue": "Information Sciences",
     "venue_en": "Information Sciences",
     "venue_zh": "Information Sciences",
@@ -3322,7 +3852,7 @@
       "SCI",
       "EI",
       "FMS B",
-      "2025 IF=6"
+      "2025 IF=6.0"
     ],
     "labels": [],
     "note": "",
@@ -3332,15 +3862,75 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 91,
+    "database_id": 87,
     "google_scholar_citations": "11",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:IWHjjKOFINEC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:IWHjjKOFINEC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17820004115454433814",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A reducibility method for the weak linear bilevel programming problems and a case study in principal-agent",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 88
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2018",
+    "title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "title_en": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "title_zh": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "authors": [
+      "Zhang, Zhen",
+      "Yu, Wenyu"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Yu, Wenyu"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Yu, Wenyu"
+    ],
+    "corresponding_author_en": "",
+    "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
+    "venue_en": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
+    "venue_zh": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
+    "volume": "",
+    "issue": "",
+    "pages": "205-212",
+    "doi": "10.1142/9789813273238_0028",
+    "link": "https://doi.org/10.1142/9789813273238_0028",
+    "indexes": [
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "21-24, August 2018",
+    "conference_address": "Belfast, Northern Ireland, UK",
+    "database_id": 88,
+    "google_scholar_citations": "",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
+    "google_scholar_cited_by_url": "",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "citation_source": "author_profile",
+    "source_row": 89
   },
   {
     "type": "Journal Article",
@@ -3366,6 +3956,14 @@
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "张震",
+    "first_author_en": "Yu, Wenyu",
+    "first_author_cn": "于文玉",
+    "first_authors_en": [
+      "Yu, Wenyu"
+    ],
+    "first_authors_zh": [
+      "于文玉"
+    ],
     "venue": "Systems Engineering --- Theory and Practice",
     "venue_en": "Systems Engineering --- Theory and Practice",
     "venue_zh": "系统工程理论与实践",
@@ -3387,15 +3985,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 93,
+    "database_id": 89,
     "google_scholar_citations": "17",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:RYcK_YlVTxYC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:RYcK_YlVTxYC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10081852022916412049,16806207867748876453",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Multi-granular hesitant fuzzy linguistic group decision making with incomplete weight information",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 90
   },
   {
     "type": "Journal Article",
@@ -3417,10 +4016,18 @@
     "authors_zh": [
       "Zhang, Zhen",
       "Kou, Xinyue",
-      "Dong, Qingxing"
+      "Dong, Qingxing*"
     ],
     "corresponding_author_en": "Dong, Qingxing",
     "corresponding_author_cn": "Dong, Qingxing",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Expert Systems with Applications",
     "venue_en": "Expert Systems with Applications",
     "venue_zh": "Expert Systems with Applications",
@@ -3432,10 +4039,11 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=9.4",
+      "2025 IF=9.4"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -3443,15 +4051,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 94,
+    "database_id": 90,
     "google_scholar_citations": "138",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ZeXyd9-uunAC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ZeXyd9-uunAC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=54041604178753948",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Additive consistency analysis and improvement for hesitant fuzzy preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 91
   },
   {
     "type": "Journal Article",
@@ -3475,11 +4084,19 @@
     "authors_zh": [
       "Zhang, Zhen",
       "Kou, Xinyue",
-      "Yu, Wenyu",
+      "Yu, Wenyu*",
       "Guo, Chonghui"
     ],
     "corresponding_author_en": "Yu, Wenyu",
     "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Knowledge-Based Systems",
     "venue_en": "Knowledge-Based Systems",
     "venue_zh": "Knowledge-Based Systems",
@@ -3491,11 +4108,12 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=8",
+      "2025 IF=8.0"
+    ],
+    "labels": [
       "ESI Highly Cited Paper",
       "ESI Hot Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -3503,65 +4121,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 95,
+    "database_id": 91,
     "google_scholar_citations": "130",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:7PzlFSSx8tAC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:7PzlFSSx8tAC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3378218392860612585",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "On priority weights and consistency for incomplete hesitant fuzzy preference relations",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2018",
-    "title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "title_en": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "title_zh": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "authors": [
-      "Zhang, Zhen",
-      "Yu, Wenyu"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Yu, Wenyu"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Yu, Wenyu"
-    ],
-    "corresponding_author_en": "",
-    "corresponding_author_cn": "",
-    "venue": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
-    "venue_en": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
-    "venue_zh": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
-    "volume": "",
-    "issue": "",
-    "pages": "205-212",
-    "doi": "10.1142/9789813273238_0028",
-    "link": "https://doi.org/10.1142/9789813273238_0028",
-    "indexes": [
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "21-24, August 2018",
-    "conference_address": "Belfast, Northern Ireland, UK",
-    "source_row": 92,
-    "google_scholar_citations": "",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
-    "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 92
   },
   {
     "type": "Journal Article",
@@ -3584,12 +4153,20 @@
     ],
     "authors_zh": [
       "Yu, Wenyu",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Zhong, Qiuyan",
       "Sun, Leilei"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Yu, Wenyu",
+    "first_author_cn": "Yu, Wenyu",
+    "first_authors_en": [
+      "Yu, Wenyu"
+    ],
+    "first_authors_zh": [
+      "Yu, Wenyu"
+    ],
     "venue": "Computers & Industrial Engineering",
     "venue_en": "Computers & Industrial Engineering",
     "venue_zh": "Computers & Industrial Engineering",
@@ -3603,10 +4180,11 @@
       "SSCI",
       "EI",
       "FMS B",
-      "2025 IF=7.3",
+      "2025 IF=7.3"
+    ],
+    "labels": [
       "ESI Highly Cited Paper"
     ],
-    "labels": [],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -3614,129 +4192,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 96,
+    "database_id": 92,
     "google_scholar_citations": "184",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:dhFuZR0502QC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:dhFuZR0502QC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8700293681833670894",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Extended TODIM for multi-criteria group decision making based on unbalanced hesitant fuzzy linguistic term sets",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2017",
-    "title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "title_en": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "title_zh": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "authors": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_en": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chonghui"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "Journal of the Operational Research Society",
-    "venue_en": "Journal of the Operational Research Society",
-    "venue_zh": "Journal of the Operational Research Society",
-    "volume": "68",
-    "issue": "12",
-    "pages": "1582-1599",
-    "doi": "10.1057/s41274-016-0171-6",
-    "link": "https://doi.org/10.1057/s41274-016-0171-6",
-    "indexes": [
-      "SCI",
-      "SSCI",
-      "EI",
-      "FMS B",
-      "ABS 3",
-      "2025 IF=2.6"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "source_row": 100,
-    "google_scholar_citations": "101",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12735040316715338963",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2017",
-    "title": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
-    "title_en": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
-    "title_zh": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
-    "authors": [
-      "Zhang, Zhen",
-      "Guo, Chonghui",
-      "Martínez, Luis"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Guo, Chonghui",
-      "Martínez, Luis"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chonghui",
-      "Martínez, Luis"
-    ],
-    "corresponding_author_en": "",
-    "corresponding_author_cn": "",
-    "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-    "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-    "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-    "volume": "47",
-    "issue": "11",
-    "pages": "3063-3076",
-    "doi": "10.1109/TSMC.2016.2560521",
-    "link": "https://doi.org/10.1109/TSMC.2016.2560521",
-    "indexes": [
-      "SCI",
-      "SSCI",
-      "EI",
-      "FMS B",
-      "ABS 3",
-      "2025 IF=8.4",
-      "ESI Highly Cited Paper"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "source_row": 101,
-    "google_scholar_citations": "380",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11724581560371780767,11863460980784271686",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Managing Multigranular Linguistic Distribution Assessments in Large-Scale Multiattribute Group Decision Making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 93
   },
   {
     "type": "Conference Paper",
@@ -3762,6 +4227,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 12th International Conference on Intelligent Systems and Knowledge Engineering (ISKE2017)",
     "venue_en": "the 12th International Conference on Intelligent Systems and Knowledge Engineering (ISKE2017)",
     "venue_zh": "the 12th International Conference on Intelligent Systems and Knowledge Engineering (ISKE2017)",
@@ -3782,15 +4255,16 @@
     "address": "",
     "conference_date": "24-26 November, 2017",
     "conference_address": "Nanjing, China",
-    "source_row": 97,
+    "database_id": 93,
     "google_scholar_citations": "5",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:9ZlFYXVOiuMC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:9ZlFYXVOiuMC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5310680132961950345",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Two-sided matching decision making based on heterogeneous incomplete preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 94
   },
   {
     "type": "Conference Paper",
@@ -3819,6 +4293,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Wei, Wei",
+    "first_author_cn": "Wei, Wei",
+    "first_authors_en": [
+      "Wei, Wei"
+    ],
+    "first_authors_zh": [
+      "Wei, Wei"
+    ],
     "venue": "the 12th International Conference on Intelligent Systems and Knowledge Engineering (ISKE2017)",
     "venue_en": "the 12th International Conference on Intelligent Systems and Knowledge Engineering (ISKE2017)",
     "venue_zh": "the 12th International Conference on Intelligent Systems and Knowledge Engineering (ISKE2017)",
@@ -3839,15 +4321,16 @@
     "address": "",
     "conference_date": "24-26 November, 2017",
     "conference_address": "Nanjing, China",
-    "source_row": 98,
+    "database_id": 94,
     "google_scholar_citations": "15",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:QIV2ME_5wuYC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:QIV2ME_5wuYC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3568927281169686796",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Textual topic evolution analysis based on term co-occurrence: A case study on the government work report of the State Council (1954-2017)",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 95
   },
   {
     "type": "Conference Paper",
@@ -3868,11 +4351,19 @@
     ],
     "authors_zh": [
       "Yu, Wenyu",
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Zhong, Qiuyan"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Yu, Wenyu",
+    "first_author_cn": "Yu, Wenyu",
+    "first_authors_en": [
+      "Yu, Wenyu"
+    ],
+    "first_authors_zh": [
+      "Yu, Wenyu"
+    ],
     "venue": "the 2017 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_en": "the 2017 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_zh": "the 2017 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
@@ -3893,23 +4384,24 @@
     "address": "",
     "conference_date": "9-12 July, 2017",
     "conference_address": "Naples, Italy",
-    "source_row": 99,
+    "database_id": 95,
     "google_scholar_citations": "14",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mVmsd5A6BfQC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mVmsd5A6BfQC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1874224573017975429",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A TODIM-based approach to large-scale group decision making with multi-granular unbalanced linguistic information",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 96
   },
   {
     "type": "Journal Article",
     "language": "en",
-    "year": "2016",
-    "title": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
-    "title_en": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
-    "title_zh": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
+    "year": "2017",
+    "title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "title_en": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "title_zh": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
     "authors": [
       "Zhang, Zhen*",
       "Guo, Chonghui"
@@ -3919,128 +4411,34 @@
       "Guo, Chonghui"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Guo, Chonghui"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "International Journal of Computational Intelligence Systems",
-    "venue_en": "International Journal of Computational Intelligence Systems",
-    "venue_zh": "International Journal of Computational Intelligence Systems",
-    "volume": "9",
-    "issue": "2",
-    "pages": "245-262",
-    "doi": "10.1080/18756891.2016.1149999",
-    "link": "https://doi.org/10.1080/18756891.2016.1149999",
-    "indexes": [
-      "SCI",
-      "EI",
-      "2025 IF=4"
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
     ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "source_row": 105,
-    "google_scholar_citations": "31",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:kNdYIx-mwKoC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:kNdYIx-mwKoC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4887752309683970681",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2016",
-    "title": "Notes on \"Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations\"",
-    "title_en": "Notes on \"Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations\"",
-    "title_zh": "Notes on \"Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations\"",
-    "authors": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
+    "first_authors_zh": [
+      "Zhang, Zhen"
     ],
-    "authors_en": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chonghui"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "Applied Mathematical Modelling",
-    "venue_en": "Applied Mathematical Modelling",
-    "venue_zh": "Applied Mathematical Modelling",
-    "volume": "40",
-    "issue": "3",
-    "pages": "1788-1792",
-    "doi": "10.1016/j.apm.2015.07.024",
-    "link": "https://doi.org/10.1016/j.apm.2015.07.024",
-    "indexes": [
-      "SCI",
-      "EI",
-      "2025 IF=5.5"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "source_row": 106,
-    "google_scholar_citations": "3",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:KlAtU1dfN6UC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:KlAtU1dfN6UC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6864143376784726199",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Notes on “Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations”",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2016",
-    "title": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
-    "title_en": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
-    "title_zh": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
-    "authors": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_en": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chonghui"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "Informatica",
-    "venue_en": "Informatica",
-    "venue_zh": "Informatica",
-    "volume": "27",
-    "issue": "3",
-    "pages": "689-708",
-    "doi": "10.15388/Informatica.2016.106",
-    "link": "https://doi.org/10.15388/Informatica.2016.106",
+    "venue": "Journal of the Operational Research Society",
+    "venue_en": "Journal of the Operational Research Society",
+    "venue_zh": "Journal of the Operational Research Society",
+    "volume": "68",
+    "issue": "12",
+    "pages": "1582-1599",
+    "doi": "10.1057/s41274-016-0171-6",
+    "link": "https://doi.org/10.1057/s41274-016-0171-6",
     "indexes": [
       "SCI",
       "SSCI",
       "EI",
-      "2025 IF=3.2"
+      "FMS B",
+      "ABS 3",
+      "2025 IF=2.6"
     ],
     "labels": [],
     "note": "",
@@ -4050,52 +4448,68 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 107,
-    "google_scholar_citations": "13",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:8k81kl-MbHgC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:8k81kl-MbHgC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1931764889372674361",
-    "citation_updated": "2026-12-03",
+    "database_id": 96,
+    "google_scholar_citations": "101",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12735040316715338963",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
-    "citation_matched_title": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
-    "citation_source": "author_profile"
+    "citation_matched_title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "citation_source": "author_profile",
+    "source_row": 97
   },
   {
     "type": "Journal Article",
     "language": "en",
-    "year": "2016",
-    "title": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
-    "title_en": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
-    "title_zh": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
+    "year": "2017",
+    "title": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
+    "title_en": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
+    "title_zh": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
     "authors": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
+      "Zhang, Zhen",
+      "Guo, Chonghui",
+      "Martínez, Luis"
     ],
     "authors_en": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
+      "Zhang, Zhen",
+      "Guo, Chonghui",
+      "Martínez, Luis"
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Guo, Chonghui"
+      "Guo, Chonghui",
+      "Martínez, Luis"
     ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "venue": "International Journal of Systems Science",
-    "venue_en": "International Journal of Systems Science",
-    "venue_zh": "International Journal of Systems Science",
+    "corresponding_author_en": "",
+    "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+    "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+    "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
     "volume": "47",
     "issue": "11",
-    "pages": "2572-2587",
-    "doi": "10.1080/00207721.2014.999732",
-    "link": "https://doi.org/10.1080/00207721.2014.999732",
+    "pages": "3063-3076",
+    "doi": "10.1109/TSMC.2016.2560521",
+    "link": "https://doi.org/10.1109/TSMC.2016.2560521",
     "indexes": [
       "SCI",
       "SSCI",
       "EI",
-      "2025 IF=4.3"
+      "FMS B",
+      "ABS 3",
+      "2025 IF=8.4"
     ],
-    "labels": [],
+    "labels": [
+      "ESI Highly Cited Paper"
+    ],
     "note": "",
     "note_en": "",
     "note_zh": "",
@@ -4103,15 +4517,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 109,
-    "google_scholar_citations": "70",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:roLk4NBRz8UC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:roLk4NBRz8UC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8735951303805850320",
-    "citation_updated": "2026-12-03",
+    "database_id": 97,
+    "google_scholar_citations": "380",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11724581560371780767,11863460980784271686",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
-    "citation_matched_title": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
-    "citation_source": "author_profile"
+    "citation_matched_title": "Managing Multigranular Linguistic Distribution Assessments in Large-Scale Multiattribute Group Decision Making",
+    "citation_source": "author_profile",
+    "source_row": 98
   },
   {
     "type": "Conference Paper",
@@ -4131,12 +4546,20 @@
       "Guo, Chonghui"
     ],
     "authors_zh": [
-      "Zhang, Zhen",
+      "Zhang, Zhen*",
       "Yu, Wenyu",
       "Guo, Chonghui"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
     "venue_en": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
     "venue_zh": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
@@ -4157,15 +4580,16 @@
     "address": "",
     "conference_date": "4-6 November, 2016",
     "conference_address": "Kobe, Japan",
-    "source_row": 102,
+    "database_id": 98,
     "google_scholar_citations": "1",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qxL8FJ1GzNcC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qxL8FJ1GzNcC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6262665787564546225",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Group decision making based on acceptably consistent interval multiplicative preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 99
   },
   {
     "type": "Conference Paper",
@@ -4188,6 +4612,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_en": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_zh": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
@@ -4208,15 +4640,16 @@
     "address": "",
     "conference_date": "24-29 July, 2016",
     "conference_address": "Vancouver, Canada",
-    "source_row": 103,
+    "database_id": 99,
     "google_scholar_citations": "3",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YOwf2qJgpHMC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YOwf2qJgpHMC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14958465575134283175",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 100
   },
   {
     "type": "Conference Paper",
@@ -4238,10 +4671,18 @@
     "authors_zh": [
       "Yu, Wenyu",
       "Zhong, Qiuyan",
-      "Zhang, Zhen"
+      "Zhang, Zhen*"
     ],
     "corresponding_author_en": "Zhang, Zhen",
     "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Yu, Wenyu",
+    "first_author_cn": "Yu, Wenyu",
+    "first_authors_en": [
+      "Yu, Wenyu"
+    ],
+    "first_authors_zh": [
+      "Yu, Wenyu"
+    ],
     "venue": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_en": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_zh": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
@@ -4262,15 +4703,262 @@
     "address": "",
     "conference_date": "24-29 July, 2016",
     "conference_address": "Vancouver, Canada",
-    "source_row": 104,
+    "database_id": 100,
     "google_scholar_citations": "10",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_kc_bZDykSQC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_kc_bZDykSQC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8896451404131345321",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 101
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2016",
+    "title": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
+    "title_en": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
+    "title_zh": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
+    "authors": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "International Journal of Computational Intelligence Systems",
+    "venue_en": "International Journal of Computational Intelligence Systems",
+    "venue_zh": "International Journal of Computational Intelligence Systems",
+    "volume": "9",
+    "issue": "2",
+    "pages": "245-262",
+    "doi": "10.1080/18756891.2016.1149999",
+    "link": "https://doi.org/10.1080/18756891.2016.1149999",
+    "indexes": [
+      "SCI",
+      "EI",
+      "2025 IF=4.0"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 101,
+    "google_scholar_citations": "31",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:kNdYIx-mwKoC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:kNdYIx-mwKoC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4887752309683970681",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Fusion of heterogeneous incomplete hesitant preference relations in group decision making",
+    "citation_source": "author_profile",
+    "source_row": 102
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2016",
+    "title": "Notes on \"Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations\"",
+    "title_en": "Notes on \"Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations\"",
+    "title_zh": "Notes on \"Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations\"",
+    "authors": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "Applied Mathematical Modelling",
+    "venue_en": "Applied Mathematical Modelling",
+    "venue_zh": "Applied Mathematical Modelling",
+    "volume": "40",
+    "issue": "3",
+    "pages": "1788-1792",
+    "doi": "10.1016/j.apm.2015.07.024",
+    "link": "https://doi.org/10.1016/j.apm.2015.07.024",
+    "indexes": [
+      "SCI",
+      "EI",
+      "2025 IF=5.5"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 102,
+    "google_scholar_citations": "3",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:KlAtU1dfN6UC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:KlAtU1dfN6UC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6864143376784726199",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Notes on “Logarithmic least squares method to priority for group decision making with incomplete fuzzy preference relations”",
+    "citation_source": "author_profile",
+    "source_row": 103
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2016",
+    "title": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
+    "title_en": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
+    "title_zh": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
+    "authors": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "Informatica",
+    "venue_en": "Informatica",
+    "venue_zh": "Informatica",
+    "volume": "27",
+    "issue": "3",
+    "pages": "689-708",
+    "doi": "10.15388/Informatica.2016.106",
+    "link": "https://doi.org/10.15388/Informatica.2016.106",
+    "indexes": [
+      "SCI",
+      "SSCI",
+      "EI",
+      "2025 IF=3.2"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 103,
+    "google_scholar_citations": "13",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:8k81kl-MbHgC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:8k81kl-MbHgC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1931764889372674361",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "A VIKOR-based approach to group decision making with uncertain preference ordinals and incomplete weight information",
+    "citation_source": "author_profile",
+    "source_row": 104
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2016",
+    "title": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
+    "title_en": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
+    "title_zh": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
+    "authors": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "International Journal of Systems Science",
+    "venue_en": "International Journal of Systems Science",
+    "venue_zh": "International Journal of Systems Science",
+    "volume": "47",
+    "issue": "11",
+    "pages": "2572-2587",
+    "doi": "10.1080/00207721.2014.999732",
+    "link": "https://doi.org/10.1080/00207721.2014.999732",
+    "indexes": [
+      "SCI",
+      "SSCI",
+      "EI",
+      "2025 IF=4.3"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 105,
+    "google_scholar_citations": "70",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:roLk4NBRz8UC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:roLk4NBRz8UC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8735951303805850320",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
+    "citation_source": "author_profile",
+    "source_row": 106
   },
   {
     "type": "Conference Paper",
@@ -4293,6 +4981,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 2015 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_en": "the 2015 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
     "venue_zh": "the 2015 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
@@ -4313,15 +5009,16 @@
     "address": "",
     "conference_date": "2-5 August, 2015",
     "conference_address": "Istanbul, Turkey",
-    "source_row": 108,
+    "database_id": 104,
     "google_scholar_citations": "22",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:5nxA0vEk-isC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:5nxA0vEk-isC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14231586752092318543",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "New operations of hesitant fuzzy linguistic term sets with applications in multi-attribute group decision making",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 105
   },
   {
     "type": "Journal Article",
@@ -4341,12 +5038,20 @@
       "Zhang, Zhen"
     ],
     "authors_zh": [
-      "Guo, Chonghui",
+      "Guo, Chonghui*",
       "Wang, Jiajia",
       "Zhang, Zhen"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Guo, Chonghui",
+    "first_author_cn": "Guo, Chonghui",
+    "first_authors_en": [
+      "Guo, Chonghui"
+    ],
+    "first_authors_zh": [
+      "Guo, Chonghui"
+    ],
     "venue": "Physica A: Statistical Mechanics and its Applications",
     "venue_en": "Physica A: Statistical Mechanics and its Applications",
     "venue_zh": "Physica A: Statistical Mechanics and its Applications",
@@ -4368,15 +5073,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 110,
+    "database_id": 106,
     "google_scholar_citations": "68",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:UebtZRa9Y70C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:UebtZRa9Y70C",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16424388774514759407",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Evolutionary community structure discovery in dynamic weighted networks",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 107
   },
   {
     "type": "Journal Article",
@@ -4395,10 +5101,18 @@
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Guo, Chonghui"
+      "Guo, Chonghui*"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Computers & Industrial Engineering",
     "venue_en": "Computers & Industrial Engineering",
     "venue_zh": "Computers & Industrial Engineering",
@@ -4421,15 +5135,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 111,
+    "database_id": 107,
     "google_scholar_citations": "48",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:LkGwnXOMwfcC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:LkGwnXOMwfcC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12130965934798259031",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "An approach to group decision making with heterogeneous incomplete uncertain preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 108
   },
   {
     "type": "Journal Article",
@@ -4448,10 +5163,18 @@
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Guo, Chonghui"
+      "Guo, Chonghui*"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "International Journal of Computational Intelligence Systems",
     "venue_en": "International Journal of Computational Intelligence Systems",
     "venue_zh": "International Journal of Computational Intelligence Systems",
@@ -4463,7 +5186,7 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=4"
+      "2025 IF=4.0"
     ],
     "labels": [],
     "note": "",
@@ -4473,15 +5196,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 112,
+    "database_id": 108,
     "google_scholar_citations": "34",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ufrVoPGSRksC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:ufrVoPGSRksC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2033919508661774696",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Consistency-based algorithms to estimate missing elements for uncertain 2-tuple linguistic preference relations",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 109
   },
   {
     "type": "Conference Paper",
@@ -4510,6 +5234,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 8th conference of the Euro-pean Society for Fuzzy Logic and Technology (EUSFLAT 2013)",
     "venue_en": "the 8th conference of the Euro-pean Society for Fuzzy Logic and Technology (EUSFLAT 2013)",
     "venue_zh": "the 8th conference of the Euro-pean Society for Fuzzy Logic and Technology (EUSFLAT 2013)",
@@ -4530,15 +5262,16 @@
     "address": "",
     "conference_date": "11-13 September, 2013",
     "conference_address": "Milan, Italy",
-    "source_row": 113,
+    "database_id": 109,
     "google_scholar_citations": "9",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:W7OEmFMy1HYC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:W7OEmFMy1HYC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5784734461482459851",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A fuzzy tri-level decision making algorithm and its application in supply chain",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 110
   },
   {
     "type": "Journal Article",
@@ -4561,6 +5294,14 @@
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "郭崇慧",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "张震",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "张震"
+    ],
     "venue": "Journal of Dalian University of Technology",
     "venue_en": "Journal of Dalian University of Technology",
     "venue_zh": "大连理工大学学报",
@@ -4580,15 +5321,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 114,
+    "database_id": 110,
     "google_scholar_citations": "6",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:WF5omc3nYNoC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:WF5omc3nYNoC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9184972390688405177,18216247991146848679",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A multi-granularity uncertain linguistic group decision-making method based on relative entropy",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 111
   },
   {
     "type": "Journal Article",
@@ -4607,10 +5349,18 @@
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Guo, Chonghui"
+      "Guo, Chonghui*"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "Knowledge-Based Systems",
     "venue_en": "Knowledge-Based Systems",
     "venue_zh": "Knowledge-Based Systems",
@@ -4622,7 +5372,7 @@
     "indexes": [
       "SCI",
       "EI",
-      "2025 IF=8"
+      "2025 IF=8.0"
     ],
     "labels": [],
     "note": "",
@@ -4632,15 +5382,75 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 115,
+    "database_id": 111,
     "google_scholar_citations": "121",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:9yKSN-GCB0IC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:9yKSN-GCB0IC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8796520898984587722",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "A method for multi-granularity uncertain linguistic group decision making with incomplete weight information",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 112
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2011",
+    "title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "title_en": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "title_zh": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "authors": [
+      "Zhang, Zhen",
+      "Guo, Chong-Hui*"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Guo, Chong-Hui*"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Guo, Chong-Hui*"
+    ],
+    "corresponding_author_en": "Guo, Chong-Hui",
+    "corresponding_author_cn": "Guo, Chong-Hui",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
+    "venue_en": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
+    "venue_zh": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
+    "volume": "6889",
+    "issue": "",
+    "pages": "272-283",
+    "doi": "10.1007/978-3-642-23605-1_28",
+    "link": "https://doi.org/10.1007/978-3-642-23605-1_28",
+    "indexes": [
+      "EI"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "7-9 September, 2011",
+    "conference_address": "Lanzhou, China",
+    "database_id": 112,
+    "google_scholar_citations": "11",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=326375489849577616",
+    "citation_updated": "2026-11-29",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "citation_source": "author_profile",
+    "source_row": 113
   },
   {
     "type": "Journal Article",
@@ -4663,6 +5473,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Guo, Chonghui",
+    "first_author_cn": "郭崇慧",
+    "first_authors_en": [
+      "Guo, Chonghui"
+    ],
+    "first_authors_zh": [
+      "郭崇慧"
+    ],
     "venue": "Journal of the China Society for Scientific and Technical Information",
     "venue_en": "Journal of the China Society for Scientific and Technical Information",
     "venue_zh": "情报学报",
@@ -4683,15 +5501,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 117,
+    "database_id": 113,
     "google_scholar_citations": "4",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:vV6vV6tmYwMC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:vV6vV6tmYwMC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1035677791749070479",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Interestingness Evaluation of Association Rules Based on Combination Evaluation Method",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 114
   },
   {
     "type": "Journal Article",
@@ -4714,6 +5533,14 @@
     ],
     "corresponding_author_en": "",
     "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "International Journal of Knowledge and Systems Science",
     "venue_en": "International Journal of Knowledge and Systems Science",
     "venue_zh": "International Journal of Knowledge and Systems Science",
@@ -4733,15 +5560,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 118,
+    "database_id": 114,
     "google_scholar_citations": "6",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u-x6o8ySG0sC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u-x6o8ySG0sC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8518917441229651390",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Association Rules Evaluation by a Hybrid Multiple Criteria Decision Method",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 115
   },
   {
     "type": "Journal Article",
@@ -4767,6 +5595,14 @@
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "郭崇慧",
+    "first_author_en": "Chai, Shanglei",
+    "first_author_cn": "柴尚蕾",
+    "first_authors_en": [
+      "Chai, Shanglei"
+    ],
+    "first_authors_zh": [
+      "柴尚蕾"
+    ],
     "venue": "Journal of Systems and Management",
     "venue_en": "Journal of Systems and Management",
     "venue_zh": "系统管理学报",
@@ -4786,15 +5622,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 119,
+    "database_id": 115,
     "google_scholar_citations": "1",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:2osOgNQ5qMEC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:2osOgNQ5qMEC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11005305710317387134",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "国际股指波动性的非对称效应异方差模型及聚类分析",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 116
   },
   {
     "type": "Journal Article",
@@ -4817,6 +5654,14 @@
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "郭崇慧",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "张震",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "张震"
+    ],
     "venue": "Control and Decision",
     "venue_en": "Control and Decision",
     "venue_zh": "控制与决策",
@@ -4836,65 +5681,16 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "source_row": 120,
+    "database_id": 116,
     "google_scholar_citations": "32",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qjMakFHDy7sC",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qjMakFHDy7sC",
     "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17418074731798959323,1284623403322541346",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Multiple attributes group decision making method based on two-tuple linguistic information processing",
-    "citation_source": "author_profile"
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2011",
-    "title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "title_en": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "title_zh": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "authors": [
-      "Zhang, Zhen",
-      "Guo, Chong-Hui*"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Guo, Chong-Hui*"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chong-Hui"
-    ],
-    "corresponding_author_en": "Guo, Chong-Hui",
-    "corresponding_author_cn": "Guo, Chong-Hui",
-    "venue": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
-    "venue_en": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
-    "venue_zh": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
-    "volume": "6889",
-    "issue": "",
-    "pages": "272-283",
-    "doi": "10.1007/978-3-642-23605-1_28",
-    "link": "https://doi.org/10.1007/978-3-642-23605-1_28",
-    "indexes": [
-      "EI"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "7-9 September, 2011",
-    "conference_address": "Lanzhou, China",
-    "source_row": 116,
-    "google_scholar_citations": "11",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=326375489849577616",
-    "citation_updated": "2026-12-03",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 117
   },
   {
     "type": "Conference Paper",
@@ -4913,10 +5709,18 @@
     ],
     "authors_zh": [
       "Zhang, Zhen",
-      "Guo, Chonghui"
+      "Guo, Chonghui*"
     ],
     "corresponding_author_en": "Guo, Chonghui",
     "corresponding_author_cn": "Guo, Chonghui",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
     "venue": "the 10th International Symposium on Knowledge and Systems Sciences (KSS 2009)",
     "venue_en": "the 10th International Symposium on Knowledge and Systems Sciences (KSS 2009)",
     "venue_zh": "the 10th International Symposium on Knowledge and Systems Sciences (KSS 2009)",
@@ -4934,14 +5738,15 @@
     "address": "",
     "conference_date": "3-4 December 2009",
     "conference_address": "Hong Kong, China",
-    "source_row": 121,
+    "database_id": 117,
     "google_scholar_citations": "",
     "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:d1gkVwhDpl0C",
     "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:d1gkVwhDpl0C",
     "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-03",
+    "citation_updated": "2026-11-29",
     "citation_match_score": 1.0,
     "citation_matched_title": "Ranking association rules by TOPSIS method with combination weights",
-    "citation_source": "author_profile"
+    "citation_source": "author_profile",
+    "source_row": 118
   }
 ]

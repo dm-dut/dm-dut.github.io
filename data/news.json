@@ -1,40 +1,11 @@
 [
   {
-    "date": "2026-12-06",
-    "category": "Talk",
-    "content": "I was invited to deliver an online talk entitled \"Multi-View Evidential Preference Learning for Multi-Criteria Sorting\" at the 7th National Conference on Supply Chain and Operation Management (ISCOM 2026).",
-    "link": "https://mp.weixin.qq.com/s/edFDK-CD5Y74uOEkafd6Ww",
-    "link_text": "↗",
-    "show_on_home": "",
-    "links": [
-      "https://mp.weixin.qq.com/s/edFDK-CD5Y74uOEkafd6Ww"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "category": "Talk",
-    "content": "I was invited to deliver an online talk entitled \"Multi-View Evidential Preference Learning for Multi-Criteria Sorting\" at Shanghai Maritime University.",
-    "link": "",
-    "link_text": "",
-    "show_on_home": "",
-    "links": []
-  },
-  {
-    "date": "2026-12-04",
-    "category": "Talk",
-    "content": "I was invited to deliver an online talk entitled \"Multi-View Evidential Preference Learning for Multi-Criteria Sorting\" at Shanghai University.",
-    "link": "",
-    "link_text": "",
-    "show_on_home": "",
-    "links": []
-  },
-  {
     "date": "2026-11-10",
     "category": "Talk",
     "content": "I was invited to deliver an online talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at Liaoning Technical University.",
     "link": "https://gsxy.lntu.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1036&wbnewsid=44912",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://gsxy.lntu.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1036&wbnewsid=44912"
     ]
@@ -45,7 +16,7 @@
     "content": "I was invited to deliver a talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at Taiyuan Normal University.",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": []
   },
   {
@@ -54,7 +25,7 @@
     "content": "A new paper was accepted by Chinese Journal of Management Science (CSSCI, FMS-T1).",
     "link": "https://doi.org/10.16381/j.cnki.issn1003-207x.2026.0674",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://doi.org/10.16381/j.cnki.issn1003-207x.2026.0674"
     ]
@@ -65,7 +36,7 @@
     "content": "A new milestone: selected for the first time to Stanford University’s World’s Top 2% Scientists career-long impact list and again to the single-year impact list.",
     "link": "https://topscinet.com/scientist_profile/Zhang,%20Zhen/2011/?stype=career_data",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://topscinet.com/scientist_profile/Zhang,%20Zhen/2011/?stype=career_data"
     ]
@@ -76,7 +47,7 @@
     "content": "I was invited to deliver an online talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Shanghai Maritime University.",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": []
   },
   {
@@ -85,7 +56,7 @@
     "content": "Congratulations to Yuan Gao on successfully completing her Ph.D. thesis defense.",
     "link": "https://mp.weixin.qq.com/s/-vdbxzv1_OTD8MBa-xZcvw",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://mp.weixin.qq.com/s/-vdbxzv1_OTD8MBa-xZcvw"
     ]
@@ -96,7 +67,7 @@
     "content": "A new paper was accepted by European Journal of Operational Research (SCI, IF: 7.0, ABS 4).",
     "link": "https://doi.org/10.1016/j.ejor.2026.09.009",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://doi.org/10.1016/j.ejor.2026.09.009"
     ]
@@ -107,7 +78,7 @@
     "content": "A new milestone: my Google Scholar citation count has exceeded 5,000.",
     "link": "https://scholar.google.com/citations?user=vBSJplMAAAAJ",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://scholar.google.com/citations?user=vBSJplMAAAAJ"
     ]
@@ -118,7 +89,7 @@
     "content": "A new paper was accepted by Computers & Operations Research (SCI, IF: 4.6, ABS 3).",
     "link": "https://doi.org/10.1016/j.cor.2026.107671",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": [
       "https://doi.org/10.1016/j.cor.2026.107671"
     ]
@@ -129,7 +100,7 @@
     "content": "A new research project was granted by the National Natural Science Foundation of China (NSFC). Congratulations to Zhuolin Li.",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "yes",
     "links": []
   },
   {
@@ -138,7 +109,7 @@
     "content": "A paper titled \"A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules\" was accepted by the 2026 International Conference of Granular-Ball Computing (ICGBC 2026).",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -147,7 +118,7 @@
     "content": "I was invited to deliver a talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at the 8th Chinese Conference on Systems of Systems Engineering, Urumqi.",
     "link": "https://mp.weixin.qq.com/s/GGR3Hbh0oWMYfosSp5cnUw",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/GGR3Hbh0oWMYfosSp5cnUw"
     ]
@@ -158,7 +129,7 @@
     "content": "I was invited to join in the editorial board of Decision Making and Analysis as an editorial board member.",
     "link": "https://ojs.luminescience.cn/DMA/about/editorialTeam",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://ojs.luminescience.cn/DMA/about/editorialTeam"
     ]
@@ -169,7 +140,7 @@
     "content": "I was invited to deliver a talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at Hebei University (HBU).",
     "link": "http://dm-dut.github.io/images/HBU260611.jpg",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "http://dm-dut.github.io/images/HBU260611.jpg"
     ]
@@ -180,7 +151,7 @@
     "content": "I was invited to deliver a talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at Nanjing University of Information Science and Technology (NUIST).",
     "link": "https://smse.nuist.edu.cn/info/1081/7426.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://smse.nuist.edu.cn/info/1081/7426.htm"
     ]
@@ -191,7 +162,7 @@
     "content": "I was awarded the Springer Nature Editor of Distinction Award 2026 — Author Service Award.",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -200,7 +171,7 @@
     "content": "Our paper titled \"Targeting the right person: an optimization-driven framework for persuader selection in social networks with opinion evolution\" was accepted by European Journal of Operational Research (SCI, EI, 2024 IF=6.0, ABS 4, FMS A).",
     "link": "https://doi.org/10.1016/j.ejor.2026.04.023",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.ejor.2026.04.023"
     ]
@@ -211,7 +182,7 @@
     "content": "Our paper titled \"Identification and management of non-cooperative behaviors in large-scale group decision-making: Review, taxonomy and challenges from an LLM perspective\" was accepted by Expert Systems with Applications (SCI, EI, 2024 IF=7.5).",
     "link": "https://doi.org/10.1016/j.eswa.2026.131876",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.eswa.2026.131876"
     ]
@@ -222,7 +193,7 @@
     "content": "I was invited to join in the editorial board of Systems (SSCI, IF: 3.1) as an editorial board member.",
     "link": "https://www.mdpi.com/journal/systems/editors?search=zhen+zhang",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.mdpi.com/journal/systems/editors?search=zhen+zhang"
     ]
@@ -233,7 +204,7 @@
     "content": "Our paper titled \"KRAM: Knowledge-driven robust training against label noise for medication recommendation\" was accepted by Expert Systems with Applications (SCI, EI, 2024 IF=7.5).",
     "link": "https://doi.org/10.1016/j.eswa.2026.131330",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.eswa.2026.131330"
     ]
@@ -242,9 +213,9 @@
     "date": "2026-01-01",
     "category": "Call for Papers",
     "content": "Call For Papers & Abstracts for the Special Session: Artificial Intelligence for Optimization and Decision Making in FLINS-ISKE 2026, July 15-19, 2026, Sydney, Australia.",
-    "link": "https://2026.flins.cc",
+    "link": "https://2026.flins.cc; https://mp.weixin.qq.com/s/GUZPlg6vh_RwemYuF6XweQ",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://2026.flins.cc",
       "https://mp.weixin.qq.com/s/GUZPlg6vh_RwemYuF6XweQ"
@@ -254,9 +225,9 @@
     "date": "2025-12-25",
     "category": "Call for Papers",
     "content": "Call For Papers & Abstracts for the Stream: Intelligent Group Decision Making and Consensus Process in GDN 2026, Katowice, Poland, June 28 – July 1, 2026.",
-    "link": "http://gdnconference.org/gdn2026/streams/?sessionid=-391327434",
+    "link": "http://gdnconference.org/gdn2026/streams/?sessionid=-391327434; https://mp.weixin.qq.com/s/w84ZGOoEh2Ok39vvi-dpjQ",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "http://gdnconference.org/gdn2026/streams/?sessionid=-391327434",
       "https://mp.weixin.qq.com/s/w84ZGOoEh2Ok39vvi-dpjQ"
@@ -268,7 +239,7 @@
     "content": "I was invited to deliver a talk entitled \"An Incremental Preference Elicitation-Based Approach to Learning Potentially Non-Monotonic Preferences in Multi-Criteria Sorting\" at South China Normal University.",
     "link": "https://em.scnu.edu.cn/a/20251215/10970.html",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://em.scnu.edu.cn/a/20251215/10970.html"
     ]
@@ -279,7 +250,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Guangzhou University.",
     "link": "https://bas.gzhu.edu.cn/info/1129/8564.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://bas.gzhu.edu.cn/info/1129/8564.htm"
     ]
@@ -290,7 +261,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Shantou University.",
     "link": "https://mp.weixin.qq.com/s/A1uUGGaqqp9XP88res0Y5A",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/A1uUGGaqqp9XP88res0Y5A"
     ]
@@ -301,7 +272,7 @@
     "content": "I was invited to deliver a talk entitled \"Multi-Granularity Granular-Ball Clustering with Its Applications in Low-Altitude Economy\" at the First Forum on Low-Altitude Economy and Management, hosted by Shandong University, Weihai.",
     "link": "https://shxy.wh.sdu.edu.cn/info/1006/26883.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://shxy.wh.sdu.edu.cn/info/1006/26883.htm"
     ]
@@ -312,7 +283,7 @@
     "content": "I was invited to deliver a talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at University of Shanghai for Science and Technology (USST).",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -323,7 +294,7 @@
     "content": "I was invited to deliver a talk entitled \"An Incremental Preference Elicitation-Based Approach to Learning Potentially Non-Monotonic Preferences in Multi-Criteria Sorting\" at the 2nd Symposium on Digital Decision-Making, hosted by Shanghai University.",
     "link": "https://mp.weixin.qq.com/s/R4Ugr5Srivu8rRrIzh5fug",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/R4Ugr5Srivu8rRrIzh5fug"
     ]
@@ -334,7 +305,7 @@
     "content": "Our paper titled \"Integrating machine learning models to learn potentially non-monotonic preferences for multi-criteria sorting from large-scale assignment examples\" has been selected as one of the recipients of the 2025 Best Paper Award.",
     "link": "https://doi.org/10.1016/j.omega.2024.103219",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.omega.2024.103219"
     ]
@@ -345,7 +316,7 @@
     "content": "Congratulations to Zhuolin Li on successfully completing her Ph.D. thesis defense.",
     "link": "https://mp.weixin.qq.com/s/GyFnl6HYnp43uVc8vZzroA",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/GyFnl6HYnp43uVc8vZzroA"
     ]
@@ -356,7 +327,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Zhejiang Gongshang University.",
     "link": "https://mp.weixin.qq.com/s/Hh7PnDXhOo5fzGd_rze09g",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/Hh7PnDXhOo5fzGd_rze09g"
     ]
@@ -367,7 +338,7 @@
     "content": "I was invited to deliver a talk entitled \"Non-Monotonic Preference Learning for Multi-Criteria Sorting\" at the Second Forum on Intelligent Management, hosted by Shanghai University of Finance and Economics Zhejiang College.",
     "link": "https://mp.weixin.qq.com/s/18rIJnSriWPEOhUmGIad4g",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/18rIJnSriWPEOhUmGIad4g"
     ]
@@ -378,7 +349,7 @@
     "content": "I was invited to deliver a talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at Shanghai Maritime University.",
     "link": "https://sem.shmtu.edu.cn/2025/1030/c7485a281201/page.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://sem.shmtu.edu.cn/2025/1030/c7485a281201/page.htm"
     ]
@@ -389,7 +360,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at the Forum on Game Theory and Intelligent Decision Making, hosted by Northwestern Polytechnical University.",
     "link": "https://mp.weixin.qq.com/s/Vt4Wy0A7quXG9JPOOVX1dQ",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/Vt4Wy0A7quXG9JPOOVX1dQ"
     ]
@@ -400,7 +371,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Xidian University.",
     "link": "http://dm-dut.github.io/images/XIDIAN251031.jpg",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "http://dm-dut.github.io/images/XIDIAN251031.jpg"
     ]
@@ -411,7 +382,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Xi'an University of Technology.",
     "link": "https://sba.xaut.edu.cn/info/1142/7123.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://sba.xaut.edu.cn/info/1142/7123.htm"
     ]
@@ -422,7 +393,7 @@
     "content": "A new paper was accepted by Annals of Operations Research (SCI, IF: 4.5).",
     "link": "https://doi.org/10.1007/s10479-025-06832-0",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1007/s10479-025-06832-0"
     ]
@@ -433,7 +404,7 @@
     "content": "I was invited to deliver a talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at the 27th Chinese Conference on Management Sciences, Harbin.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -444,7 +415,7 @@
     "content": "A new paper was accepted by IEEE Transactions on Systems, Man, and Cybernetics: Systems (SCI, IF: 8.7).",
     "link": "https://doi.org/10.1109/TSMC.2025.3597963",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1109/TSMC.2025.3597963"
     ]
@@ -455,7 +426,7 @@
     "content": "A new paper was accepted by Chinese Journal of Management Science (FMS T1).",
     "link": "https://link.cnki.net/doi/10.16381/j.cnki.issn1003-207x.2024.1896",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://link.cnki.net/doi/10.16381/j.cnki.issn1003-207x.2024.1896"
     ]
@@ -466,7 +437,7 @@
     "content": "I will serve as an editor for the newly launched book series by Springer Nature, entitled \"Artificial Intelligence and Decision Making.\"",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -477,7 +448,7 @@
     "content": "A new paper was accepted by Information Fusion (SCI, IF: 14.8).",
     "link": "https://doi.org/10.1016/j.inffus.2025.103443",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.inffus.2025.103443"
     ]
@@ -488,7 +459,7 @@
     "content": "I was awarded the Springer Nature Editor of Distinction Award 2025 — Author Service Award.",
     "link": "https://mp.weixin.qq.com/s/jxDvUlkNr-VsZ7J5sA4k5g",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/jxDvUlkNr-VsZ7J5sA4k5g"
     ]
@@ -499,7 +470,7 @@
     "content": "I was invited to deliver a talk entitled \"An Incremental Preference Elicitation-Based Approach to Learning Potentially Non-Monotonic Preferences in Multi-Criteria Sorting\" at the Sixth Annual Conference of Intelligent Decision Making and Game Branch, CSOOPEM, Hefei.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -510,7 +481,7 @@
     "content": "I was invited to deliver a talk entitled \"Modeling Personalized Individual Semantics in Multi-Criteria Decision Making\" at Nanjing University of Information Science and Technology.",
     "link": "https://smse.nuist.edu.cn/info/1081/6992.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://smse.nuist.edu.cn/info/1081/6992.htm"
     ]
@@ -521,7 +492,7 @@
     "content": "A new paper was accepted by Information Sciences (SCI, IF: 8.1).",
     "link": "https://doi.org/10.1016/j.ins.2025.122222",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.ins.2025.122222"
     ]
@@ -532,7 +503,7 @@
     "content": "A new paper was accepted by Information Fusion (SCI, IF: 14.8).",
     "link": "https://doi.org/10.1016/j.inffus.2025.103107",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.inffus.2025.103107"
     ]
@@ -543,7 +514,7 @@
     "content": "A new paper was accepted by IEEE Transactions on Cybernetics (SCI, IF: 9.4, ABS 3).",
     "link": "https://doi.org/10.1109/TCYB.2025.3534195",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1109/TCYB.2025.3534195"
     ]
@@ -554,7 +525,7 @@
     "content": "A new paper was accepted by Information Fusion (SCI, IF: 14.8).",
     "link": "https://doi.org/10.1016/j.inffus.2024.102926",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.inffus.2024.102926"
     ]
@@ -565,7 +536,7 @@
     "content": "A new paper was accepted by European Journal of Operational Research (SCI, IF: 6.0, ABS 4).",
     "link": "https://doi.org/10.1016/j.ejor.2024.11.047",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.ejor.2024.11.047"
     ]
@@ -576,7 +547,7 @@
     "content": "A new paper was accepted by Computers & Operations Research (SCI, IF: 4.1).",
     "link": "https://doi.org/10.1016/j.cor.2024.106917",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.cor.2024.106917"
     ]
@@ -587,7 +558,7 @@
     "content": "I was invited to deliver an online talk entitled \"Group Consensus and Preference Learning for Multi-Criteria Sorting\" at China University of Mining and Technology (CUMT).",
     "link": "https://sm.cumt.edu.cn/info/1091/7112.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://sm.cumt.edu.cn/info/1091/7112.htm"
     ]
@@ -598,7 +569,7 @@
     "content": "I was invited to deliver a talk entitled \"Group Consensus and Preference Learning for Multi-Criteria Sorting\" at Jiangsu University of Science and Technology (JUST).",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -607,7 +578,7 @@
     "content": "[10/20/2025] I was invited to deliver a talk entitled \"Group Consensus and Preference Learning for Multi-Criteria Sorting\" at Nanjing University of Aeronautics and Astronautics (NUAA).",
     "link": "https://cem.nuaa.edu.cn/2024/1018/c7576a356118/page.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://cem.nuaa.edu.cn/2024/1018/c7576a356118/page.htm"
     ]
@@ -618,7 +589,7 @@
     "content": "I was invited to deliver a talk entitled \"Modeling Personalized Individual Semantics in Linguistic Decision Making Problems\" at Nanjing Tech Univesity (NJTU).",
     "link": "https://jgy.njtech.edu.cn/info/1011/5076.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://jgy.njtech.edu.cn/info/1011/5076.htm"
     ]
@@ -629,7 +600,7 @@
     "content": "I was invited to deliver a talk entitled \"Group Consensus and Preference Learning for Multi-Criteria Sorting\" at Anhui University of Technology (AHUT).",
     "link": "https://smed.ahut.edu.cn/info/1024/3137.htm",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://smed.ahut.edu.cn/info/1024/3137.htm"
     ]
@@ -640,7 +611,7 @@
     "content": "A new paper was accepted by Omega: The International Journal of Management Science (SCI, IF: 6.7).",
     "link": "https://doi.org/10.1016/j.omega.2024.103219",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.omega.2024.103219"
     ]
@@ -651,7 +622,7 @@
     "content": "I was invited to deliver an online talk entitled \"Modeling Personalized Individual Semantics in Linguistic Decision Making\" at Taiyuan Normal University (TYNU).",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -660,7 +631,7 @@
     "content": "A new paper was accepted by IEEE Transactions on Systems, Man, and Cybernetics: Systems (SCI, IF: 8.6).",
     "link": "https://doi.org/10.1109/TSMC.2024.3472699",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1109/TSMC.2024.3472699"
     ]
@@ -671,7 +642,7 @@
     "content": "I will be a guest editor for the special issue \"AI-supported Decision Making and Recommender Systems\" on Applied Sciences Journal (SCI, IF: 2.5).",
     "link": "https://www.mdpi.com/journal/applsci/special_issues/9FBJS45XR9",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.mdpi.com/journal/applsci/special_issues/9FBJS45XR9"
     ]
@@ -682,7 +653,7 @@
     "content": "A new project was granted by the Natural Science Foundation of Liaoning Province.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -693,7 +664,7 @@
     "content": "I was invited to deliver an online talk entitled \"Modeling Personalized Individual Semantics in Linguistic Decision Making\" at the First Chinese Conference on Artificial Intelligence Logic and the 4th International Conference on Artificial Intelligence Logic and Applications, Lanzhou.",
     "link": "https://mp.weixin.qq.com/s/qoxlOU8UQq_Rx3bWgbX0jA",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/qoxlOU8UQq_Rx3bWgbX0jA"
     ]
@@ -704,7 +675,7 @@
     "content": "I was invited to join in the editorial board of International Journal of Computational Intelligence Systems (SCI, IF: 2.5) as an Area Editor.",
     "link": "https://link.springer.com/journal/44196/editors",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://link.springer.com/journal/44196/editors"
     ]
@@ -715,7 +686,7 @@
     "content": "I was invited to deliver a talk entitled \"Modeling consensus in linguistic group decision making: A personalized individual semantics-based perspective\" at Guangxi Normal University (GXNU).",
     "link": "https://mp.weixin.qq.com/s?__biz=MjM5OTIxMDY1OQ==&mid=2652855715&idx=2&sn=1980d7039e5a61abbd721675857aea70&chksm=bd065579e16b5dd603083d931dace65745c9f70e7fac5485af30b8dd184f2dc394f777c57c9d&scene=27",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s?__biz=MjM5OTIxMDY1OQ==&mid=2652855715&idx=2&sn=1980d7039e5a61abbd721675857aea70&chksm=bd065579e16b5dd603083d931dace65745c9f70e7fac5485af30b8dd184f2dc394f777c57c9d&scene=27"
     ]
@@ -726,7 +697,7 @@
     "content": "A monograph entitled \"Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty\" will be published by Springer Nature.",
     "link": "https://doi.org/10.1007/978-981-97-3584-6",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1007/978-981-97-3584-6"
     ]
@@ -737,7 +708,7 @@
     "content": "A paper was accepted by Engineering Applications of Artificial Intelligence (2022 IF: 8).",
     "link": "https://doi.org/10.1016/j.engappai.2024.108509",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.engappai.2024.108509"
     ]
@@ -748,7 +719,7 @@
     "content": "A paper was accepted by IEEE Transactions on Fuzzy Systems (2022 IF: 11.9).",
     "link": "https://doi.org/10.1109/TFUZZ.2024.3375863",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1109/TFUZZ.2024.3375863"
     ]
@@ -759,7 +730,7 @@
     "content": "I joined in the editorial review board of IEEE Transactions on Engineering Management (ABS 3, FMS-A, SCI/SSCI, IF: 5.8).",
     "link": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10356850&tp=",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10356850&tp="
     ]
@@ -770,7 +741,7 @@
     "content": "I was selected as an outstanding reviewer of Journal of the Operational Research Society for the second time.",
     "link": "https://www.tandfonline.com/journals/tjor20",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.tandfonline.com/journals/tjor20"
     ]
@@ -781,7 +752,7 @@
     "content": "I was invited to deliver a talk entitled \"Modeling consensus in multi-criteria sorting problems under group decision making settings: A minimum-adjustment perspective\" at University of Shanghai for Science and Technology (USST).",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -790,7 +761,7 @@
     "content": "I was invited to join in the editorial board of Group Decision & Negotiation as an Associate Editor from 1 January 2024.",
     "link": "https://link.springer.com/journal/10726/editorial-board",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://link.springer.com/journal/10726/editorial-board"
     ]
@@ -801,7 +772,7 @@
     "content": "I was elevated to be a senior member of IEEE.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -812,7 +783,7 @@
     "content": "A new research project was granted by the National Natural Science Foundation of China (NSFC).",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -823,7 +794,7 @@
     "content": "I was invited to deliver a talk entitled \"Modeling consensus in multi-criteria sorting problems under group decision making settings: A minimum-adjustment perspective\" at Shanghai Maritime University (SHMTU).",
     "link": "https://sem.shmtu.edu.cn/2023/0712/c5222a214640/pagem.psp",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://sem.shmtu.edu.cn/2023/0712/c5222a214640/pagem.psp"
     ]
@@ -834,7 +805,7 @@
     "content": "I was invited to join in the editorial board of Information Fusion Journal (2022 IF: 18.6).",
     "link": "https://www.sciencedirect.com/journal/information-fusion/about/editorial-board",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.sciencedirect.com/journal/information-fusion/about/editorial-board"
     ]
@@ -845,7 +816,7 @@
     "content": "A paper was accepted by Information Fusion (2022 IF: 18.6).",
     "link": "https://doi.org/10.1016/j.inffus.2023.101825",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1016/j.inffus.2023.101825"
     ]
@@ -856,7 +827,7 @@
     "content": "I was invited to deliver a talk entitled \"Threshold-based value-driven method to support consensus reaching in multicriteria group sorting problems: A minimum adjustment perspective\" at Nanjing University of Information Science and Technology (NUIST).",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -865,7 +836,7 @@
     "content": "I was invited to deliver a talk entitled \"Threshold-based value-driven method to support consensus reaching in multicriteria group sorting problems: A minimum adjustment perspective\" at Wuhan University of Information Science and Technology (WHU).",
     "link": "",
     "link_text": "",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": []
   },
   {
@@ -874,7 +845,7 @@
     "content": "A paper was accepted by Journal of the Operational Research Society (2022 IF: 3.6).",
     "link": "https://doi.org/10.1080/01605682.2023.2186806",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1080/01605682.2023.2186806"
     ]
@@ -885,7 +856,7 @@
     "content": "A paper was accepted by IEEE Transactions on Computational Social Systems (2022 IF: 5).",
     "link": "https://doi.org/10.1109/TCSS.2023.3251351",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1109/TCSS.2023.3251351"
     ]
@@ -896,7 +867,7 @@
     "content": "A paper was accepted by Systems Journal (2022 IF: 1.9).",
     "link": "https://www.mdpi.com/2079-8954/11/2/69",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.mdpi.com/2079-8954/11/2/69"
     ]
@@ -907,7 +878,7 @@
     "content": "A paper was accepted by Applied Intelligence (2022 IF: 5.3).",
     "link": "https://doi.org/10.1007/s10489-023-04485-9",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.1007/s10489-023-04485-9"
     ]
@@ -918,7 +889,7 @@
     "content": "I was selected as an excellent reviewer for Journal of Industrial Engineering and Engineering Management, an FMS-T1 journal.",
     "link": "http://glgcxb.zju.edu.cn/home/content/82nce",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "http://glgcxb.zju.edu.cn/home/content/82nce"
     ]
@@ -929,7 +900,7 @@
     "content": "I was selected as an outstanding reviewer for Journal of the Operational Research Society.",
     "link": "https://www.tandfonline.com/journals/tjor20",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.tandfonline.com/journals/tjor20"
     ]
@@ -940,7 +911,7 @@
     "content": "I will organize a special issue entitled \"Preference and Consensus Modeling in Group Decision Making under Complex Contexts\" in Systems with Prof. Jian Wu, Prof. Hengjie Zhang and Dr. Wenyu Yu.",
     "link": "https://www.mdpi.com/journal/systems/special_issues/ZN51HVWR9N",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://www.mdpi.com/journal/systems/special_issues/ZN51HVWR9N"
     ]
@@ -951,7 +922,7 @@
     "content": "I will organize a special issue entitled \"New Trends in Intelligent Group Decision Making and Consensus Modelling (IGDM-CM)\" in Group Decision and Negotiation with Prof. Francisco Chiclana, Prof. Yucheng Dong, Prof. Enrique Herrera-Viedma and Dr. Congcong Li.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -962,7 +933,7 @@
     "content": "I was invited to deliver a talk entitled \"Managing personalized individual semantics and non-cooperative behaviors in social network group decision making\" at the First Symposium on Complex Management Systems hosted by Tianjin University.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]
@@ -973,7 +944,7 @@
     "content": "A paper was accepted by Annals of Operations Research (SCI, 2022 IF: 4.8).",
     "link": "https://link.springer.com/10.1007/s10479-022-04985-w",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://link.springer.com/10.1007/s10479-022-04985-w"
     ]
@@ -984,7 +955,7 @@
     "content": "A paper was accepted by Group Decision and Negotiation (SSCI, 2022 IF: 3.0).",
     "link": "https://link.springer.com/10.1007/s10726-022-09798-7",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "https://link.springer.com/10.1007/s10726-022-09798-7"
     ]
@@ -995,7 +966,7 @@
     "content": "I was invited to deliver a talk entitled \"Modeling consensus in linguistic group decision making: A personalized individual semantics-based perspective\" at Anhui University.",
     "link": "45",
     "link_text": "↗",
-    "show_on_home": "",
+    "show_on_home": "no",
     "links": [
       "45"
     ]

@@ -18,18 +18,6 @@
     "link": "https://lzlloveys.github.io/"
   },
   {
-    "category": "Core Members",
-    "name": "Yuan Gao",
-    "note": "Ph. D.",
-    "link": ""
-  },
-  {
-    "category": "Core Members",
-    "name": "Fengshan Bai",
-    "note": "Postdoctor, School of Economics and Management, DUT",
-    "link": ""
-  },
-  {
     "category": "Current PhD Students",
     "name": "Yijun Chen",
     "note": "School of Economics and Management, DUT, 2026",
@@ -45,6 +33,12 @@
     "category": "Current PhD Students",
     "name": "Zihang Jia",
     "note": "School of Economics and Management, DUT, 2024",
+    "link": "45"
+  },
+  {
+    "category": "Current PhD Students",
+    "name": "Yuan Gao",
+    "note": "School of Economics and Management, DUT, 2021",
     "link": "45"
   },
   {
@@ -129,12 +123,6 @@
     "category": "Current Master Students",
     "name": "Siqi Zhang",
     "note": "School of Data Science and Artificial Intelligence, DUFE, 2023",
-    "link": ""
-  },
-  {
-    "category": "Previous PhD Students",
-    "name": "Yuan Gao",
-    "note": "School of Economics and Management, DUT (graduated in 2026)",
     "link": ""
   },
   {
