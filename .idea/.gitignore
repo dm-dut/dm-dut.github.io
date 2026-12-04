@@ -10,3 +10,7 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+.gitignore
+assets/main1.js
+assets/main-没分割0826.js
+*.md
