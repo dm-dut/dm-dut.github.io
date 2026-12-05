@@ -1,11 +1,5 @@
 [
   {
-    "category": "Previous PhD Students",
-    "name": "Yuan Gao",
-    "note": "School of Economics and Management, DUT (graduated in 2026)",
-    "link": ""
-  },
-  {
     "category": "Director",
     "name": "Zhen Zhang",
     "note": "Professor, Institute of Systems Engineering, DUT",
@@ -26,7 +20,7 @@
   {
     "category": "Core Members",
     "name": "Yuan Gao",
-    "note": "Ph. D, School of Economics and Management, DUT (graduated in 2026)",
+    "note": "Ph. D, School of Economics and Management, DUT",
     "link": ""
   },
   {
@@ -129,6 +123,12 @@
     "category": "Current Master Students",
     "name": "Siqi Zhang",
     "note": "School of Data Science and Artificial Intelligence, DUFE, 2023",
+    "link": ""
+  },
+  {
+    "category": "Previous PhD Students",
+    "name": "Yuan Gao",
+    "note": "School of Economics and Management, DUT (graduated in 2026)",
     "link": ""
   },
   {
