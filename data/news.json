@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-04",
+    "category": "Talk",
+    "content": "I was invited to deliver an online talk entitled \"Multi-View Evidential Preference Learning for Multi-Criteria Sorting\" at Shanghai University.",
+    "link": "",
+    "link_text": "",
+    "show_on_home": "yes",
+    "links": []
+  },
+  {
     "date": "2026-11-10",
     "category": "Talk",
     "content": "I was invited to deliver an online talk entitled \"An Optimization-Driven Framework for Persuader Selection in Social Networks with Opinion Evolution\" at Liaoning Technical University.",
@@ -100,7 +109,7 @@
     "content": "A new research project was granted by the National Natural Science Foundation of China (NSFC). Congratulations to Zhuolin Li.",
     "link": "",
     "link_text": "",
-    "show_on_home": "yes",
+    "show_on_home": "no",
     "links": []
   },
   {
