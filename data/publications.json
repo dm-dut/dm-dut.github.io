@@ -1,47 +1,54 @@
 [
   {
     "type": "Journal Article",
-    "language": "zh",
+    "language": "en",
     "year": "2027",
-    "title": "A multi-criteria sorting method considering confidence levels under heterogeneous preference information",
-    "title_en": "A multi-criteria sorting method considering confidence levels under heterogeneous preference information",
-    "title_zh": "异构偏好信息下考虑自信水平的多准则分类方法",
+    "title": "Preference learning augmented by graph structure for multiple criteria sorting with varying interactions",
+    "title_en": "Preference learning augmented by graph structure for multiple criteria sorting with varying interactions",
+    "title_zh": "Preference learning augmented by graph structure for multiple criteria sorting with varying interactions",
     "authors": [
-      "Li, Zhuolin",
-      "Zhang, Zhen",
+      "Gao, Yuan",
+      "Zhang, Zhen*",
+      "Chen, Yu-wang",
       "Yu, Wenyu*"
     ],
     "authors_en": [
-      "Li, Zhuolin",
-      "Zhang, Zhen",
+      "Gao, Yuan",
+      "Zhang, Zhen*",
+      "Chen, Yu-wang",
       "Yu, Wenyu*"
     ],
     "authors_zh": [
-      "李卓琳",
-      "张震",
-      "于文玉*"
+      "Gao, Yuan",
+      "Zhang, Zhen*",
+      "Chen, Yu-wang",
+      "Yu, Wenyu*"
     ],
-    "corresponding_author_en": "Yu, Wenyu",
-    "corresponding_author_cn": "于文玉",
-    "first_author_en": "Li, Zhuolin",
-    "first_author_cn": "李卓琳",
+    "corresponding_author_en": "Zhang, Zhen; Yu, Wenyu",
+    "corresponding_author_cn": "Zhang, Zhen; Yu, Wenyu",
+    "first_author_en": "Gao, Yuan",
+    "first_author_cn": "Gao, Yuan",
     "first_authors_en": [
-      "Li, Zhuolin"
+      "Gao, Yuan"
     ],
     "first_authors_zh": [
-      "李卓琳"
+      "Gao, Yuan"
     ],
-    "venue": "Chinese Journal of Management Science",
-    "venue_en": "Chinese Journal of Management Science",
-    "venue_zh": "中国管理科学",
+    "venue": "Journal of the Operational Research Society",
+    "venue_en": "Journal of the Operational Research Society",
+    "venue_zh": "Journal of the Operational Research Society",
     "volume": "",
     "issue": "",
     "pages": "",
-    "doi": "10.16381/j.cnki.issn1003-207x.2026.0674",
-    "link": "https://doi.org/10.16381/j.cnki.issn1003-207x.2026.0674",
+    "doi": "",
+    "link": "",
     "indexes": [
-      "CSSCI",
-      "FMS T1"
+      "SCI",
+      "SSCI",
+      "EI",
+      "FMS B",
+      "ABS 3",
+      "2025 IF=2.6"
     ],
     "labels": [],
     "note": "",
@@ -51,16 +58,7 @@
     "address": "",
     "conference_date": "",
     "conference_address": "",
-    "database_id": 31,
-    "google_scholar_citations": "",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:p2g8aNsByqUC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:p2g8aNsByqUC",
-    "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "异构偏好信息下考虑自信水平的多准则分类方法",
-    "citation_source": "author_profile",
-    "source_row": 32
+    "database_id": 11
   },
   {
     "type": "Journal Article",
@@ -133,6 +131,69 @@
   },
   {
     "type": "Journal Article",
+    "language": "zh",
+    "year": "2027",
+    "title": "A multi-criteria sorting method considering confidence levels under heterogeneous preference information",
+    "title_en": "A multi-criteria sorting method considering confidence levels under heterogeneous preference information",
+    "title_zh": "异构偏好信息下考虑自信水平的多准则分类方法",
+    "authors": [
+      "Li, Zhuolin",
+      "Zhang, Zhen",
+      "Yu, Wenyu*"
+    ],
+    "authors_en": [
+      "Li, Zhuolin",
+      "Zhang, Zhen",
+      "Yu, Wenyu*"
+    ],
+    "authors_zh": [
+      "李卓琳",
+      "张震",
+      "于文玉*"
+    ],
+    "corresponding_author_en": "Yu, Wenyu",
+    "corresponding_author_cn": "于文玉",
+    "first_author_en": "Li, Zhuolin",
+    "first_author_cn": "李卓琳",
+    "first_authors_en": [
+      "Li, Zhuolin"
+    ],
+    "first_authors_zh": [
+      "李卓琳"
+    ],
+    "venue": "Chinese Journal of Management Science",
+    "venue_en": "Chinese Journal of Management Science",
+    "venue_zh": "中国管理科学",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.16381/j.cnki.issn1003-207x.2026.0674",
+    "link": "https://doi.org/10.16381/j.cnki.issn1003-207x.2026.0674",
+    "indexes": [
+      "CSSCI",
+      "FMS T1"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 31,
+    "google_scholar_citations": "",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:p2g8aNsByqUC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:p2g8aNsByqUC",
+    "google_scholar_cited_by_url": "",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "异构偏好信息下考虑自信水平的多准则分类方法",
+    "citation_source": "author_profile",
+    "source_row": 32
+  },
+  {
+    "type": "Journal Article",
     "language": "en",
     "year": "2026",
     "title": "Group compromise rankings with indirect preference information: Maximizing pairwise- and rank-based support",
@@ -196,63 +257,6 @@
     "citation_matched_title": "Group compromise rankings with indirect preference information: Maximizing pairwise- and rank-based support",
     "citation_source": "author_profile",
     "source_row": 34
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2026",
-    "title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "title_en": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "title_zh": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "authors": [
-      "Jia, Zihang",
-      "Zhang, Zhen*"
-    ],
-    "authors_en": [
-      "Jia, Zihang",
-      "Zhang, Zhen*"
-    ],
-    "authors_zh": [
-      "Jia, Zihang",
-      "Zhang, Zhen*"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "first_author_en": "Jia, Zihang",
-    "first_author_cn": "Jia, Zihang",
-    "first_authors_en": [
-      "Jia, Zihang"
-    ],
-    "first_authors_zh": [
-      "Jia, Zihang"
-    ],
-    "venue": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
-    "venue_en": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
-    "venue_zh": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "doi": "",
-    "link": "",
-    "indexes": [],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "16-18 October 2026",
-    "conference_address": "Chongqing, China",
-    "database_id": 34,
-    "google_scholar_citations": "",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
-    "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
-    "citation_source": "author_profile",
-    "source_row": 35
   },
   {
     "type": "Journal Article",
@@ -723,6 +727,63 @@
     "citation_matched_title": "Preference learning for multi-criteria sorting with interacting criteria: A framework integrating threshold-based value-driven sorting procedure with attention network",
     "citation_source": "author_profile",
     "source_row": 42
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2026",
+    "title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "title_en": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "title_zh": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "authors": [
+      "Jia, Zihang",
+      "Zhang, Zhen*"
+    ],
+    "authors_en": [
+      "Jia, Zihang",
+      "Zhang, Zhen*"
+    ],
+    "authors_zh": [
+      "Jia, Zihang",
+      "Zhang, Zhen*"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Jia, Zihang",
+    "first_author_cn": "Jia, Zihang",
+    "first_authors_en": [
+      "Jia, Zihang"
+    ],
+    "first_authors_zh": [
+      "Jia, Zihang"
+    ],
+    "venue": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
+    "venue_en": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
+    "venue_zh": "the 2026 International Conference of Granular-Ball Computing (ICGBC 2026)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "link": "",
+    "indexes": [],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "16-18 October 2026",
+    "conference_address": "Chongqing, China",
+    "database_id": 34,
+    "google_scholar_citations": "",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:SP6oXDckpogC",
+    "google_scholar_cited_by_url": "",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "A unified framework for clustering-oriented granular-ball quality assessment based on fuzzy information granules",
+    "citation_source": "author_profile",
+    "source_row": 35
   },
   {
     "type": "Journal Article",
@@ -1472,66 +1533,6 @@
     "source_row": 53
   },
   {
-    "type": "Monograph",
-    "language": "en",
-    "year": "2024",
-    "title": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty - Theories, Methods and Applications",
-    "title_en": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty - Theories, Methods and Applications",
-    "title_zh": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty - Theories, Methods and Applications",
-    "authors": [
-      "Zhang, Zhen",
-      "Yu, Wenyu",
-      "Li, Zhuolin"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Yu, Wenyu",
-      "Li, Zhuolin"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Yu, Wenyu",
-      "Li, Zhuolin"
-    ],
-    "corresponding_author_en": "",
-    "corresponding_author_cn": "",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "Springer Nature",
-    "venue_en": "Springer Nature",
-    "venue_zh": "Springer Nature",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "doi": "10.1007/978-981-97-3584-6",
-    "link": "https://doi.org/10.1007/978-981-97-3584-6",
-    "indexes": [],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "978-981-97-3583-9",
-    "address": "Singapore",
-    "conference_date": "",
-    "conference_address": "",
-    "database_id": 53,
-    "google_scholar_citations": "12",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HoB7MX3m0LUC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HoB7MX3m0LUC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2149861765766021984,7844461162793212216",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty: Theories, Methods and Applications",
-    "citation_source": "author_profile",
-    "source_row": 54
-  },
-  {
     "type": "Journal Article",
     "language": "en",
     "year": "2024",
@@ -1799,6 +1800,66 @@
     "citation_matched_title": "Threshold-based value-driven method to support consensus reaching in multicriteria group sorting problems: A minimum adjustment perspective",
     "citation_source": "author_profile",
     "source_row": 58
+  },
+  {
+    "type": "Monograph",
+    "language": "en",
+    "year": "2024",
+    "title": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty - Theories, Methods and Applications",
+    "title_en": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty - Theories, Methods and Applications",
+    "title_zh": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty - Theories, Methods and Applications",
+    "authors": [
+      "Zhang, Zhen",
+      "Yu, Wenyu",
+      "Li, Zhuolin"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Yu, Wenyu",
+      "Li, Zhuolin"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Yu, Wenyu",
+      "Li, Zhuolin"
+    ],
+    "corresponding_author_en": "",
+    "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "Springer Nature",
+    "venue_en": "Springer Nature",
+    "venue_zh": "Springer Nature",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1007/978-981-97-3584-6",
+    "link": "https://doi.org/10.1007/978-981-97-3584-6",
+    "indexes": [],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "978-981-97-3583-9",
+    "address": "Singapore",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 53,
+    "google_scholar_citations": "12",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HoB7MX3m0LUC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:HoB7MX3m0LUC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2149861765766021984,7844461162793212216",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Modeling Complex Linguistic Information to Support Group Decision Making Under Uncertainty: Theories, Methods and Applications",
+    "citation_source": "author_profile",
+    "source_row": 54
   },
   {
     "type": "Journal Article",
@@ -3345,68 +3406,6 @@
     "source_row": 76
   },
   {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2020",
-    "title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "title_en": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "title_zh": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "authors": [
-      "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu*"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu*"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Li, Zhuolin",
-      "Yu, Wenyu*"
-    ],
-    "corresponding_author_en": "Yu, Wenyu",
-    "corresponding_author_cn": "Yu, Wenyu",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
-    "venue_en": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
-    "venue_zh": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
-    "volume": "",
-    "issue": "",
-    "pages": "327-335",
-    "doi": "10.1142/9789811223334_0040",
-    "link": "https://doi.org/10.1142/9789811223334_0040",
-    "indexes": [
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "18-21 August 2020",
-    "conference_address": "Cologne, Germany",
-    "database_id": 80,
-    "google_scholar_citations": "1",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15983602671244127513",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
-    "citation_source": "author_profile",
-    "source_row": 81
-  },
-  {
     "type": "Journal Article",
     "language": "en",
     "year": "2020",
@@ -3545,6 +3544,139 @@
   {
     "type": "Conference Paper",
     "language": "en",
+    "year": "2020",
+    "title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "title_en": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "title_zh": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "authors": [
+      "Zhang, Zhen",
+      "Li, Zhuolin",
+      "Yu, Wenyu*"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Li, Zhuolin",
+      "Yu, Wenyu*"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Li, Zhuolin",
+      "Yu, Wenyu*"
+    ],
+    "corresponding_author_en": "Yu, Wenyu",
+    "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "venue_en": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "venue_zh": "the 14th International FLINS Conference on Robotics and Artificial Intelligence (FLINS 2020)",
+    "volume": "",
+    "issue": "",
+    "pages": "327-335",
+    "doi": "10.1142/9789811223334_0040",
+    "link": "https://doi.org/10.1142/9789811223334_0040",
+    "indexes": [
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "18-21 August 2020",
+    "conference_address": "Cologne, Germany",
+    "database_id": 80,
+    "google_scholar_citations": "1",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4JMBOYKVnBMC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15983602671244127513",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Some models to improve the worst consistency level of hesitant fuzzy preference relations",
+    "citation_source": "author_profile",
+    "source_row": 81
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2019",
+    "title": "Stable two-sided matching decision making with incomplete fuzzy preference relations: A disappointment theory based approach",
+    "title_en": "Stable two-sided matching decision making with incomplete fuzzy preference relations: A disappointment theory based approach",
+    "title_zh": "Stable two-sided matching decision making with incomplete fuzzy preference relations: A disappointment theory based approach",
+    "authors": [
+      "Zhang, Zhen",
+      "Kou, Xinyue",
+      "Palomares, Iván",
+      "Yu, Wenyu*",
+      "Gao, Junliang"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Kou, Xinyue",
+      "Palomares, Iván",
+      "Yu, Wenyu*",
+      "Gao, Junliang"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Kou, Xinyue",
+      "Palomares, Iván",
+      "Yu, Wenyu*",
+      "Gao, Junliang"
+    ],
+    "corresponding_author_en": "Yu, Wenyu",
+    "corresponding_author_cn": "Yu, Wenyu",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "Applied Soft Computing",
+    "venue_en": "Applied Soft Computing",
+    "venue_zh": "Applied Soft Computing",
+    "volume": "84",
+    "issue": "",
+    "pages": "105730",
+    "doi": "10.1016/j.asoc.2019.105730",
+    "link": "https://doi.org/10.1016/j.asoc.2019.105730",
+    "indexes": [
+      "SCI",
+      "SSCI",
+      "EI",
+      "2025 IF=7.8"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 85,
+    "google_scholar_citations": "73",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mB3voiENLucC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mB3voiENLucC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1434391883244941711",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 0.93,
+    "citation_matched_title": "Stable two-sided matching with incomplete fuzzy preference relations: A disappointment theory based approach",
+    "citation_source": "author_profile",
+    "source_row": 86
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
     "year": "2019",
     "title": "Grey group QUALIFLEX method: Application in project management",
     "title_en": "Grey group QUALIFLEX method: Application in project management",
@@ -3670,77 +3802,6 @@
     "citation_matched_title": "Group decision making with linguistic distribution preference relations: An interval numerical scale-based approach",
     "citation_source": "author_profile",
     "source_row": 85
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2019",
-    "title": "Stable two-sided matching decision making with incomplete fuzzy preference relations: A disappointment theory based approach",
-    "title_en": "Stable two-sided matching decision making with incomplete fuzzy preference relations: A disappointment theory based approach",
-    "title_zh": "Stable two-sided matching decision making with incomplete fuzzy preference relations: A disappointment theory based approach",
-    "authors": [
-      "Zhang, Zhen",
-      "Kou, Xinyue",
-      "Palomares, Iván",
-      "Yu, Wenyu*",
-      "Gao, Junliang"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Kou, Xinyue",
-      "Palomares, Iván",
-      "Yu, Wenyu*",
-      "Gao, Junliang"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Kou, Xinyue",
-      "Palomares, Iván",
-      "Yu, Wenyu*",
-      "Gao, Junliang"
-    ],
-    "corresponding_author_en": "Yu, Wenyu",
-    "corresponding_author_cn": "Yu, Wenyu",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "Applied Soft Computing",
-    "venue_en": "Applied Soft Computing",
-    "venue_zh": "Applied Soft Computing",
-    "volume": "84",
-    "issue": "",
-    "pages": "105730",
-    "doi": "10.1016/j.asoc.2019.105730",
-    "link": "https://doi.org/10.1016/j.asoc.2019.105730",
-    "indexes": [
-      "SCI",
-      "SSCI",
-      "EI",
-      "2025 IF=7.8"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "database_id": 85,
-    "google_scholar_citations": "73",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mB3voiENLucC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:mB3voiENLucC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1434391883244941711",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 0.93,
-    "citation_matched_title": "Stable two-sided matching with incomplete fuzzy preference relations: A disappointment theory based approach",
-    "citation_source": "author_profile",
-    "source_row": 86
   },
   {
     "type": "Conference Paper",
@@ -3872,65 +3933,6 @@
     "citation_matched_title": "A reducibility method for the weak linear bilevel programming problems and a case study in principal-agent",
     "citation_source": "author_profile",
     "source_row": 88
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2018",
-    "title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "title_en": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "title_zh": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "authors": [
-      "Zhang, Zhen",
-      "Yu, Wenyu"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Yu, Wenyu"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Yu, Wenyu"
-    ],
-    "corresponding_author_en": "",
-    "corresponding_author_cn": "",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
-    "venue_en": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
-    "venue_zh": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
-    "volume": "",
-    "issue": "",
-    "pages": "205-212",
-    "doi": "10.1142/9789813273238_0028",
-    "link": "https://doi.org/10.1142/9789813273238_0028",
-    "indexes": [
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "21-24, August 2018",
-    "conference_address": "Belfast, Northern Ireland, UK",
-    "database_id": 88,
-    "google_scholar_citations": "",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
-    "google_scholar_cited_by_url": "",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
-    "citation_source": "author_profile",
-    "source_row": 89
   },
   {
     "type": "Journal Article",
@@ -4133,6 +4135,65 @@
     "source_row": 92
   },
   {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2018",
+    "title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "title_en": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "title_zh": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "authors": [
+      "Zhang, Zhen",
+      "Yu, Wenyu"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Yu, Wenyu"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Yu, Wenyu"
+    ],
+    "corresponding_author_en": "",
+    "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
+    "venue_en": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
+    "venue_zh": "the 13th International FLINS Conference on Data Science and Knowledge Engineering for Sensing Decision Support (FLINS 2018)",
+    "volume": "",
+    "issue": "",
+    "pages": "205-212",
+    "doi": "10.1142/9789813273238_0028",
+    "link": "https://doi.org/10.1142/9789813273238_0028",
+    "indexes": [
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "21-24, August 2018",
+    "conference_address": "Belfast, Northern Ireland, UK",
+    "database_id": 88,
+    "google_scholar_citations": "",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:hC7cP41nSMkC",
+    "google_scholar_cited_by_url": "",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "An optimization-based approach to aggregating multi-granular hesitant fuzzy linguistic term sets",
+    "citation_source": "author_profile",
+    "source_row": 89
+  },
+  {
     "type": "Journal Article",
     "language": "en",
     "year": "2017",
@@ -4202,6 +4263,139 @@
     "citation_matched_title": "Extended TODIM for multi-criteria group decision making based on unbalanced hesitant fuzzy linguistic term sets",
     "citation_source": "author_profile",
     "source_row": 93
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2017",
+    "title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "title_en": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "title_zh": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "authors": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen*",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "Journal of the Operational Research Society",
+    "venue_en": "Journal of the Operational Research Society",
+    "venue_zh": "Journal of the Operational Research Society",
+    "volume": "68",
+    "issue": "12",
+    "pages": "1582-1599",
+    "doi": "10.1057/s41274-016-0171-6",
+    "link": "https://doi.org/10.1057/s41274-016-0171-6",
+    "indexes": [
+      "SCI",
+      "SSCI",
+      "EI",
+      "FMS B",
+      "ABS 3",
+      "2025 IF=2.6"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 96,
+    "google_scholar_citations": "101",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12735040316715338963",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
+    "citation_source": "author_profile",
+    "source_row": 97
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2017",
+    "title": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
+    "title_en": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
+    "title_zh": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
+    "authors": [
+      "Zhang, Zhen",
+      "Guo, Chonghui",
+      "Martínez, Luis"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Guo, Chonghui",
+      "Martínez, Luis"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Guo, Chonghui",
+      "Martínez, Luis"
+    ],
+    "corresponding_author_en": "",
+    "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+    "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+    "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+    "volume": "47",
+    "issue": "11",
+    "pages": "3063-3076",
+    "doi": "10.1109/TSMC.2016.2560521",
+    "link": "https://doi.org/10.1109/TSMC.2016.2560521",
+    "indexes": [
+      "SCI",
+      "SSCI",
+      "EI",
+      "FMS B",
+      "ABS 3",
+      "2025 IF=8.4"
+    ],
+    "labels": [
+      "ESI Highly Cited Paper"
+    ],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 97,
+    "google_scholar_citations": "380",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11724581560371780767,11863460980784271686",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Managing Multigranular Linguistic Distribution Assessments in Large-Scale Multiattribute Group Decision Making",
+    "citation_source": "author_profile",
+    "source_row": 98
   },
   {
     "type": "Conference Paper",
@@ -4394,325 +4588,6 @@
     "citation_matched_title": "A TODIM-based approach to large-scale group decision making with multi-granular unbalanced linguistic information",
     "citation_source": "author_profile",
     "source_row": 96
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2017",
-    "title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "title_en": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "title_zh": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "authors": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_en": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen*",
-      "Guo, Chonghui"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "Journal of the Operational Research Society",
-    "venue_en": "Journal of the Operational Research Society",
-    "venue_zh": "Journal of the Operational Research Society",
-    "volume": "68",
-    "issue": "12",
-    "pages": "1582-1599",
-    "doi": "10.1057/s41274-016-0171-6",
-    "link": "https://doi.org/10.1057/s41274-016-0171-6",
-    "indexes": [
-      "SCI",
-      "SSCI",
-      "EI",
-      "FMS B",
-      "ABS 3",
-      "2025 IF=2.6"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "database_id": 96,
-    "google_scholar_citations": "101",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:aqlVkmm33-oC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12735040316715338963",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Deriving priority weights from intuitionistic multiplicative preference relations under group decision-making settings",
-    "citation_source": "author_profile",
-    "source_row": 97
-  },
-  {
-    "type": "Journal Article",
-    "language": "en",
-    "year": "2017",
-    "title": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
-    "title_en": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
-    "title_zh": "Managing multigranular linguistic distribution assessments in large-scale multiattribute group decision making",
-    "authors": [
-      "Zhang, Zhen",
-      "Guo, Chonghui",
-      "Martínez, Luis"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Guo, Chonghui",
-      "Martínez, Luis"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chonghui",
-      "Martínez, Luis"
-    ],
-    "corresponding_author_en": "",
-    "corresponding_author_cn": "",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-    "venue_en": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-    "venue_zh": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-    "volume": "47",
-    "issue": "11",
-    "pages": "3063-3076",
-    "doi": "10.1109/TSMC.2016.2560521",
-    "link": "https://doi.org/10.1109/TSMC.2016.2560521",
-    "indexes": [
-      "SCI",
-      "SSCI",
-      "EI",
-      "FMS B",
-      "ABS 3",
-      "2025 IF=8.4"
-    ],
-    "labels": [
-      "ESI Highly Cited Paper"
-    ],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "database_id": 97,
-    "google_scholar_citations": "380",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:4TOpqqG69KYC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11724581560371780767,11863460980784271686",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Managing Multigranular Linguistic Distribution Assessments in Large-Scale Multiattribute Group Decision Making",
-    "citation_source": "author_profile",
-    "source_row": 98
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2016",
-    "title": "Group decision making based on acceptably consistent interval multiplicative preference relations",
-    "title_en": "Group decision making based on acceptably consistent interval multiplicative preference relations",
-    "title_zh": "Group decision making based on acceptably consistent interval multiplicative preference relations",
-    "authors": [
-      "Zhang, Zhen*",
-      "Yu, Wenyu",
-      "Guo, Chonghui"
-    ],
-    "authors_en": [
-      "Zhang, Zhen*",
-      "Yu, Wenyu",
-      "Guo, Chonghui"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen*",
-      "Yu, Wenyu",
-      "Guo, Chonghui"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
-    "venue_en": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
-    "venue_zh": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
-    "volume": "",
-    "issue": "",
-    "pages": "165-174",
-    "doi": "10.1007/978-981-10-2857-1_14",
-    "link": "https://doi.org/10.1007/978-981-10-2857-1_14",
-    "indexes": [
-      "EI",
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "4-6 November, 2016",
-    "conference_address": "Kobe, Japan",
-    "database_id": 98,
-    "google_scholar_citations": "1",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qxL8FJ1GzNcC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qxL8FJ1GzNcC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6262665787564546225",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Group decision making based on acceptably consistent interval multiplicative preference relations",
-    "citation_source": "author_profile",
-    "source_row": 99
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2016",
-    "title": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
-    "title_en": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
-    "title_zh": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
-    "authors": [
-      "Zhang, Zhen",
-      "Guo, Chonghui"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Guo, Chonghui"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chonghui"
-    ],
-    "corresponding_author_en": "",
-    "corresponding_author_cn": "",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
-    "venue_en": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
-    "venue_zh": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
-    "volume": "",
-    "issue": "",
-    "pages": "1701-1708",
-    "doi": "10.1109/FUZZ-IEEE.2016.7737895",
-    "link": "https://doi.org/10.1109/FUZZ-IEEE.2016.7737895",
-    "indexes": [
-      "EI",
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "24-29 July, 2016",
-    "conference_address": "Vancouver, Canada",
-    "database_id": 99,
-    "google_scholar_citations": "3",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YOwf2qJgpHMC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YOwf2qJgpHMC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14958465575134283175",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
-    "citation_source": "author_profile",
-    "source_row": 100
-  },
-  {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2016",
-    "title": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
-    "title_en": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
-    "title_zh": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
-    "authors": [
-      "Yu, Wenyu",
-      "Zhong, Qiuyan",
-      "Zhang, Zhen*"
-    ],
-    "authors_en": [
-      "Yu, Wenyu",
-      "Zhong, Qiuyan",
-      "Zhang, Zhen*"
-    ],
-    "authors_zh": [
-      "Yu, Wenyu",
-      "Zhong, Qiuyan",
-      "Zhang, Zhen*"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "first_author_en": "Yu, Wenyu",
-    "first_author_cn": "Yu, Wenyu",
-    "first_authors_en": [
-      "Yu, Wenyu"
-    ],
-    "first_authors_zh": [
-      "Yu, Wenyu"
-    ],
-    "venue": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
-    "venue_en": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
-    "venue_zh": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
-    "volume": "",
-    "issue": "",
-    "pages": "872-879",
-    "doi": "10.1109/FUZZ-IEEE.2016.7737780",
-    "link": "https://doi.org/10.1109/FUZZ-IEEE.2016.7737780",
-    "indexes": [
-      "EI",
-      "ISTP"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "24-29 July, 2016",
-    "conference_address": "Vancouver, Canada",
-    "database_id": 100,
-    "google_scholar_citations": "10",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_kc_bZDykSQC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_kc_bZDykSQC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8896451404131345321",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
-    "citation_source": "author_profile",
-    "source_row": 101
   },
   {
     "type": "Journal Article",
@@ -4959,6 +4834,192 @@
     "citation_matched_title": "Consistency and consensus models for group decision-making with uncertain 2-tuple linguistic preference relations",
     "citation_source": "author_profile",
     "source_row": 106
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2016",
+    "title": "Group decision making based on acceptably consistent interval multiplicative preference relations",
+    "title_en": "Group decision making based on acceptably consistent interval multiplicative preference relations",
+    "title_zh": "Group decision making based on acceptably consistent interval multiplicative preference relations",
+    "authors": [
+      "Zhang, Zhen*",
+      "Yu, Wenyu",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen*",
+      "Yu, Wenyu",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen*",
+      "Yu, Wenyu",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
+    "venue_en": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
+    "venue_zh": "the 17th International Symposium on Knowledge and Systems Sciences (KSS 2016)",
+    "volume": "",
+    "issue": "",
+    "pages": "165-174",
+    "doi": "10.1007/978-981-10-2857-1_14",
+    "link": "https://doi.org/10.1007/978-981-10-2857-1_14",
+    "indexes": [
+      "EI",
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "4-6 November, 2016",
+    "conference_address": "Kobe, Japan",
+    "database_id": 98,
+    "google_scholar_citations": "1",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qxL8FJ1GzNcC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:qxL8FJ1GzNcC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6262665787564546225",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Group decision making based on acceptably consistent interval multiplicative preference relations",
+    "citation_source": "author_profile",
+    "source_row": 99
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2016",
+    "title": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
+    "title_en": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
+    "title_zh": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
+    "authors": [
+      "Zhang, Zhen",
+      "Guo, Chonghui"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Guo, Chonghui"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Guo, Chonghui"
+    ],
+    "corresponding_author_en": "",
+    "corresponding_author_cn": "",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+    "venue_en": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+    "venue_zh": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+    "volume": "",
+    "issue": "",
+    "pages": "1701-1708",
+    "doi": "10.1109/FUZZ-IEEE.2016.7737895",
+    "link": "https://doi.org/10.1109/FUZZ-IEEE.2016.7737895",
+    "indexes": [
+      "EI",
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "24-29 July, 2016",
+    "conference_address": "Vancouver, Canada",
+    "database_id": 99,
+    "google_scholar_citations": "3",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YOwf2qJgpHMC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:YOwf2qJgpHMC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14958465575134283175",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Minimum adjustment-based consistency and consensus models for group decision making with interval pairwise comparison matrices",
+    "citation_source": "author_profile",
+    "source_row": 100
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2016",
+    "title": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
+    "title_en": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
+    "title_zh": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
+    "authors": [
+      "Yu, Wenyu",
+      "Zhong, Qiuyan",
+      "Zhang, Zhen*"
+    ],
+    "authors_en": [
+      "Yu, Wenyu",
+      "Zhong, Qiuyan",
+      "Zhang, Zhen*"
+    ],
+    "authors_zh": [
+      "Yu, Wenyu",
+      "Zhong, Qiuyan",
+      "Zhang, Zhen*"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Yu, Wenyu",
+    "first_author_cn": "Yu, Wenyu",
+    "first_authors_en": [
+      "Yu, Wenyu"
+    ],
+    "first_authors_zh": [
+      "Yu, Wenyu"
+    ],
+    "venue": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+    "venue_en": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+    "venue_zh": "the 2016 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+    "volume": "",
+    "issue": "",
+    "pages": "872-879",
+    "doi": "10.1109/FUZZ-IEEE.2016.7737780",
+    "link": "https://doi.org/10.1109/FUZZ-IEEE.2016.7737780",
+    "indexes": [
+      "EI",
+      "ISTP"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "24-29 July, 2016",
+    "conference_address": "Vancouver, Canada",
+    "database_id": 100,
+    "google_scholar_citations": "10",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_kc_bZDykSQC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:_kc_bZDykSQC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8896451404131345321",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Fusing multi-granular unbalanced hesitant fuzzy linguistic information in group decision making",
+    "citation_source": "author_profile",
+    "source_row": 101
   },
   {
     "type": "Conference Paper",
@@ -5394,65 +5455,6 @@
     "source_row": 112
   },
   {
-    "type": "Conference Paper",
-    "language": "en",
-    "year": "2011",
-    "title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "title_en": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "title_zh": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "authors": [
-      "Zhang, Zhen",
-      "Guo, Chong-Hui*"
-    ],
-    "authors_en": [
-      "Zhang, Zhen",
-      "Guo, Chong-Hui*"
-    ],
-    "authors_zh": [
-      "Zhang, Zhen",
-      "Guo, Chong-Hui*"
-    ],
-    "corresponding_author_en": "Guo, Chong-Hui",
-    "corresponding_author_cn": "Guo, Chong-Hui",
-    "first_author_en": "Zhang, Zhen",
-    "first_author_cn": "Zhang, Zhen",
-    "first_authors_en": [
-      "Zhang, Zhen"
-    ],
-    "first_authors_zh": [
-      "Zhang, Zhen"
-    ],
-    "venue": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
-    "venue_en": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
-    "venue_zh": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
-    "volume": "6889",
-    "issue": "",
-    "pages": "272-283",
-    "doi": "10.1007/978-3-642-23605-1_28",
-    "link": "https://doi.org/10.1007/978-3-642-23605-1_28",
-    "indexes": [
-      "EI"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "7-9 September, 2011",
-    "conference_address": "Lanzhou, China",
-    "database_id": 112,
-    "google_scholar_citations": "11",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=326375489849577616",
-    "citation_updated": "2026-12-05",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
-    "citation_source": "author_profile",
-    "source_row": 113
-  },
-  {
     "type": "Journal Article",
     "language": "zh",
     "year": "2011",
@@ -5691,6 +5693,65 @@
     "citation_matched_title": "Multiple attributes group decision making method based on two-tuple linguistic information processing",
     "citation_source": "author_profile",
     "source_row": 117
+  },
+  {
+    "type": "Conference Paper",
+    "language": "en",
+    "year": "2011",
+    "title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "title_en": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "title_zh": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "authors": [
+      "Zhang, Zhen",
+      "Guo, Chong-Hui*"
+    ],
+    "authors_en": [
+      "Zhang, Zhen",
+      "Guo, Chong-Hui*"
+    ],
+    "authors_zh": [
+      "Zhang, Zhen",
+      "Guo, Chong-Hui*"
+    ],
+    "corresponding_author_en": "Guo, Chong-Hui",
+    "corresponding_author_cn": "Guo, Chong-Hui",
+    "first_author_en": "Zhang, Zhen",
+    "first_author_cn": "Zhang, Zhen",
+    "first_authors_en": [
+      "Zhang, Zhen"
+    ],
+    "first_authors_zh": [
+      "Zhang, Zhen"
+    ],
+    "venue": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
+    "venue_en": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
+    "venue_zh": "the 11th International Workshop on Meta-synthesis and Complex Systems (MCS 2011)",
+    "volume": "6889",
+    "issue": "",
+    "pages": "272-283",
+    "doi": "10.1007/978-3-642-23605-1_28",
+    "link": "https://doi.org/10.1007/978-3-642-23605-1_28",
+    "indexes": [
+      "EI"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "7-9 September, 2011",
+    "conference_address": "Lanzhou, China",
+    "database_id": 112,
+    "google_scholar_citations": "11",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:u5HHmVD_uO8C",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=326375489849577616",
+    "citation_updated": "2026-12-05",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "A hybrid multiple attributes two-sided matching decision making method with incomplete weight information",
+    "citation_source": "author_profile",
+    "source_row": 113
   },
   {
     "type": "Conference Paper",
