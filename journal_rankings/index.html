@@ -1,0 +1,1452 @@
+<!--调用generate_jcr_split_json.py生成jcr各个分类数据，-->
+<!--页面打开时不再加载完整 jcr.json，而是只加载 data/jcr/categories.json。只有选择某个 JCR 分类时，才加载对应分类文件；-->
+<!--只有输入期刊名 / ISSN / eISSN 检索时，才加载轻量索引 data/jcr/index.json-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>期刊目录查询系统</title>
+
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #eef4ff 0%, #f8fafc 45%, #f3f0ff 100%);
+            font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Microsoft YaHei", sans-serif;
+            margin: 0;
+            padding: 10px;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .main-card {
+            background: #fff;
+            max-width: 1280px;
+            margin: 0 auto;
+            height: calc(100vh - 20px);
+            border-radius: 12px;
+            padding: 16px;
+            display: grid;
+            grid-template-columns: 12rem minmax(0, 1fr);
+            gap: 16px;
+            border: 1px solid rgba(13,110,253,0.12);
+            box-shadow: 0 10px 35px rgba(31, 45, 61, 0.12);
+        }
+
+        .catalog-sidebar {
+            min-width: 0;
+            align-self: start;
+            padding: 16px 12px 12px;
+            background: linear-gradient(160deg, #f1f6ff, #faf9ff);
+            border: 1px solid #dbe7ff;
+            border-radius: 12px;
+        }
+
+        .catalog-content {
+            min-width: 0;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+            container-type: inline-size;
+        }
+
+        .catalog-sidebar h1 {
+            font-size: 1.25rem;
+            line-height: 1.3;
+            font-weight: 700;
+            margin: 0 0 10px;
+            padding: 0 12px 12px;
+            border-bottom: 1px solid #dbe7ff;
+            color: #0b5ed7;
+            white-space: nowrap;
+        }
+
+        .search-box {
+            min-width: 0;
+            flex-shrink: 0;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #f7fbff, #ffffff);
+            border: 1px solid #dee2e6;
+            border-left: 5px solid #0d6efd;
+            border-radius: 6px;
+            padding: 4px 12px;
+            box-shadow: inset 0 0 0 1px rgba(13,110,253,0.08);
+        }
+
+        #globalResult {
+            max-height: 250px;
+            overflow-y: auto;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            flex-shrink: 0;
+            display: none;
+            border: 2px solid #0d6efd;
+            background: #fff;
+        }
+
+        .global-table {
+            table-layout: fixed;
+            width: 100%;
+            margin: 0;
+        }
+
+        .global-table th,
+        .global-table td {
+            padding: 10px;
+            vertical-align: middle;
+        }
+
+        .global-table th {
+            background-color: #0d6efd !important;
+            color: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .global-table .col-db { width: 4rem; }
+        .global-table .col-field { width: clamp(8rem, 22vw, 17rem); }
+        .global-table .col-rank,
+        .global-table .col-if { width: 4.5rem; text-align: center; }
+
+        .global-table td.field-cell {
+            white-space: normal !important;
+            word-break: break-word;
+            line-height: 1.2;
+            font-size: 0.95rem;
+        }
+
+        .nav-tabs {
+            display: grid;
+            gap: 5px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-tabs .nav-link {
+            display: block;
+            width: 100%;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            color: #40536e;
+            background: transparent;
+            font-size: 1rem;
+            line-height: 1.35;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+            padding: 10px 12px;
+            text-align: left;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+
+        .nav-tabs .nav-link:hover:not(.active) {
+            color: #0b5ed7;
+            background: #eaf2ff;
+            border-color: #dbe7ff;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: #fff;
+            background: linear-gradient(120deg, #0b5ed7, #6610f2);
+            box-shadow: 0 2px 6px rgba(13,110,253,0.18);
+        }
+
+        .filter-bar {
+            background: linear-gradient(90deg, #f8fbff, #ffffff);
+            padding: 10px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border: 1px solid #dbe7ff;
+            flex-shrink: 0;
+        }
+
+        .tab-content {
+            flex-grow: 1;
+            overflow: hidden;
+        }
+
+        .tab-pane.active {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .table-wrap {
+            flex-grow: 1;
+            overflow-y: auto;
+            border-radius: 10px;
+            border: 1px solid #dbe7ff;
+            box-shadow: inset 0 0 0 1px rgba(13,110,253,0.03);
+        }
+
+        .table {
+            font-size: 0.9rem;
+            width: 100%;
+            margin: 0;
+            table-layout: fixed;
+        }
+
+        .table thead th {
+            position: sticky;
+            top: 0;
+            background: #edf4ff !important;
+            color: #0b5ed7;
+            z-index: 5;
+            border-bottom: 2px solid #dee2e6;
+            padding: 10px 8px;
+            text-align: left;
+            overflow-wrap: anywhere;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        .table tbody td {
+            padding: 8px;
+            text-align: left;
+            overflow-wrap: anywhere;
+            white-space: normal;
+            vertical-align: top;
+            line-height: 1.4;
+        }
+
+        /* Short codes and metrics use fixed widths. Journal titles take the remaining space. */
+        #table-ajg th:nth-child(2) { width: 6rem; }
+        #table-ajg th:nth-child(n+3) { width: 5.75rem; }
+        #table-fms th:nth-child(2) { width: clamp(4rem, 10%, 6.25rem); }
+        #table-fms th:nth-child(3) { width: 6.625rem; }
+        #table-fms th:nth-child(4) { width: 6.125rem; }
+
+        #table-ccf th:first-child { width: 3rem; }
+        #table-ccf :is(th, td):first-child { padding-inline: 4px; }
+        #table-ccf td:first-child {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            font-size: .8125rem;
+        }
+        #table-ccf th:nth-child(3) { width: 23%; }
+        #table-ccf th:nth-child(4) { width: 3rem; }
+        #table-ccf th:nth-child(5) { width: 4.5rem; }
+
+        #table-jcr th:nth-child(2),
+        #table-jcr th:nth-child(3) { width: 5.125rem; }
+        #table-jcr th:nth-child(4) { width: clamp(8rem, 24%, 17rem); }
+        #table-jcr th:nth-child(5) { width: 4.25rem; }
+        #table-jcr th:nth-child(6) { width: 4.5rem; }
+        #table-jcr th:nth-child(7) { width: 5.25rem; }
+        #table-jcr th:nth-child(8) { width: 5.75rem; }
+        #table-jcr th:nth-child(9) { width: 4.5rem; }
+
+        #table-jcr thead th { font-size: .85rem; white-space: nowrap; }
+        #table-jcr :is(th, td):is(:nth-child(2), :nth-child(3)),
+        #table-jcr :is(th, td):nth-child(n+5) { padding-inline: 5px; }
+        #table-jcr td:not(:first-child) { font-size: .85rem; }
+        #table-jcr td:nth-child(4) { padding-inline: 6px; }
+
+        :is(#table-ajg, #table-fms) :is(th,td):nth-child(n+3),
+        #table-ccf :is(th,td):nth-child(n+4),
+        #table-jcr :is(th,td):is(:nth-child(2), :nth-child(3), :nth-child(n+5)) {
+            text-align: center;
+        }
+
+        :is(#table-ajg, #table-fms) td:nth-child(n+3),
+        #table-ccf td:nth-child(n+4),
+        #table-jcr td:is(:nth-child(2), :nth-child(3), :nth-child(n+6)) {
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .table-hover tbody tr:hover {
+            background-color: #eef6ff !important;
+        }
+
+        .table-wrap::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        .table-wrap::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 3px;
+        }
+
+        .table-wrap::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 3px;
+        }
+
+        .table-wrap::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+
+        .badge-rank {
+            display: inline-block;
+            min-width: 38px;
+            padding: 4px 8px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.78rem;
+        }
+
+        .rank-a,
+        .rank-t1,
+        .rank-4,
+        .rank-q1 {
+            background: #ffe8cc;
+            color: #c2410c;
+        }
+
+        .rank-b,
+        .rank-t2,
+        .rank-3,
+        .rank-q2 {
+            background: #dbeafe;
+            color: #1d4ed8;
+        }
+
+        .rank-c,
+        .rank-2,
+        .rank-q3 {
+            background: #dcfce7;
+            color: #15803d;
+        }
+
+        .rank-d,
+        .rank-1,
+        .rank-q4 {
+            background: #f1f5f9;
+            color: #475569;
+        }
+
+        .rank-other {
+            background: #ede9fe;
+            color: #6d28d9;
+        }
+
+        .if-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 8px;
+            background: #fef3c7;
+            color: #92400e;
+            font-weight: 600;
+        }
+
+        .edition-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-weight: 700;
+            font-size: 0.76rem;
+        }
+
+        .db-ajg {
+            background: #111827;
+        }
+
+        .db-ccf {
+            background: #198754;
+        }
+
+        .db-fms {
+            background: #f59e0b;
+            color: #111827;
+        }
+
+        .page-info-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8fbff;
+            border: 1px solid #dbe7ff;
+            border-radius: 8px;
+            padding: 6px 10px;
+            margin: 0 0 8px 0;
+            font-size: 0.86rem;
+            color: #475569;
+            flex-shrink: 0;
+        }
+
+        .page-info-bar .count {
+            font-weight: 700;
+            color: #0b5ed7;
+        }
+
+        .page-pagination {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .page-pagination button {
+            border: 1px solid #d0ddf5;
+            background: #ffffff;
+            color: #0b5ed7;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .page-pagination button:hover:not(:disabled) {
+            background: #edf4ff;
+        }
+
+        .page-pagination button:disabled {
+            color: #adb5bd;
+            background: #f1f3f5;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 1100px) {
+            body {
+                overflow: auto;
+                height: auto;
+            }
+
+            .main-card {
+                height: auto;
+                min-height: calc(100vh - 20px);
+            }
+
+            .page-info-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+        }
+
+        /* Keep the original blue and purple design with local control styles. */
+        *, *::before, *::after { box-sizing: border-box; }
+        body { color: #212529; }
+        button, input, select { font: inherit; }
+        :focus-visible { outline: 2px solid #0d6efd; outline-offset: 2px; }
+        .input-group { display: flex; align-items: center; gap: 8px; }
+        .input-group .form-control { background: transparent; border-color: transparent; min-width: 0; }
+        .form-control, .form-select { width: 100%; min-width: 0; padding: 6px 9px; border: 1px solid #dee2e6; border-radius: 6px; background: #fff; color: #212529; }
+        .btn, .btn-close { cursor: pointer; border-radius: 6px; padding: 6px 13px; white-space: nowrap; }
+        .btn-primary { background: #0d6efd; color: #fff; border: 1px solid #0d6efd; }
+        .btn-primary:hover { background: #0b5ed7; }
+        .btn-close { background: transparent; border: 0; color: #495057; }
+        .filter-bar { display: grid; grid-template-columns: minmax(0,4fr) minmax(0,5fr) minmax(0,3fr); gap: 8px 12px; }
+        .filter-bar label { display: block; margin-bottom: 3px; font-weight: 600; font-size: .85rem; }
+        .text-muted { color: #6c757d; }
+        .text-center { text-align: center; }
+        .py-4, .py-5 { padding: 18px 10px; }
+        .tab-content { min-height: 0; }
+        .tab-pane:not(.active) { display: none; }
+        .table-wrap { min-height: 0; overflow: auto; }
+        .table { border-collapse: separate; border-spacing: 0; }
+        .table tbody td { border-bottom: 1px solid #dee2e6; overflow-wrap: anywhere; }
+        .table-striped tbody tr:nth-child(odd) { background-color: #f8f9fa; }
+        .table-hover tbody tr:hover { background-color: #eef6ff; }
+        .global-table th, .global-table td { padding-inline: 8px; }
+        .global-table :is(th, td):nth-child(n+4) { text-align: center; }
+        #globalResult { overflow: auto; }
+        #globalResult .sticky-top { display: flex; justify-content: space-between; align-items: center; padding: 3px 10px; border-bottom: 1px solid #dee2e6; background: #f8f9fa; }
+        .badge { display: inline-block; padding: 3px 6px; border-radius: 4px; color: #fff; font-size: .78rem; }
+        .badge.db-fms { color: #111827; }
+        @media (max-width: 1100px) {
+            .table-wrap { max-height: 70vh; }
+            .search-box { min-width: 0; }
+        }
+        @container (max-width: 850px) {
+            #table-ajg th:nth-child(2) { width: 4.625rem; }
+            #table-jcr :is(th, td):is(:nth-child(3), :nth-child(5), :nth-child(7), :nth-child(9)) { display: none; }
+        }
+        @media (max-width: 760px) {
+            .main-card { grid-template-columns: minmax(0, 1fr); padding: 12px; gap: 12px; }
+            .catalog-sidebar { padding-top: 10px; }
+            .nav-tabs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.75rem), 1fr)); }
+            .nav-tabs .nav-link { padding: 8px 9px; text-align: center; }
+        }
+        @container (max-width: 580px) {
+            .filter-bar { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+            .filter-bar > div:first-child { grid-column: 1/-1; }
+            .table :is(th, td) { padding-inline: 5px; }
+            .badge-rank, .if-badge { padding-inline: 4px; min-width: 0; }
+            #table-ajg th:nth-child(2) { width: 16%; padding-inline: 3px; }
+            #table-fms th:nth-child(2) { width: 13%; }
+            #table-jcr th:nth-child(4),
+            .global-table .col-field { width: 25%; }
+            #table-jcr thead th { white-space: normal; }
+            #table-ccf :is(th, td):first-child,
+            #table-jcr :is(th, td):nth-child(2) { display: none; }
+            :is(#table-ajg, #table-fms) th:nth-last-child(-n+2) { width: 3.375rem; }
+            #table-ccf th:nth-last-child(-n+2),
+            #table-jcr th:is(:nth-child(6), :nth-child(8)),
+            .global-table :is(.col-db, .col-rank, .col-if) { width: 3rem; }
+        }
+    </style>
+</head>
+
+<body>
+<div class="main-card">
+    <aside class="catalog-sidebar" aria-label="期刊目录导航">
+        <h1>期刊查询系统</h1>
+        <ul class="nav nav-tabs" id="myTab" role="tablist" aria-label="分级目录">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#panel-ajg">AJG 2024</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#panel-ccf">CCF 2026</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#panel-fms">FMS 2025</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#panel-jcr">JCR IF 2025</button>
+            </li>
+        </ul>
+    </aside>
+    <main class="catalog-content">
+        <div class="search-box">
+            <div class="input-group input-group-sm">
+                <input type="text"
+                       id="globalSearchInput"
+                       class="form-control border-0 bg-transparent"
+                       aria-label="跨目录搜索 AJG、CCF 和 FMS"
+                       placeholder="输入关键词，搜索 AJG、CCF 和 FMS"
+                       onkeyup="if(event.keyCode===13) executeGlobalSearch()">
+
+                <button class="btn btn-primary rounded-2 px-4 ms-2"
+                        onclick="executeGlobalSearch()">
+                    跨目录搜索
+                </button>
+            </div>
+        </div>
+
+        <div id="globalResult"></div>
+        <div class="tab-content" id="myTabContent">
+
+        <div class="tab-pane fade show active" id="panel-ajg" role="tabpanel">
+            <div class="filter-bar row g-2 m-0">
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">期刊搜索</label>
+                    <input type="text"
+                           id="search-ajg"
+                           class="form-control"
+                           oninput="debouncedFilterTable('ajg')"
+                           placeholder="输入期刊名称关键词...">
+                </div>
+
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">学科分类</label>
+                    <select id="field-ajg" class="form-select" onchange="filterTable('ajg')">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">级别</label>
+                    <select id="rank-ajg" class="form-select" onchange="filterTable('ajg')">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="page-info-bar">
+                <div id="ajgResultInfo">数据加载中...</div>
+                <div class="page-pagination">
+                    <button id="ajgPrevBtn" onclick="changePage('ajg', -1)">上一页</button>
+                    <span id="ajgPageInfo">第 1 / 1 页</span>
+                    <button id="ajgNextBtn" onclick="changePage('ajg', 1)">下一页</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="table table-hover table-striped" id="table-ajg">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="panel-ccf" role="tabpanel">
+            <div class="filter-bar row g-2 m-0">
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">简称 / 全称搜索</label>
+                    <input type="text"
+                           id="search-ccf"
+                           class="form-control"
+                           oninput="debouncedFilterTable('ccf')"
+                           placeholder="支持简称或全称关键词...">
+                </div>
+
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">领域分类</label>
+                    <select id="field-ccf" class="form-select" onchange="filterTable('ccf')">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">级别</label>
+                    <select id="rank-ccf" class="form-select" onchange="filterTable('ccf')">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="page-info-bar">
+                <div id="ccfResultInfo">数据加载中...</div>
+                <div class="page-pagination">
+                    <button id="ccfPrevBtn" onclick="changePage('ccf', -1)">上一页</button>
+                    <span id="ccfPageInfo">第 1 / 1 页</span>
+                    <button id="ccfNextBtn" onclick="changePage('ccf', 1)">下一页</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="table table-hover table-striped" id="table-ccf">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="panel-fms" role="tabpanel">
+            <div class="filter-bar row g-2 m-0">
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">期刊名称搜索</label>
+                    <input type="text"
+                           id="search-fms"
+                           class="form-control"
+                           oninput="debouncedFilterTable('fms')"
+                           placeholder="输入期刊名称关键词...">
+                </div>
+
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">管理学科</label>
+                    <select id="field-fms" class="form-select" onchange="filterTable('fms')">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">级别</label>
+                    <select id="rank-fms" class="form-select" onchange="filterTable('fms')">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="page-info-bar">
+                <div id="fmsResultInfo">数据加载中...</div>
+                <div class="page-pagination">
+                    <button id="fmsPrevBtn" onclick="changePage('fms', -1)">上一页</button>
+                    <span id="fmsPageInfo">第 1 / 1 页</span>
+                    <button id="fmsNextBtn" onclick="changePage('fms', 1)">下一页</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="table table-hover table-striped" id="table-fms">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="panel-jcr" role="tabpanel">
+            <div class="filter-bar row g-2 m-0">
+                <div class="col-4">
+                    <label class="small fw-bold text-muted">期刊 / ISSN / eISSN 搜索</label>
+                    <input type="text"
+                           id="search-jcr"
+                           class="form-control"
+                           oninput="debouncedFilterTable('jcr')"
+                           placeholder="Journal name / ISSN / eISSN">
+                </div>
+
+                <div class="col-5">
+                    <label class="small fw-bold text-muted">JCR Category</label>
+                    <select id="field-jcr" class="form-select" onchange="filterTable('jcr')">
+                        <option value="">全部分类</option>
+                    </select>
+                </div>
+
+                <div class="col-3">
+                    <label class="small fw-bold text-muted">JIF Quartile</label>
+                    <select id="rank-jcr" class="form-select" onchange="filterTable('jcr')">
+                        <option value="">全部</option>
+                        <option value="Q1">Q1</option>
+                        <option value="Q2">Q2</option>
+                        <option value="Q3">Q3</option>
+                        <option value="Q4">Q4</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="page-info-bar">
+                <div id="jcrResultInfo">可直接输入期刊名 / ISSN / eISSN 进行全局查询，也可选择 JCR Category 浏览分类</div>
+                <div class="page-pagination">
+                    <button id="jcrPrevBtn" onclick="changePage('jcr', -1)">上一页</button>
+                    <span id="jcrPageInfo">第 1 / 1 页</span>
+                    <button id="jcrNextBtn" onclick="changePage('jcr', 1)">下一页</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="table table-hover table-striped" id="table-jcr">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+    </main>
+</div>
+
+
+
+<script>
+
+let dataAJG = [], dataCCF = [], dataFMS = [];
+
+let jcrCategories = [];
+let jcrIndexData = null;
+let jcrCategoryCache = {};
+let jcrFilterRequest = 0;
+
+let currentPageData = {
+    ajg: [],
+    ccf: [],
+    fms: [],
+    jcr: []
+};
+
+let currentPageNo = {
+    ajg: 1,
+    ccf: 1,
+    fms: 1,
+    jcr: 1
+};
+
+const PAGE_SIZE = {
+    ajg: 200,
+    ccf: 200,
+    fms: 200,
+    jcr: 200
+};
+
+let filterTimers = {};
+
+const PRIORITY_JCR_CATEGORY = "OPERATIONS RESEARCH & MANAGEMENT SCIENCE";
+
+const JCR_COLS = [
+    'Journal name',
+    'ISSN',
+    'eISSN',
+    'Category',
+    'Edition',
+    '2025 JIF',
+    '5-year JIF',
+    'JIF quartile',
+    'JIF rank'
+];
+
+function norm(v) {
+    return String(v ?? '')
+        .trim()
+        .replace(/\u3000/g, ' ')
+        .replace(/\s+/g, ' ')
+        .toLowerCase();
+}
+
+function normCategory(v) {
+    return norm(v).replace(/&/g, 'and');
+}
+
+function getVal(item, keys) {
+    for (const k of keys) {
+        if (item[k] !== undefined && item[k] !== null && String(item[k]).trim() !== '') {
+            return String(item[k]).trim();
+        }
+    }
+
+    return '';
+}
+
+function escapeHTML(v) {
+    return String(v ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+}
+
+function fuzzyMatch(item, keys, query) {
+    const q = norm(query);
+
+    if (!q) {
+        return true;
+    }
+
+    const searchStr = norm(keys.map(k => getVal(item, [k])).join(' '));
+    const searchStrNoHyphen = searchStr.replace(/-/g, '');
+    const keywords = q.split(/\s+/).filter(Boolean);
+
+    return keywords.every(kw => {
+        const kwNorm = norm(kw);
+        const kwNoHyphen = kwNorm.replace(/-/g, '');
+
+        return searchStr.includes(kwNorm) || searchStrNoHyphen.includes(kwNoHyphen);
+    });
+}
+
+function debouncedFilterTable(type) {
+    clearTimeout(filterTimers[type]);
+
+    filterTimers[type] = setTimeout(() => {
+        filterTable(type);
+    }, 180);
+}
+
+function valueMatch(item, keys, selectedVal) {
+    const selected = norm(selectedVal);
+
+    if (!selected) {
+        return true;
+    }
+
+    const actual = norm(getVal(item, keys));
+
+    if (!actual) {
+        return false;
+    }
+
+    if (actual === selected) {
+        return true;
+    }
+
+    const parts = actual
+        .split(/[;,，；、|/]/)
+        .map(s => s.trim())
+        .filter(Boolean);
+
+    return parts.includes(selected);
+}
+
+function categoryMatch(item, selectedVal) {
+    const selected = normCategory(selectedVal);
+
+    if (!selected) {
+        return true;
+    }
+
+    const actual = normCategory(getVal(item, ['Category']));
+
+    if (!actual) {
+        return false;
+    }
+
+    return actual === selected;
+}
+
+async function loadJSON(path) {
+    const res = await fetch(path, {cache:'no-cache'});
+
+    if (!res.ok) {
+        throw new Error(path + ' 加载失败：' + res.status);
+    }
+
+    return await res.json();
+}
+const DATA_ROOT = "../data";
+let catalogueYears = {ajg:2024, ccf:2026, fms:2025, jcr:2025};
+function showCatalogueYears(years) {
+    Object.keys(catalogueYears).forEach(type => {
+        if (Number.isInteger(years[type])) catalogueYears[type] = years[type];
+    });
+    const names = {ajg:"AJG", ccf:"CCF", fms:"FMS", jcr:"JCR IF"};
+    Object.keys(names).forEach(type => {
+        const tab = document.querySelector(`[data-bs-target="#panel-${type}"]`);
+        if(tab) tab.textContent = names[type]+" "+catalogueYears[type];
+    });
+}
+function columnLabel(column) {
+    if (column === "AJG 2024") return "AJG " + catalogueYears.ajg;
+    if (column === "FMS等级2025") return "FMS等级" + catalogueYears.fms;
+    if (column === "2025 JIF") return catalogueYears.jcr + " JIF";
+    return column;
+}
+async function loadAllData() {
+    try {
+        const [res1, res2, res3, res4, years] = await Promise.all([
+    loadJSON(`${DATA_ROOT}/ajg.json`),
+    loadJSON(`${DATA_ROOT}/ccf.json`),
+    loadJSON(`${DATA_ROOT}/fms.json`),
+    loadJSON(`${DATA_ROOT}/jcr/categories.json`),
+    loadJSON(`${DATA_ROOT}/catalog_years.json`).catch(() => ({}))
+        ]);
+
+        showCatalogueYears(years);
+        dataAJG = res1;
+        dataCCF = res2;
+        dataFMS = res3;
+        jcrCategories = sortJCRCategories(res4);
+
+        populateFilters();
+
+        renderPagedTable('ajg', dataAJG, 1);
+        renderPagedTable('ccf', dataCCF, 1);
+        renderPagedTable('fms', dataFMS, 1);
+        renderJCRPrompt();
+
+        const tabs = [...document.querySelectorAll('[data-bs-toggle="tab"]')];
+        let initialJCRCategory = getJCRCategoryMeta(PRIORITY_JCR_CATEGORY);
+        const selectTab = async selected => {
+            for (const button of tabs) {
+                const enabled = button===selected;
+                button.classList.toggle("active",enabled);
+                button.setAttribute("aria-selected",String(enabled));
+                const panel = document.querySelector(button.dataset.bsTarget);
+                panel.classList.toggle("active",enabled);
+                panel.classList.toggle("show",enabled);
+            }
+            if (selected.dataset.bsTarget === '#panel-jcr' && initialJCRCategory) {
+                document.getElementById('field-jcr').value = initialJCRCategory.Category;
+                initialJCRCategory = undefined;
+                renderJCRPrompt('正在加载运筹学与管理科学期刊…');
+                await filterJCRTable();
+            }
+        };
+        for (const button of tabs) {
+            button.setAttribute("role","tab");
+            button.onclick = () => selectTab(button);
+            button.onkeydown = event => {
+                if (!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(event.key)) return;
+                event.preventDefault();
+                const next=tabs[(tabs.indexOf(button)+(["ArrowRight","ArrowDown"].includes(event.key)?1:-1)+tabs.length)%tabs.length];
+                selectTab(next);
+                next.focus();
+            };
+        }
+        const linked = tabs.find(button => button.dataset.bsTarget === '#panel-' + location.hash.slice(1));
+        await selectTab(linked || tabs[0]);
+
+    } catch (err) {
+        console.error("数据加载失败", err);
+        const message=document.getElementById("ajgResultInfo");
+        message.textContent="暂时无法加载期刊目录，请重新加载页面。";
+    }
+}
+
+function sortJCRCategories(list) {
+    return [...list].sort((a, b) => {
+        const ca = a.Category || "";
+        const cb = b.Category || "";
+
+        const aPriority = normCategory(ca) === normCategory(PRIORITY_JCR_CATEGORY) ? 0 : 1;
+        const bPriority = normCategory(cb) === normCategory(PRIORITY_JCR_CATEGORY) ? 0 : 1;
+
+        if (aPriority !== bPriority) {
+            return aPriority - bPriority;
+        }
+
+        return ca.localeCompare(cb);
+    });
+}
+
+function executeGlobalSearch() {
+    const query = document.getElementById('globalSearchInput').value.trim();
+    const resultDiv = document.getElementById('globalResult');
+
+    if (!query) {
+        resultDiv.style.display = "none";
+        resultDiv.innerHTML = "";
+        return;
+    }
+
+    const resAJG = dataAJG.filter(i =>
+        fuzzyMatch(i, ['Journal Title', 'Field', 'AJG 2024', '影响因子'], query)
+    );
+
+    const resCCF = dataCCF.filter(i =>
+        fuzzyMatch(i, ['全称', '简称', '分类', '级别', '影响因子'], query)
+    );
+
+    const resFMS = dataFMS.filter(i =>
+        fuzzyMatch(i, ['期刊名称', '学科', 'FMS等级2025', 'FMS等级 2025', '影响因子'], query)
+    );
+
+    const total = resAJG.length + resCCF.length + resFMS.length;
+    resultDiv.style.display = "block";
+
+    let html = `
+        <div class="bg-light p-2 d-flex justify-content-between border-bottom sticky-top">
+            <span class="ms-2">检索到 <b>${total}</b> 条结果</span>
+            <button class="btn-close btn-sm me-2" onclick="document.getElementById('globalResult').style.display='none'" aria-label="关闭搜索结果">×</button>
+        </div>
+
+        <table class="table table-sm table-hover align-middle mb-0 global-table">
+            <thead>
+                <tr>
+                    <th class="col-db">库</th>
+                    <th class="col-name">期刊全称</th>
+                    <th class="col-field">分类 / 学科</th>
+                    <th class="col-rank">级别</th>
+                    <th class="col-if">IF</th>
+                </tr>
+            </thead>
+            <tbody>
+    `;
+
+    const pushRows = (list, db) => {
+        list.forEach(i => {
+            const badge = db === 'AJG'
+                ? 'db-ajg'
+                : (db === 'CCF' ? 'db-ccf' : 'db-fms');
+
+            const name = db === 'CCF'
+                ? getVal(i, ['全称'])
+                : getVal(i, ['Journal Title', '期刊名称']);
+
+            const field = getVal(i, ['Field', '分类', '学科']) || '-';
+            const rank = getVal(i, ['AJG 2024', '级别', 'FMS等级2025', 'FMS等级 2025']) || '-';
+            const impact = getVal(i, ['影响因子']) || '-';
+
+            html += `
+                <tr>
+                    <td><span class="badge ${badge}">${db}</span></td>
+                    <td title="${escapeHTML(name)}"><strong>${escapeHTML(name)}</strong></td>
+                    <td class="field-cell" title="${escapeHTML(field)}">${escapeHTML(field)}</td>
+                    <td class="text-center"><b class="text-primary">${escapeHTML(rank)}</b></td>
+                    <td class="text-center">${escapeHTML(impact)}</td>
+                </tr>
+            `;
+        });
+    };
+
+    pushRows(resAJG, 'AJG');
+    pushRows(resCCF, 'CCF');
+    pushRows(resFMS, 'FMS');
+
+    if (total === 0) {
+        html += `<tr><td colspan="5" class="text-center text-muted py-4">无记录</td></tr>`;
+    }
+
+    html += `</tbody></table>`;
+    resultDiv.innerHTML = html;
+}
+
+function resetAndShowFullTable(type) {
+    const searchInput = document.getElementById(`search-${type}`);
+    const fieldSelect = document.getElementById(`field-${type}`);
+    const rankSelect = document.getElementById(`rank-${type}`);
+
+    if (searchInput) {
+        searchInput.value = "";
+    }
+
+    if (fieldSelect) {
+        fieldSelect.value = "";
+    }
+
+    if (rankSelect) {
+        rankSelect.value = "";
+    }
+
+    if (type === "ajg") {
+        renderPagedTable("ajg", dataAJG, 1);
+    } else if (type === "ccf") {
+        renderPagedTable("ccf", dataCCF, 1);
+    } else if (type === "fms") {
+        renderPagedTable("fms", dataFMS, 1);
+    } else if (type === "jcr") {
+        renderJCRPrompt();
+    }
+}
+
+function getCols(type) {
+    if (type === 'ajg') {
+        return ['Journal Title', 'Field', 'AJG 2024', '影响因子'];
+    }
+
+    if (type === 'ccf') {
+        return ['简称', '全称', '分类', '级别', '影响因子'];
+    }
+
+    if (type === 'fms') {
+        return ['期刊名称', '学科', 'FMS等级2025', '影响因子'];
+    }
+
+    return JCR_COLS;
+}
+
+function renderPagedTable(type, data, page = 1) {
+    currentPageData[type] = data || [];
+
+    const total = currentPageData[type].length;
+    const pageSize = PAGE_SIZE[type] || 200;
+    const totalPages = Math.max(1, Math.ceil(total / pageSize));
+
+    currentPageNo[type] = Math.min(Math.max(1, page), totalPages);
+
+    const start = (currentPageNo[type] - 1) * pageSize;
+    const end = start + pageSize;
+    const pageData = currentPageData[type].slice(start, end);
+
+    renderTable(type, pageData, getCols(type));
+    updatePageInfo(type, total, start, Math.min(end, total), totalPages);
+}
+
+function updatePageInfo(type, total, start, end, totalPages) {
+    const info = document.getElementById(`${type}ResultInfo`);
+    const pageInfo = document.getElementById(`${type}PageInfo`);
+    const prevBtn = document.getElementById(`${type}PrevBtn`);
+    const nextBtn = document.getElementById(`${type}NextBtn`);
+
+    if (info) {
+        if (total === 0) {
+            info.innerHTML = `共 <span class="count">0</span> 条结果`;
+        } else {
+            info.innerHTML = `共 <span class="count">${total}</span> 条结果，当前显示第 <span class="count">${start + 1}</span>–<span class="count">${end}</span> 条`;
+        }
+    }
+
+    if (pageInfo) {
+        pageInfo.textContent = `第 ${currentPageNo[type]} / ${totalPages} 页`;
+    }
+
+    if (prevBtn) {
+        prevBtn.disabled = currentPageNo[type] <= 1;
+    }
+
+    if (nextBtn) {
+        nextBtn.disabled = currentPageNo[type] >= totalPages;
+    }
+}
+
+function changePage(type, delta) {
+    renderPagedTable(type, currentPageData[type], currentPageNo[type] + delta);
+}
+
+async function filterTable(type) {
+    if (type === 'jcr') {
+        await filterJCRTable();
+        return;
+    }
+
+    const searchVal = document.getElementById(`search-${type}`).value.trim();
+    const fieldVal = document.getElementById(`field-${type}`).value;
+    const rankVal = document.getElementById(`rank-${type}`).value;
+
+    let source, keys, fKeys, rKeys;
+
+    if (type === 'ajg') {
+        source = dataAJG;
+        keys = ['Journal Title'];
+        fKeys = ['Field'];
+        rKeys = ['AJG 2024'];
+
+    } else if (type === 'ccf') {
+        source = dataCCF;
+        keys = ['全称', '简称'];
+        fKeys = ['分类'];
+        rKeys = ['级别'];
+
+    } else {
+        source = dataFMS;
+        keys = ['期刊名称'];
+        fKeys = ['学科'];
+        rKeys = ['FMS等级2025', 'FMS等级 2025'];
+    }
+
+    const filtered = source.filter(i => {
+        const mName = fuzzyMatch(i, keys, searchVal);
+        const mField = valueMatch(i, fKeys, fieldVal);
+        const mRank = valueMatch(i, rKeys, rankVal);
+
+        return mName && mField && mRank;
+    });
+
+    renderPagedTable(type, filtered, 1);
+}
+
+function renderJCRPrompt(message = '可直接输入期刊名 / ISSN / eISSN 进行全局查询，也可选择 JCR Category 浏览分类') {
+    currentPageData.jcr = [];
+    currentPageNo.jcr = 1;
+
+    renderTable('jcr', [], JCR_COLS);
+
+    const info = document.getElementById('jcrResultInfo');
+    const pageInfo = document.getElementById('jcrPageInfo');
+    const prevBtn = document.getElementById('jcrPrevBtn');
+    const nextBtn = document.getElementById('jcrNextBtn');
+
+    if (info) {
+        info.textContent = message;
+    }
+
+    if (pageInfo) {
+        pageInfo.textContent = `第 1 / 1 页`;
+    }
+
+    if (prevBtn) {
+        prevBtn.disabled = true;
+    }
+
+    if (nextBtn) {
+        nextBtn.disabled = true;
+    }
+}
+
+function getJCRCategoryMeta(categoryName) {
+    const selected = normCategory(categoryName);
+
+    return jcrCategories.find(item =>
+        normCategory(item.Category) === selected
+    );
+}
+
+async function loadJCRCategory(categoryName) {
+    const meta = getJCRCategoryMeta(categoryName);
+
+    if (!meta) {
+        return [];
+    }
+
+    const cacheKey = meta.file;
+
+    if (jcrCategoryCache[cacheKey]) {
+        return jcrCategoryCache[cacheKey];
+    }
+
+    const data = await loadJSON(`${DATA_ROOT}/jcr/` + meta.file);
+    jcrCategoryCache[cacheKey] = data;
+
+    return data;
+}
+
+async function loadJCRIndex() {
+    if (jcrIndexData) {
+        return jcrIndexData;
+    }
+
+    jcrIndexData = await loadJSON(`${DATA_ROOT}/jcr/index.json`);
+
+    return jcrIndexData;
+}
+
+function expandJCRIndex(indexData) {
+    const rows = [];
+
+    indexData.forEach(item => {
+        const common = {
+            "Journal name": getVal(item, ['Journal name']),
+            "ISSN": getVal(item, ['ISSN']),
+            "eISSN": getVal(item, ['eISSN']),
+            "2025 JIF": getVal(item, ['2025 JIF']),
+            "5-year JIF": getVal(item, ['5-year JIF'])
+        };
+
+        const categories = item.categories || [];
+
+        if (categories.length === 0) {
+            rows.push({
+                ...common,
+                "Category": "",
+                "Edition": "",
+                "JIF quartile": "",
+                "JIF rank": ""
+            });
+        } else {
+            categories.forEach(cat => {
+                rows.push({
+                    ...common,
+                    "Category": getVal(cat, ['Category']),
+                    "Edition": getVal(cat, ['Edition']),
+                    "JIF quartile": getVal(cat, ['JIF quartile']),
+                    "JIF rank": getVal(cat, ['JIF rank'])
+                });
+            });
+        }
+    });
+
+    return rows;
+}
+
+async function filterJCRTable() {
+    const request = ++jcrFilterRequest;
+    const searchVal = document.getElementById('search-jcr').value.trim();
+    const categoryVal = document.getElementById('field-jcr').value;
+    const rankVal = document.getElementById('rank-jcr').value;
+
+    if (!categoryVal && !searchVal && !rankVal) {
+        renderJCRPrompt();
+        return;
+    }
+
+    try {
+        const source = categoryVal ? await loadJCRCategory(categoryVal) : expandJCRIndex(await loadJCRIndex());
+        if (request !== jcrFilterRequest) return;
+
+        const filtered = source.filter(item =>
+            fuzzyMatch(item, ['Journal name', 'ISSN', 'eISSN'], searchVal)
+            && valueMatch(item, ['JIF quartile'], rankVal)
+        );
+        renderPagedTable('jcr', filtered, 1);
+    } catch (err) {
+        if (request !== jcrFilterRequest) return;
+        console.error('JCR 数据加载失败', err);
+        renderJCRPrompt('暂时无法加载 JCR 数据，请重新选择分类或搜索。');
+    }
+}
+
+function renderTable(type, data, cols) {
+    const thead = document.querySelector(`#table-${type} thead`);
+    const tbody = document.querySelector(`#table-${type} tbody`);
+
+    thead.innerHTML = `<tr>${cols.map(c => `<th scope="col">${escapeHTML(columnLabel(c))}</th>`).join('')}</tr>`;
+
+    if (!data || data.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="${cols.length}" class="text-center text-muted py-5">无记录</td></tr>`;
+        return;
+    }
+
+    tbody.innerHTML = data.map(row => {
+        return `<tr>${cols.map(c => {
+            let value = getVal(row, [c]);
+
+            if (!value && c === 'FMS等级2025') {
+                value = getVal(row, ['FMS等级2025', 'FMS等级 2025']);
+            }
+
+            if (!value) {
+                value = '-';
+            }
+
+            return `<td title="${escapeHTML(value)}">${formatCell(c, value)}</td>`;
+        }).join('')}</tr>`;
+    }).join('');
+}
+
+function rankClass(value) {
+    const v = String(value || '').trim().toLowerCase();
+
+    if (v === 't1') return 'rank-t1';
+    if (v === 't2') return 'rank-t2';
+    if (v === 'a' || v === 'a*' || v === '4' || v === '4*') return 'rank-a';
+    if (v === 'b' || v === '3') return 'rank-b';
+    if (v === 'c' || v === '2') return 'rank-c';
+    if (v === 'd' || v === '1') return 'rank-d';
+    if (v === 'q1') return 'rank-q1';
+    if (v === 'q2') return 'rank-q2';
+    if (v === 'q3') return 'rank-q3';
+    if (v === 'q4') return 'rank-q4';
+
+    return 'rank-other';
+}
+
+function formatCell(col, value) {
+    const v = value || '-';
+
+    if (
+        col === '级别' ||
+        col === 'AJG 2024' ||
+        col === 'FMS等级2025' ||
+        col === 'FMS等级 2025' ||
+        col === 'JIF quartile'
+    ) {
+        return `<span class="badge-rank ${rankClass(v)}">${escapeHTML(v)}</span>`;
+    }
+
+    if (
+        (col === '影响因子' ||
+         col === '2025 JIF' ||
+         col === '5-year JIF') &&
+        v !== '-'
+    ) {
+        return `<span class="if-badge">${escapeHTML(v)}</span>`;
+    }
+
+    if (col === 'Edition' && v !== '-') {
+        return `<span class="edition-badge">${escapeHTML(v)}</span>`;
+    }
+
+    return escapeHTML(v);
+}
+
+function populateFilters() {
+    const cfgs = [
+        {
+            id: 'ajg',
+            data: dataAJG,
+            fKeys: ['Field'],
+            rKeys: ['AJG 2024']
+        },
+        {
+            id: 'ccf',
+            data: dataCCF,
+            fKeys: ['分类'],
+            rKeys: ['级别']
+        },
+        {
+            id: 'fms',
+            data: dataFMS,
+            fKeys: ['学科'],
+            rKeys: ['FMS等级2025', 'FMS等级 2025']
+        }
+    ];
+
+    cfgs.forEach(c => {
+        const fS = document.getElementById(`field-${c.id}`);
+        const rS = document.getElementById(`rank-${c.id}`);
+
+        while (fS.options.length > 1) {
+            fS.remove(1);
+        }
+
+        while (rS.options.length > 1) {
+            rS.remove(1);
+        }
+
+        const fields = [...new Set(
+            c.data
+                .map(i => getVal(i, c.fKeys))
+                .filter(Boolean)
+        )].sort((a, b) => a.localeCompare(b));
+
+        fields.forEach(v => fS.add(new Option(v, v)));
+
+        const ranks = [...new Set(
+            c.data
+                .map(i => getVal(i, c.rKeys))
+                .filter(Boolean)
+        )].sort();
+
+        ranks.forEach(v => rS.add(new Option(v, v)));
+    });
+
+    populateJCRCategoryFilter();
+}
+
+function populateJCRCategoryFilter() {
+    const select = document.getElementById('field-jcr');
+
+    while (select.options.length > 1) {
+        select.remove(1);
+    }
+
+    jcrCategories.forEach(item => {
+        const label = `${item.Category} (${item.count})`;
+        const option = new Option(label, item.Category);
+        select.add(option);
+    });
+}
+
+window.addEventListener('load', loadAllData);
+</script>
+</body>
+</html>

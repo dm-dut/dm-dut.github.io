@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal List</title>
+<style>
+:root{
+  --bg:#f6f9fc;
+  --panel:#ffffff;
+  --line:#e9f0f6;
+  --line-soft:#eef4f8;
+  --text:#26384a;
+  --muted:#8191a2;
+  --blue:#2f6f9f;
+  --blue-2:#3f82b4;
+  --blue-soft:#edf6ff;
+  --link:#3e5f7a;
+  --shadow:0 14px 34px rgba(30,70,110,.045);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","Noto Sans SC",Arial,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(circle at 8% -8%, rgba(66,126,180,.055), transparent 34%),
+    radial-gradient(circle at 94% 0%, rgba(80,150,170,.035), transparent 30%),
+    linear-gradient(180deg,#fbfdff 0%,#f7fafc 52%,#f2f6fa 100%);
+}
+
+.container{max-width:1280px;margin:0 auto;padding:34px 24px 48px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:20px}
+.title-group{display:flex;align-items:center;gap:16px;min-width:0;flex:1 1 auto}
+h1{margin:0;font-size:30px;letter-spacing:.2px;color:#1f3f5d;font-weight:720}
+.header-link{
+  display:inline-flex;align-items:center;white-space:nowrap;text-decoration:none;
+  border:1px solid #d5e7ec;background:linear-gradient(180deg,#f4fbfc 0%,#edf7f9 100%);
+  color:#3c6d79;border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:620;
+  box-shadow:0 4px 12px rgba(50,105,120,.055);transition:all .18s ease
+}
+.header-link:hover{background:#e8f6f8;border-color:#badce4;color:#2d6470;transform:translateY(-1px)}
+.searchbar{flex:1 1 210px;min-width:0;max-width:420px;position:relative}
+.searchbar input{
+  width:100%;height:42px;border:1px solid #dfeaf3;border-radius:14px;
+  background:rgba(255,255,255,.96);color:var(--text);padding:0 16px 0 40px;outline:none;
+  box-shadow:0 4px 14px rgba(34,90,140,.035);transition:border .2s, box-shadow .2s, background .2s;
+}
+.searchbar input:focus{border-color:#a8cce6;box-shadow:0 0 0 4px rgba(63,130,180,.085);background:#fff}
+.searchbar:before{content:"";position:absolute;left:15px;top:50%;width:13px;height:13px;border:2px solid #8199ad;border-radius:50%;transform:translateY(-50%)}
+.searchbar:after{content:"";position:absolute;left:27px;top:27px;width:7px;height:2px;background:#8199ad;transform:rotate(45deg);border-radius:2px}
+
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:8px 0 22px}
+.tab{
+  --tab-accent:#3B8ED3;
+  --tab-bg:#E4F2FC;
+  --tab-bg-hover:#D6ECFA;
+  --tab-active:#3B8ED3;
+  border:1px solid color-mix(in srgb,var(--tab-accent) 34%, #dfe9f2);
+  background:var(--tab-bg);
+  color:color-mix(in srgb,var(--tab-accent) 82%, #26394c);
+  border-radius:999px;
+  padding:8px 14px;font-size:14px;font-weight:680;cursor:pointer;
+  box-shadow:0 2px 8px rgba(30,76,120,.026);
+  transition:all .18s ease;
+}
+.tab:hover{
+  border-color:color-mix(in srgb,var(--tab-accent) 48%, #c8d9e8);
+  background:var(--tab-bg-hover);
+  color:color-mix(in srgb,var(--tab-accent) 92%, #21384d);
+  transform:translateY(-1px)
+}
+.tab.active{
+  background:linear-gradient(135deg,var(--tab-active),color-mix(in srgb,var(--tab-active) 78%, #ffffff));
+  color:#fff;
+  border-color:transparent;
+  box-shadow:0 8px 18px color-mix(in srgb,var(--tab-active) 30%, transparent)
+}
+.tab[data-cat=""]{--tab-accent:#3B8ED3;--tab-bg:#E2F1FC;--tab-bg-hover:#D4EBFA;--tab-active:#3B8ED3}
+.tab[data-cat="Elsevier"]{--tab-accent:#1E9BDE;--tab-bg:#DFF2FC;--tab-bg-hover:#CDEBFA;--tab-active:#1E9BDE}
+.tab[data-cat="Tourism Related"]{--tab-accent:#14A78D;--tab-bg:#DDF5EF;--tab-bg-hover:#C9EEE6;--tab-active:#14A78D}
+.tab[data-cat="Springer Nature"]{--tab-accent:#6E75D8;--tab-bg:#E7E9FB;--tab-bg-hover:#DADDF8;--tab-active:#6E75D8}
+.tab[data-cat="IEEE"]{--tab-accent:#4A64D8;--tab-bg:#E4E9FB;--tab-bg-hover:#D4DCF8;--tab-active:#4A64D8}
+.tab:is([data-cat="UTD/INFORMS"],[data-cat="UTD/INFORMS/FT"]){--tab-accent:#8A63D2;--tab-bg:#EEE5FA;--tab-bg-hover:#E2D4F6;--tab-active:#8A63D2}
+.tab[data-cat="ACM"]{--tab-accent:#2D8FD0;--tab-bg:#E1F0FB;--tab-bg-hover:#D1E8F8;--tab-active:#2D8FD0}
+.tab[data-cat="Wiley/Taylor/WorldScientific"]{--tab-accent:#1598B8;--tab-bg:#DDF2F7;--tab-bg-hover:#C9E8F0;--tab-active:#1598B8}
+.tab[data-cat="Others"]{--tab-accent:#6C91B8;--tab-bg:#E6EEF6;--tab-bg-hover:#D7E4F0;--tab-active:#6C91B8}
+.tab[data-cat="中文期刊"]{--tab-accent:#28A86A;--tab-bg:#DFF4E9;--tab-bg-hover:#CBEBD9;--tab-active:#28A86A}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.content{
+  background:rgba(255,255,255,.68);
+  border:1px solid #edf3f8;
+  box-shadow:var(--shadow);
+  border-radius:24px;
+  padding:0;
+}
+.category-section{
+  --accent:#7c96ae;
+  --accent-soft:#f6f9fb;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fcfdfe 100%);
+  --name-color:#243648;
+  --name-hover:#174F78;
+  --heading-bg:#f3f7fb;
+  --heading-border:#e2edf5;
+  padding:12px;
+  margin:0 0 24px;
+  border:1px solid color-mix(in srgb,var(--accent) 8%, #eef3f8);
+  border-radius:20px;
+  background:var(--section-bg);
+  box-shadow:0 5px 15px rgba(28,78,120,.022);
+}
+.category-section:last-child{margin-bottom:0}
+.category-heading{
+  position:relative;display:flex;align-items:center;margin:0 0 12px;
+  color:color-mix(in srgb,var(--accent) 68%, #26384a);
+  font-size:16px;font-weight:700;letter-spacing:.1px;
+  background:var(--heading-bg);
+  border:1px solid var(--heading-border);
+  border-radius:12px;
+  padding:8px 12px;
+}
+.category-heading:before{
+  content:"";position:absolute;inset-inline-start:3px;width:3px;height:18px;border-radius:999px;
+  background:color-mix(in srgb,var(--accent) 92%, #ffffff);
+  display:inline-block
+}
+.category-heading:after{content:none}
+.category-heading span{
+  display:inline-flex;align-items:center;padding:0;border-radius:0;
+  color:inherit;background:transparent;border:0;box-shadow:none;
+}
+
+.journal-grid{
+  list-style:none;padding:0;margin:0;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px 15px
+}
+.journal-card{
+  min-width:0;display:flex;align-items:center;gap:6px;
+  min-height:43px;padding:8px 12px;
+  border:1px solid rgba(222,232,241,.74);
+  border-radius:14px;
+  background:rgba(255,255,255,.88);
+  box-shadow:none;
+  transition:border .18s, box-shadow .18s, transform .18s, background .18s;
+}
+.journal-card:nth-child(6n+2),.journal-card:nth-child(6n+5){
+  background:color-mix(in srgb,var(--accent-soft) 10%, white)
+}
+.journal-card:hover{
+  border-color:color-mix(in srgb,var(--accent) 23%, #d7e5f0);
+  box-shadow:0 7px 16px rgba(25,71,110,.048);
+  transform:translateY(-1px);
+  background:#fff
+}
+.journal-link{
+  min-width:0;flex:1 1 auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-decoration:none;
+  color:var(--name-color);font-size:15.2px;line-height:1.34;font-weight:500;
+  letter-spacing:.002px;
+}
+.category-section[data-category="中文期刊"] .journal-link{font-size:14.8px;font-weight:500}
+.journal-link:hover{color:var(--name-hover)}
+.extra-link{
+  flex:0 0 auto;padding:3px 7px;border-radius:999px;
+  background:color-mix(in srgb,var(--accent-soft) 68%, white);
+  color:color-mix(in srgb,var(--accent) 72%, #3d5368);
+  border:1px solid color-mix(in srgb,var(--accent) 13%, #dce8f2);
+  text-decoration:none;font-size:11.5px;line-height:1;font-weight:620
+}
+.extra-link:hover{background:#fff;color:color-mix(in srgb,var(--accent) 88%, #245f9f)}
+.empty{display:none;color:var(--muted);text-align:center;padding:34px 0;font-size:15px}
+
+.category-section[data-category="Elsevier"]{--heading-bg:#dff0fb;--heading-border:#b6dff4;--name-color:#243648;--name-hover:#174F78;
+  --accent:#6c95b9;--accent-soft:#f4f8fc;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fbfdff 100%)
+}
+.category-section[data-category="Tourism Related"]{--heading-bg:#def5ef;--heading-border:#b4e4d9;--name-color:#243648;--name-hover:#174F78;
+  --accent:#6aa099;--accent-soft:#f4faf8;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fbfdfc 100%)
+}
+.category-section[data-category="Springer"]{--heading-bg:#e4e9fb;--heading-border:#c4d1f3;--name-color:#243648;--name-hover:#174F78;
+  --accent:#8490ba;--accent-soft:#f6f7fc;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fcfcfe 100%)
+}
+.category-section[data-category="IEEE/INFORMS/ACM"]{--heading-bg:#e6e7fb;--heading-border:#c5c9f2;--name-color:#243648;--name-hover:#174F78;
+  --accent:#858bbb;--accent-soft:#f6f7fc;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fcfcfe 100%)
+}
+.category-section[data-category="Wiley/Taylor/WorldScientific"]{--heading-bg:#def2f8;--heading-border:#b4ddec;--name-color:#243648;--name-hover:#174F78;
+  --accent:#6da0ac;--accent-soft:#f4fafb;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fbfdfd 100%)
+}
+.category-section[data-category="Others"]{--heading-bg:#e6edf4;--heading-border:#c5d6e6;--name-color:#243648;--name-hover:#174F78;
+  --accent:#919dab;--accent-soft:#f6f8fa;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fcfdfe 100%)
+}
+.category-section[data-category="中文期刊"]{--heading-bg:#def4e8;--heading-border:#b4e0c9;--name-color:#243648;--name-hover:#174F78;
+  --accent:#6aa188;--accent-soft:#f4faf7;
+  --section-bg:linear-gradient(180deg,#ffffff 0%,#fbfdfc 100%)
+}
+.category-section[data-category="Springer Nature"]{--accent:#6E75D8;--heading-bg:#e6e9fb;--heading-border:#c7cef4;}
+.category-section[data-category="IEEE"]{--accent:#4A64D8;--heading-bg:#e3e9fb;--heading-border:#c3d0f4;}
+.category-section:is([data-category="UTD/INFORMS"],[data-category="UTD/INFORMS/FT"]){--accent:#8A63D2;--heading-bg:#eee6fb;--heading-border:#d6c6f1;}
+.category-section[data-category="ACM"]{--accent:#2D8FD0;--heading-bg:#e3f1fb;--heading-border:#c3ddf2;}
+@media (max-width:760px){
+  .container{padding:24px 14px 34px}
+  .header{display:block}
+  .title-group{margin-bottom:10px;gap:10px;flex-wrap:wrap}
+  h1{font-size:26px}
+  .header-link{font-size:13px;padding:7px 12px}
+  .searchbar{width:100%;max-width:none;flex-basis:100%}
+  .content{border-radius:18px}
+  .category-section{margin-bottom:16px}
+  .journal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:520px){.journal-grid{grid-template-columns:1fr}}
+
+/* Keep long journal names readable with a separate line for extra links. */
+.related-links{display:flex;flex-wrap:wrap;gap:7px}
+.journal-card{display:grid;align-content:start;padding:9px 12px}
+.journal-link{display:block;overflow:visible;white-space:normal;overflow-wrap:anywhere}
+.journal-extras{display:flex;flex-wrap:wrap;gap:5px}
+.category-heading{margin-bottom:12px;overflow-wrap:anywhere}
+.category-heading::before{flex:none}
+@media(min-width:761px){
+  .title-group h1{white-space:nowrap}
+  .header .related-links{flex:0 0 auto;flex-wrap:nowrap}
+}
+
+</style>
+</head>
+<body data-source="journals.json" data-directory="journal">
+<div class="container">
+  <div class="header">
+    <div class="title-group">
+      <h1>Journal List</h1>
+      <div class="searchbar"><input id="directory-search" aria-label="搜索期刊" type="search" placeholder="Search journals..." autocomplete="off"></div>
+    </div>
+    <nav class="related-links" aria-label="期刊工具">
+      <a class="header-link" href="../submission_system/">投稿系统</a>
+      <a class="header-link" href="../journal_rankings/">期刊分级</a>
+      <a class="header-link" href="../dufe_journal/">东财期刊目录</a>
+    </nav>
+  </div>
+  <div class="tabs" id="directory-categories" aria-label="按类别筛选"></div>
+  <div class="content" id="content"></div>
+</div>
+<script defer src="../assets/journal-links.js"></script>
+</body>
+</html>
