@@ -1,37 +1,32 @@
-name: Send Paper Monitor email
+name: Send Paper Monitor Email
 
 on:
   push:
+    branches:
+      - main
     paths:
-      - "paper-monitor/web/new_papers.json"
+      - "paper-monitor/web/latest_email.json"
 
 permissions:
   contents: read
 
 jobs:
-  send:
-    if: github.ref_name == github.event.repository.default_branch && github.event.deleted == false
+  send-email:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
 
-      - uses: actions/setup-python@v5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Generate and send a temporary digest
-        shell: bash
+      - name: Send Paper Monitor email
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
-          set -euo pipefail
-          PAPER_MONITOR_EMAIL_DIR="$(mktemp -d "${RUNNER_TEMP}/paper-monitor-email.XXXXXX")"
-          export PAPER_MONITOR_EMAIL_DIR
-          trap 'rm -rf -- "$PAPER_MONITOR_EMAIL_DIR"' EXIT
-          python paper-monitor/scripts/generate_email.py
           python paper-monitor/scripts/send_email.py
