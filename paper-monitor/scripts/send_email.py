@@ -34,9 +34,10 @@ from email.utils import formataddr
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
+MAIL_DIR = Path(os.environ.get("PAPER_MONITOR_EMAIL_DIR", ROOT / "mail-archive"))
 
 NEW_PAPERS_FILE = WEB / "new_papers.json"
-LATEST_EMAIL_FILE = WEB / "latest_email.json"
+LATEST_EMAIL_FILE = MAIL_DIR / "latest_email.json"
 
 
 # =========================================================
@@ -141,7 +142,9 @@ if not html_filename:
     raise SystemExit(0)
 
 
-HTML_FILE = WEB / html_filename
+if not re.fullmatch(r"daily_papers_email_\d{4}-\d{2}-\d{2}(?:_\d{6}(?:_\d+)?)?\.html", html_filename):
+    raise ValueError("Invalid digest filename")
+HTML_FILE = MAIL_DIR / html_filename
 
 
 # =========================================================

@@ -1,4 +1,7 @@
 let currentTab = "cn";
+let page = 1;
+const pageSize = 25;
+let years = {dufe_cn:2025,dufe_en:2025};
 
 let allData = {
     cn: [],
@@ -17,7 +20,7 @@ const tableConfig = {
             { key: "title", label: "期刊名称", cls: "col-title" },
             { key: "publisher", label: "主办单位", cls: "col-publisher" }
         ],
-        searchKeys: ["title", "publisher", "rank"]
+        searchKeys: ["title", "publisher", "rank", "issn", "eissn"]
     },
 
     en: {
@@ -28,7 +31,7 @@ const tableConfig = {
             { key: "rank", label: "级别", cls: "col-rank", rank: true },
             { key: "title", label: "期刊名称", cls: "col-title" },
             { key: "issn", label: "ISSN", cls: "col-issn" },
-            { key: "eissn", label: "eISSN", cls: "col-issn" },
+            { key: "eissn", label: "eISSN", cls: "col-eissn" },
             { key: "IF", label: "影响因子", cls: "col-if", ifValue: true }
         ],
         searchKeys: ["title", "issn", "eissn", "rank", "IF"]
@@ -80,6 +83,8 @@ function matchKeyword(item, query, keys) {
     );
 
     const keywords = q.split(/\s+/).filter(Boolean);
+    const compact = q.replace(/[-\s]/g, "");
+    if (/^\d{7}[0-9x]$/.test(compact)) return [item.issn,item.eissn].some(x=>norm(x).replace(/[-\s]/g,"")===compact);
 
     return keywords.every(kw => haystack.includes(kw));
 }
@@ -97,48 +102,62 @@ function rankSort(a, b) {
     return rankA - rankB || sa - sb || String(a.title).localeCompare(String(b.title));
 }
 
+async function readData(path) {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error("目录读取失败");
+    return response.json();
+}
+
 async function loadData() {
-    const [cnRes, enRes] = await Promise.all([
-        fetch(tableConfig.cn.file + "?v=" + Date.now()),
-        fetch(tableConfig.en.file + "?v=" + Date.now())
-    ]);
-
-    allData.cn = (await cnRes.json()).sort(rankSort);
-    allData.en = (await enRes.json()).sort(rankSort);
-
-    document.getElementById("totalCount").textContent =
-        `中文 ${allData.cn.length} 条；外文 ${allData.en.length} 条`;
-
-    bindEvents();
-    setTab("cn");
+    try {
+        const [cn, en, catalogueYears] = await Promise.all([
+            readData(tableConfig.cn.file), readData(tableConfig.en.file),
+            readData("data/catalog_years.json").catch(()=>({}))
+        ]);
+        allData.cn = cn.sort(rankSort);
+        allData.en = en.sort(rankSort);
+        years = {...years, ...catalogueYears};
+        bindEvents();
+        setTab(new URLSearchParams(location.search).get("lang")==="en" ? "en" : "cn");
+    } catch {
+        document.getElementById("resultInfo").textContent="暂时无法读取目录。";
+    }
 }
 
 function bindEvents() {
     document.querySelectorAll(".tab").forEach(btn => {
         btn.addEventListener("click", () => setTab(btn.dataset.tab));
     });
-
-    document.getElementById("keywordInput").addEventListener("input", applyFilters);
-    document.getElementById("rankFilter").addEventListener("change", applyFilters);
-
-    document.getElementById("resetBtn").addEventListener("click", () => {
-        document.getElementById("keywordInput").value = "";
-        document.getElementById("rankFilter").value = "";
-        renderCurrentTable(allData[currentTab]);
-    });
+    const filter = () => {page=1;applyFilters();};
+    document.getElementById("keywordInput").addEventListener("input", filter);
+    document.getElementById("rankFilter").addEventListener("change", filter);
+    document.getElementById("sortDufe").addEventListener("change", filter);
+    const form = document.getElementById("dufe-controls");
+    form.addEventListener("submit",event=>{event.preventDefault();filter();});
+    form.addEventListener("reset",()=>setTimeout(filter,0));
+    for (const [id, movement] of [["prevPage",-1],["nextPage",1]]) {
+        document.getElementById(id).addEventListener("click",()=>{
+            page += movement;
+            applyFilters();
+        });
+    }
 }
 
 function setTab(tab) {
     currentTab = tab;
-
+    page = 1;
+    document.getElementById("journalTable").dataset.language = tab;
+    document.getElementById("edition").textContent = years["dufe_"+tab]+" 年目录";
     document.querySelectorAll(".tab").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.tab === tab);
+        const selected = btn.dataset.tab === tab;
+        btn.setAttribute("aria-pressed", String(selected));
+        btn.classList.toggle("active", selected);
     });
-
-    document.getElementById("keywordInput").value = "";
-
+    const sorts = document.getElementById("sortDufe");
+    sorts.querySelector('[value="if"]').disabled = tab==="cn";
+    if(sorts.value==="if"&&tab==="cn")sorts.value="rank";
     populateRankFilter();
-    renderCurrentTable(allData[currentTab]);
+    applyFilters();
 }
 
 function populateRankFilter() {
@@ -175,6 +194,9 @@ function applyFilters() {
         return mKeyword && mRank;
     });
 
+    const order = document.getElementById("sortDufe").value;
+    if (order==="title") result.sort((a,b)=>String(a.title).localeCompare(String(b.title),"zh-CN"));
+    if (order==="if") result.sort((a,b)=>(Number(b.IF)||0)-(Number(a.IF)||0)||rankSort(a,b));
     renderCurrentTable(result);
 }
 
@@ -187,16 +209,20 @@ function renderCurrentTable(data) {
     thead.innerHTML = `
         <tr>
             ${cfg.columns.map(col => `
-                <th class="${col.cls || ""}">
+                <th scope="col" class="${col.cls || ""}">
                     ${escapeHTML(col.label)}
                 </th>
             `).join("")}
         </tr>
     `;
 
-    document.getElementById("activeInfo").textContent = cfg.label;
-    document.getElementById("resultInfo").textContent =
-        `显示 ${data.length} / ${allData[currentTab].length} 条`;
+    const total = Math.max(1,Math.ceil(data.length/pageSize));
+    page = Math.min(Math.max(1,page),total);
+    document.getElementById("resultInfo").textContent = `匹配 ${data.length} 条，共 ${allData[currentTab].length} 条`;
+    document.getElementById("pageInfo").textContent = `第 ${page} / ${total} 页`;
+    document.getElementById("prevPage").disabled = page===1;
+    document.getElementById("nextPage").disabled = page===total;
+    document.getElementById("tableScroll").scrollTop=0;
 
     if (!data.length) {
         tbody.innerHTML = `
@@ -209,7 +235,7 @@ function renderCurrentTable(data) {
         return;
     }
 
-    tbody.innerHTML = data.map(row => {
+    tbody.innerHTML = data.slice((page-1)*pageSize,page*pageSize).map(row => {
         return `
             <tr>
                 ${cfg.columns.map(col => {
@@ -227,7 +253,7 @@ function renderCurrentTable(data) {
                     }
 
                     return `
-                        <td class="${col.cls || ""}">
+                        <td class="${col.cls || ""}" title="${escapeHTML(value)}">
                             ${content}
                         </td>
                     `;

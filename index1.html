@@ -550,6 +550,7 @@ iframe{
   </main>
 </div>
 
+<script src="assets/portal.config.js"></script>
 <script>
 const ICONS = {
   home: `
@@ -576,18 +577,72 @@ const ICONS = {
     <svg viewBox="0 0 24 24"><path d="M14 5h5v5"/><path d="m19 5-8 8"/><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>`
 };
 
-const pages = [
-  { id:"home",       name:"个人主页",            icon:"home",    url:"https://dm-dut.github.io/" },
-  { id:"paper",      name:"Paper Monitor",      icon:"monitor", url:"https://dm-dut.github.io/paper-monitor" },
-  { id:"journal",    name:"期刊导航",            icon:"compass", url:"https://dm-dut.github.io/journal/" },
-  { id:"submission", name:"投稿系统",            icon:"send",    url:"https://dm-dut.github.io/submission_system/" },
-  { id:"journals",   name:"期刊列表",            icon:"list",       url:"https://dm-dut.github.io/journal_list" },
-  { id:"dufe",       name:"DUFE Journal",       icon:"journal",    url:"https://dm-dut.github.io/dufe_journal" },
-  { id:"award",      name:"Award",              icon:"award",   url:"https://dm-dut.github.io/Award" },
-  { id:"reference",  name:"Reference Cleaner",  icon:"clean",   url:"https://reference-cleaner.streamlit.app", external:true },
-  { id:"response",   name:"Response Generator", icon:"sparkle", url:"https://response-generator.streamlit.app", external:true },
-  { id:"score",      name:"期刊积分计算",        icon:"calculator", url:"journal_score.html" },
+const fallbackPages = [
+  {
+    "id": "home",
+    "name": "个人主页",
+    "icon": "home",
+    "url": "./",
+    "external": false
+  },
+  {
+    "id": "paper",
+    "name": "Paper Monitor",
+    "icon": "monitor",
+    "url": "paper-monitor/",
+    "external": false
+  },
+  {
+    "id": "journal",
+    "name": "期刊导航",
+    "icon": "compass",
+    "url": "journal_navigation/",
+    "external": false
+  },
+  {
+    "id": "submission",
+    "name": "投稿系统",
+    "icon": "send",
+    "url": "submission_system/",
+    "external": false
+  },
+  {
+    "id": "journals",
+    "name": "期刊列表",
+    "icon": "list",
+    "url": "journal_rankings/",
+    "external": false
+  },
+  {
+    "id": "dufe",
+    "name": "DUFE Journal",
+    "icon": "journal",
+    "url": "dufe_journal/",
+    "external": false
+  },
+  {
+    "id": "award",
+    "name": "Award",
+    "icon": "award",
+    "url": "https://dm-dut.github.io/Award",
+    "external": false
+  },
+  {
+    "id": "reference",
+    "name": "Reference Cleaner",
+    "icon": "clean",
+    "url": "https://reference-cleaner.streamlit.app",
+    "external": true
+  },
+  {
+    "id": "response",
+    "name": "Response Generator",
+    "icon": "sparkle",
+    "url": "https://response-generator.streamlit.app",
+    "external": true
+  }
 ];
+const pages = Array.isArray(window.SITE_PAGES) && window.SITE_PAGES.length ? window.SITE_PAGES : fallbackPages;
 
 const nav = document.getElementById("nav");
 const viewer = document.getElementById("viewer");
@@ -607,7 +662,8 @@ function updateActive(id){
 }
 
 function openPage(id,pushHash=true){
-  const page = pages.find(p=>p.id===id && !p.external) || pages[0];
+  const page = pages.find(p=>p.id===id && !p.external) || pages.find(p=>!p.external);
+  if(!page) return;
   current = page;
   updateActive(page.id);
   showLoading();
@@ -626,7 +682,7 @@ pages.forEach(page=>{
 
   const icon = document.createElement("span");
   icon.className = "nav-icon";
-  icon.innerHTML = ICONS[page.icon];
+  icon.innerHTML = ICONS[page.icon] || ICONS.external;
 
   const label = document.createElement("span");
   label.textContent = page.name;

@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-06-13",
+  "generated_at": "2026-12-07",
   "count": 41,
+  "categories": [
+    "Editorial Manager",
+    "ScholarOne Manuscripts",
+    "中文期刊投稿系统",
+    "出版商/综合投稿平台"
+  ],
   "links": [
     {
       "category": "Editorial Manager",
@@ -10,10 +16,10 @@
       "abbr": "ANOR",
       "platform": "Springer Nature / Editorial Manager",
       "url": "http://www.editorialmanager.com/anor/default.asp",
-      "original_title": "ANOR Editorial Manager",
-      "notes": "Springer 期刊投稿系统。",
-      "id": 1,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 10
     },
     {
       "category": "Editorial Manager",
@@ -23,10 +29,10 @@
       "abbr": "ATR",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/atr/default2.aspx",
-      "original_title": "ATR Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 2,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 20
     },
     {
       "category": "Editorial Manager",
@@ -36,10 +42,10 @@
       "abbr": "ASOC",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/ASOC/default.aspx",
-      "original_title": "ASOC - Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统；ASOC 为常用缩写。",
-      "id": 3,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 30
     },
     {
       "category": "Editorial Manager",
@@ -49,10 +55,10 @@
       "abbr": "CAIE",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/caie/default.aspx",
-      "original_title": "CAIE-Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 4,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 40
     },
     {
       "category": "Editorial Manager",
@@ -62,10 +68,10 @@
       "abbr": "CAOR / COR",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www2.cloud.editorialmanager.com/caor/default2.aspx",
-      "original_title": "~COREditorial Manager®",
-      "notes": "Elsevier 期刊投稿系统；原始标题可能显示异常，按 URL 代码 CAOR 识别。",
-      "id": 5,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 50
     },
     {
       "category": "Editorial Manager",
@@ -75,10 +81,10 @@
       "abbr": "DECSUP",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/decsup/default2.aspx",
-      "original_title": "",
-      "notes": "",
-      "id": 6,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 60
     },
     {
       "category": "Editorial Manager",
@@ -88,10 +94,10 @@
       "abbr": "EJOR",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/ejor/Default.aspx",
-      "original_title": "EJOR-Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 7,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 70
     },
     {
       "category": "Editorial Manager",
@@ -101,10 +107,10 @@
       "abbr": "ESWA",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/eswa/default2.aspx",
-      "original_title": "ESWA Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 8,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 80
     },
     {
       "category": "Editorial Manager",
@@ -114,10 +120,10 @@
       "abbr": "INFFUS",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/INFFUS/default.aspx",
-      "original_title": "INFFUS Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 9,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 90
     },
     {
       "category": "Editorial Manager",
@@ -127,10 +133,10 @@
       "abbr": "IPM",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/ipm/default2.aspx",
-      "original_title": "Editorial Manager®IPM",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 10,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 100
     },
     {
       "category": "Editorial Manager",
@@ -140,10 +146,10 @@
       "abbr": "INS",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/INS/default2.aspx",
-      "original_title": "",
-      "notes": "",
-      "id": 11,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 110
     },
     {
       "category": "Editorial Manager",
@@ -153,10 +159,10 @@
       "abbr": "IJPE / PROECO",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/proeco/default2.aspx",
-      "original_title": "IJPE Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统；URL 代码 PROECO。",
-      "id": 12,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 120
     },
     {
       "category": "Editorial Manager",
@@ -166,10 +172,10 @@
       "abbr": "KNOSYS",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/knosys/default.aspx",
-      "original_title": "KNOSYS Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统；根据站点代码 KNOSYS 识别。",
-      "id": 13,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 130
     },
     {
       "category": "Editorial Manager",
@@ -179,10 +185,10 @@
       "abbr": "OMEGA",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/omega/default1.aspx",
-      "original_title": "Omega-Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统。",
-      "id": 14,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 140
     },
     {
       "category": "Editorial Manager",
@@ -192,10 +198,10 @@
       "abbr": "PR",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/PR/default2.aspx",
-      "original_title": "",
-      "notes": "",
-      "id": 15,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 150
     },
     {
       "category": "Editorial Manager",
@@ -205,10 +211,10 @@
       "abbr": "TM / JTMA",
       "platform": "Elsevier / Editorial Manager",
       "url": "https://www.editorialmanager.com/jtma/default.aspx",
-      "original_title": "TM Editorial Manager®",
-      "notes": "Elsevier 期刊投稿系统；站点代码 JTMA。",
-      "id": 16,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 160
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -218,10 +224,10 @@
       "abbr": "TAI",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tai",
-      "original_title": "",
-      "notes": "",
-      "id": 17,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 10
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -231,10 +237,10 @@
       "abbr": "TBD",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tbd-cs",
-      "original_title": "",
-      "notes": "",
-      "id": 18,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 20
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -244,10 +250,10 @@
       "abbr": "TCSS",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tcss",
-      "original_title": "TCSS ScholarOne Manuscripts",
-      "notes": "IEEE 期刊投稿系统。",
-      "id": 19,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 30
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -257,10 +263,10 @@
       "abbr": "TCYB / CYB",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/cyb-ieee",
-      "original_title": "IEEE-CYB",
-      "notes": "IEEE 期刊投稿系统。",
-      "id": 20,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 40
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -270,10 +276,10 @@
       "abbr": "TEM",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tem-ieee",
-      "original_title": "TEM ScholarOne Manuscripts",
-      "notes": "IEEE 期刊投稿系统。",
-      "id": 21,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 50
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -283,10 +289,10 @@
       "abbr": "TFS",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tfs-ieee",
-      "original_title": "tfs-IEEE",
-      "notes": "IEEE 期刊投稿系统。",
-      "id": 22,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 60
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -296,10 +302,10 @@
       "abbr": "TKDE",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tkde-cs",
-      "original_title": "ScholarOne Manuscripts TKDE",
-      "notes": "IEEE Computer Society 期刊投稿系统。",
-      "id": 23,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 70
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -309,10 +315,10 @@
       "abbr": "TNNLS",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tnnls",
-      "original_title": "",
-      "notes": "",
-      "id": 24,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 80
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -322,10 +328,10 @@
       "abbr": "TPAMI",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/tpami-cs",
-      "original_title": "",
-      "notes": "",
-      "id": 25,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 90
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -335,10 +341,10 @@
       "abbr": "TSMCS",
       "platform": "IEEE / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/systems",
-      "original_title": "TSMCS",
-      "notes": "IEEE 期刊投稿系统。",
-      "id": 26,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 100
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -348,10 +354,10 @@
       "abbr": "IISE",
       "platform": "Taylor & Francis / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/iietransactions",
-      "original_title": "",
-      "notes": "",
-      "id": 27,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 110
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -361,10 +367,10 @@
       "abbr": "JORS",
       "platform": "Taylor & Francis / ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/ors-jors",
-      "original_title": "JORS ScholarOne Manuscripts",
-      "notes": "Taylor & Francis 期刊投稿系统。",
-      "id": 28,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 120
     },
     {
       "category": "ScholarOne Manuscripts",
@@ -374,10 +380,10 @@
       "abbr": "JTR",
       "platform": "SAGE/ ScholarOne Manuscripts",
       "url": "https://mc.manuscriptcentral.com/jotr",
-      "original_title": "",
-      "notes": "",
-      "id": 29,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 130
     },
     {
       "category": "中文期刊投稿系统",
@@ -387,10 +393,10 @@
       "abbr": "管理工程学报",
       "platform": "期刊官网投稿/审稿系统",
       "url": "https://glgu.chinajournal.net.cn/EditorGN/index.aspx?t=2&mid=glgu",
-      "original_title": "管理工程学报",
-      "notes": "中文期刊投稿/审稿入口。",
-      "id": 30,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 10
     },
     {
       "category": "中文期刊投稿系统",
@@ -400,10 +406,10 @@
       "abbr": "CAD / 控制与决策",
       "platform": "期刊官网投稿/审稿系统",
       "url": "http://kzyjc.ijournals.cn/kzyjc/reviewer/login",
-      "original_title": "",
-      "notes": "",
-      "id": 31,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 20
     },
     {
       "category": "中文期刊投稿系统",
@@ -413,10 +419,10 @@
       "abbr": "SETP / 系统工程理论与实践",
       "platform": "期刊官网投稿/审稿系统",
       "url": "https://sxsjx.magtechjournal.com/journalx_xtgcllysj/expertLogOn.action",
-      "original_title": "系统工程理论与实践",
-      "notes": "中文期刊主页/投稿入口；另保留 Magtech 专家/作者登录入口。",
-      "id": 32,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 30
     },
     {
       "category": "中文期刊投稿系统",
@@ -426,10 +432,10 @@
       "abbr": "SETP / 系统工程理论与实践",
       "platform": "期刊官网投稿/审稿系统",
       "url": "https://sxsjx.magtechjournal.com/journalx_xtgcllysj/expertLogOn.action",
-      "original_title": "系统工程理论与实践",
-      "notes": "中文期刊专家/作者登录入口。",
-      "id": 33,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 40
     },
     {
       "category": "中文期刊投稿系统",
@@ -439,10 +445,10 @@
       "abbr": "JSE / 系统工程学报",
       "platform": "期刊官网投稿/审稿系统",
       "url": "http://jse.tju.edu.cn/ch/auditor/login.aspx",
-      "original_title": "系统工程学报",
-      "notes": "中文期刊投稿/审稿登录入口。",
-      "id": 34,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 50
     },
     {
       "category": "中文期刊投稿系统",
@@ -452,10 +458,10 @@
       "abbr": "JSM / 系统管理学报",
       "platform": "期刊官网投稿/审稿系统",
       "url": "https://xtglxb.sjtu.edu.cn/journalx_jgxb/expertLogOn.action",
-      "original_title": "系统管理学报zzupc1",
-      "notes": "中文期刊主页/投稿入口。",
-      "id": 35,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 60
     },
     {
       "category": "中文期刊投稿系统",
@@ -465,10 +471,10 @@
       "abbr": "ORMS / 运筹与管理",
       "platform": "期刊官网投稿/审稿系统",
       "url": "http://www.jorms.net/journalx_ycygl/expertLogOn.action",
-      "original_title": "运筹与管理",
-      "notes": "中文期刊主页/投稿入口。",
-      "id": 36,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 70
     },
     {
       "category": "中文期刊投稿系统",
@@ -478,10 +484,10 @@
       "abbr": "CJMS / 中国管理科学",
       "platform": "期刊官网投稿/审稿系统",
       "url": "https://zgglkxauthor.manuscriptcloud.com/login?callback=https%3A%2F%2Fzgglkxauthor.manuscriptcloud.com%2Fsso%2FloginCb%2Fmag",
-      "original_title": "中国管理科学",
-      "notes": "中文期刊作者登录入口。",
-      "id": 37,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 80
     },
     {
       "category": "出版商/综合投稿平台",
@@ -491,10 +497,10 @@
       "abbr": "IEEE REX",
       "platform": "IEEE / Atypon REX",
       "url": "https://ieee.atyponrex.com/journal/cyb-ieee",
-      "original_title": "IEEE 投稿",
-      "notes": "IEEE Atypon REX 投稿入口；原链接指向 TCYB。",
-      "id": 38,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 10
     },
     {
       "category": "出版商/综合投稿平台",
@@ -504,10 +510,10 @@
       "abbr": "Springer Nature",
       "platform": "Springer Nature",
       "url": "https://editorial.springernature.com/submissions?search_term=&stage=all&container_id=",
-      "original_title": "Submissions - Editorial Dashboard · Springer Nature",
-      "notes": "出版商级投稿管理入口。",
-      "id": 39,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 20
     },
     {
       "category": "出版商/综合投稿平台",
@@ -517,10 +523,10 @@
       "abbr": "T&F",
       "platform": "Taylor & Francis",
       "url": "https://rp.tandfonline.com/dashboard/",
-      "original_title": "Tandfonline投稿",
-      "notes": "出版商级投稿/审稿入口。",
-      "id": 40,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 30
     },
     {
       "category": "出版商/综合投稿平台",
@@ -530,10 +536,10 @@
       "abbr": "Wiley",
       "platform": "Wiley",
       "url": "https://review.wiley.com/",
-      "original_title": "Wiley",
-      "notes": "出版商级投稿/审稿入口。",
-      "id": 41,
-      "updated_date": "2026-06-13"
+      "raw_title": "",
+      "note": "",
+      "updated_at": "",
+      "order": 40
     }
   ]
 }

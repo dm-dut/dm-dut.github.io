@@ -8,6 +8,7 @@
     *{box-sizing:border-box}
     :root{
       --panel:#ffffff;
+      --column-gutter:14px;
       --text:#263247;
       --muted:#7a8494;
       --line:#e4ebf4;
@@ -34,7 +35,7 @@
       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;
       font-size:14px;
     }
-    .wrap{max-width:1080px;margin:0 auto;padding:30px 20px 46px}
+    .wrap{max-width:1180px;margin:0 auto;padding:30px 20px 46px}
     .topbar{
       display:flex;
       align-items:center;
@@ -54,7 +55,7 @@
       background:rgba(255,255,255,.94);
       border:1px solid var(--line);
       border-radius:17px;
-      padding:14px 16px 10px;
+      padding:14px var(--column-gutter) 10px;
       box-shadow:var(--shadow);
       backdrop-filter:blur(8px);
     }
@@ -78,7 +79,7 @@
       flex-wrap:wrap;
       gap:22px;
       margin-top:14px;
-      padding:0 2px;
+      padding:0;
       border-bottom:1px solid var(--line-soft);
     }
     button{
@@ -146,11 +147,12 @@
       align-items:center;
       justify-content:space-between;
       gap:12px;
-      padding:14px 16px;
+      padding:14px var(--column-gutter);
       border-bottom:1px solid var(--line-soft);
     }
     section.cat-0 .section-head{background:linear-gradient(90deg,var(--blue-soft),#fff);border-left:4px solid #d7cabb}
     section.cat-1 .section-head{background:linear-gradient(90deg,var(--purple-soft),#fff);border-left:4px solid #c8d6e6}
+    :is(section.cat-0, section.cat-1) .section-head{padding-inline-start:calc(var(--column-gutter) - 4px)}
     section.cat-2 .section-head{background:linear-gradient(90deg,var(--green-soft),#fff)}
     section.cat-3 .section-head{background:linear-gradient(90deg,var(--orange-soft),#fff)}
     h2{
@@ -192,15 +194,14 @@
       transition:background .16s ease,color .16s ease,padding-left .16s ease;
     }
     .journal-link:nth-child(3n){border-right:0}
-    section.cat-0 .journal-link{color:#3a332d}
-    section.cat-1 .journal-link{color:#34495f}
-    section.cat-2 .journal-link{color:var(--green)}
-    section.cat-3 .journal-link{color:var(--orange)}
-    section.cat-0 .journal-link:hover{background:#faf8f5;color:#2e2924}
-    section.cat-1 .journal-link:hover{background:#f3f7fb;color:#263f58}
-    section.cat-2 .journal-link:hover{background:var(--green-soft);color:#2f744f}
-    section.cat-3 .journal-link:hover{background:var(--orange-soft);color:#93551f}
-    .journal-link:hover{padding-left:18px}
+    :is(section.cat-0 .journal-link,.journal-link.cat-0){color:#3a332d}
+    :is(section.cat-1 .journal-link,.journal-link.cat-1){color:#34495f}
+    :is(section.cat-2 .journal-link,.journal-link.cat-2){color:var(--green)}
+    :is(section.cat-3 .journal-link,.journal-link.cat-3){color:var(--orange)}
+    :is(section.cat-0 .journal-link,.journal-link.cat-0):hover{background:#faf8f5;color:#2e2924}
+    :is(section.cat-1 .journal-link,.journal-link.cat-1):hover{background:#f3f7fb;color:#263f58}
+    :is(section.cat-2 .journal-link,.journal-link.cat-2):hover{background:var(--green-soft);color:#2f744f}
+    :is(section.cat-3 .journal-link,.journal-link.cat-3):hover{background:var(--orange-soft);color:#93551f}
     .empty,.loading{
       background:#fff;
       border:1px dashed #cbd6e5;
@@ -237,98 +238,35 @@
       .filters{gap:16px}
       .list{grid-template-columns:1fr}
       .journal-link{border-right:0!important}
-      .section-head{padding:13px 14px}
+      .section-head{padding-block:13px}
     }
-  </style>
+  
+    .related-links{display:flex;flex-wrap:wrap;gap:7px}
+    .journal-link{height:auto;min-height:46px;display:block;padding:10px var(--column-gutter);line-height:1.4;white-space:normal;overflow-wrap:anywhere;color:var(--primary)}
+    .section-head{flex-wrap:wrap}
+    .filters{gap:10px 22px}
+
+</style>
 </head>
-<body>
+<body data-source="journal_submission_systems.json" data-directory="submission">
   <div class="wrap">
     <div class="topbar">
       <h1>期刊投稿系统链接</h1>
-      <a class="journal-list-link" href="../journal/">期刊列表 ↗</a>
+      <nav class="related-links" aria-label="期刊工具">
+        <a class="journal-list-link" href="../journal_navigation/">期刊导航</a>
+        <a class="journal-list-link" href="../journal_rankings/">期刊分级</a>
+        <a class="journal-list-link" href="../dufe_journal/">东财期刊目录</a>
+      </nav>
     </div>
     <div class="toolbar">
-      <input id="search" placeholder="搜索期刊名或链接" />
-      <div class="filters" id="filters"></div>
+      <input id="directory-search" type="search" aria-label="搜索期刊投稿系统" placeholder="期刊名、平台或网址" />
+      <div class="filters" id="directory-categories" aria-label="按类别筛选"></div>
     </div>
     <main id="content">
-      <div class="loading">正在读取 journal_submission_systems.json ...</div>
+      <div class="loading">正在读取投稿系统…</div>
     </main>
   </div>
 
-<script>
-const JSON_FILE = 'journal_submission_systems.json';
-const categoryOrder = ["Editorial Manager","ScholarOne Manuscripts","出版商/综合投稿平台","中文期刊投稿系统"];
-let links = [];
-let active = "全部";
-
-function normalizeItem(x){
-  return {
-    category: x.category || "",
-    name: x.name || x.name_cn || x.name_en || x.original_title || "未命名",
-    url: x.url || ""
-  };
-}
-
-async function loadData(){
-  try{
-    const res = await fetch(`${JSON_FILE}?v=${Date.now()}`, {cache:'no-store'});
-    if(!res.ok) throw new Error(`HTTP ${res.status}`);
-    const raw = await res.json();
-    links = (raw.links || []).map(normalizeItem).filter(x => x.name && x.url);
-    renderFilters();
-    render();
-  }catch(e){
-    document.getElementById('content').innerHTML = `
-      <div class="error">
-        无法读取 <code>${JSON_FILE}</code>。请确认该 JSON 文件与本网页放在同一目录。<br>
-        如果是在本地直接双击打开 HTML，浏览器可能会限制读取本地 JSON。建议在当前目录运行
-        <code>python -m http.server 8000</code> 后通过浏览器访问。
-      </div>`;
-  }
-}
-
-function renderFilters(){
-  const cats = ["全部", ...categoryOrder.filter(c => links.some(x => x.category === c))];
-  const filterBox = document.getElementById('filters');
-  filterBox.innerHTML = cats.map(c => `<button class="${c===active?'active':''}" data-cat="${c}">${c}</button>`).join('');
-  filterBox.querySelectorAll('button').forEach(btn => {
-    btn.onclick = () => {
-      active = btn.dataset.cat;
-      renderFilters();
-      render();
-    };
-  });
-}
-
-function hit(x, q){
-  if(!q) return true;
-  return [x.name, x.url].join(' ').toLowerCase().includes(q.toLowerCase());
-}
-
-function card(x){
-  return `<a class="journal-link" href="${x.url}" target="_blank" rel="noopener" title="${x.name}">${x.name}</a>`;
-}
-
-function render(){
-  const q = document.getElementById('search').value.trim();
-  const data = links.filter(x => (active === '全部' || x.category === active) && hit(x, q));
-  const html = categoryOrder.map((cat, idx) => {
-    const items = data.filter(x => x.category === cat);
-    if(!items.length) return '';
-    return `<section class="cat-${idx}">
-      <div class="section-head">
-        <h2>${cat}</h2>
-        <span class="count">${items.length} 个</span>
-      </div>
-      <div class="list">${items.map(card).join('')}</div>
-    </section>`;
-  }).join('');
-  document.getElementById('content').innerHTML = html || '<div class="empty">没有找到匹配结果。</div>';
-}
-
-document.getElementById('search').addEventListener('input', render);
-loadData();
-</script>
+<script defer src="../assets/journal-links.js"></script>
 </body>
 </html>
