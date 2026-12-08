@@ -1,6 +1,6 @@
 let currentTab = "cn";
 let page = 1;
-const pageSize = 25;
+const pageSize = 50;
 let years = {dufe_cn:2025,dufe_en:2025};
 
 let allData = {
@@ -139,6 +139,7 @@ function bindEvents() {
         document.getElementById(id).addEventListener("click",()=>{
             page += movement;
             applyFilters();
+            document.getElementById("tableScroll").scrollIntoView({block:"start"});
         });
     }
 }
@@ -222,7 +223,6 @@ function renderCurrentTable(data) {
     document.getElementById("pageInfo").textContent = `第 ${page} / ${total} 页`;
     document.getElementById("prevPage").disabled = page===1;
     document.getElementById("nextPage").disabled = page===total;
-    document.getElementById("tableScroll").scrollTop=0;
 
     if (!data.length) {
         tbody.innerHTML = `

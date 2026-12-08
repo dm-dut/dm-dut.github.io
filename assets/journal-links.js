@@ -82,8 +82,10 @@ async function load() {
     });
     const present = new Set(records.map(row=>row.category));
     categories = [...new Set([...(data.categories || []), ...present])].filter(category=>present.has(category));
-    tabs.innerHTML = ["", ...categories].map(category=>
-      `<button type="button" class="tab" data-cat="${esc(category)}">${esc(category || "全部")}</button>`).join("");
+    tabs.innerHTML = ["", ...categories].map(category=>{
+      const classes = ["tab", isSubmission && colorClass(category)].filter(Boolean).join(" ");
+      return `<button type="button" class="${classes}" data-cat="${esc(category)}">${esc(category || "全部")}</button>`;
+    }).join("");
     for (const button of tabs.querySelectorAll("button")) {
       button.addEventListener("click", ()=>{active = button.dataset.cat; render();});
     }

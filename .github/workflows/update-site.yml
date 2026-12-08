@@ -1,66 +1,66 @@
-name: Update homepage data
+name: Update homepage citation data
 
 on:
   push:
     paths:
       - "data/publications.json"
       - "scripts/update_publication_citations.py"
-  workflow_dispatch:
   schedule:
     - cron: "30 22 * * 3,5"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: homepage-citation-data-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  update-publication-citations:
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+  update:
+    if: github.ref_name == github.event.repository.default_branch && github.event.deleted != true
     runs-on: ubuntu-latest
-
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: pip install requests
+      - name: Install citation-script dependency
+        if: github.event_name != 'schedule'
+        run: python -m pip install requests
 
-      - name: Update publication citation counts
+      - name: Update publication citations
+        if: github.event_name != 'schedule'
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SCHOLAR_AUTHOR_ID: ${{ vars.SCHOLAR_AUTHOR_ID || 'vBSJplMAAAAJ' }}
         run: python scripts/update_publication_citations.py
+
+      - name: Update Google Scholar profile statistics
+        if: github.event_name != 'push'
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           SCHOLAR_AUTHOR_ID: ${{ vars.SCHOLAR_AUTHOR_ID || 'vBSJplMAAAAJ' }}
-
-      - name: Commit publication citation updates
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Update publication citation counts"
-          file_pattern: "data/publications.json"
-
-  update-scholar-profile:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Install dependencies
-        run: pip install requests
-
-      - name: Update Google Scholar profile stats
         run: python scripts/update_scholar.py
-        env:
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
-          SCHOLAR_AUTHOR_ID: ${{ vars.SCHOLAR_AUTHOR_ID || 'vBSJplMAAAAJ' }}
 
-      - name: Commit Scholar profile stats
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Update Google Scholar profile stats"
-          file_pattern: "data/scholar_stats.json"
+      - name: Publish updated citation data
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/publications.json data/scholar_stats.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Update homepage citation data"
+          if ! git push origin "HEAD:${GITHUB_REF}"; then
+            git fetch origin "${GITHUB_REF}"
+            git rebase FETCH_HEAD
+            git push origin "HEAD:${GITHUB_REF}"
+          fi

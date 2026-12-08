@@ -11,9 +11,9 @@ body {
 }
 
 .app {
-  max-width: 980px;
+  max-width: 1320px;
   margin: 0 auto;
-  height: calc(100vh - 32px);
+  min-height: calc(100vh - 32px);
   background: #fff;
   border-radius: 14px;
   box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
@@ -135,8 +135,7 @@ button:hover {
 }
 
 .table-wrap {
-  flex: 1;
-  overflow: auto;
+  overflow: clip;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
 }
@@ -213,9 +212,8 @@ tbody tr:hover {
 
 @media (max-width: 900px) {
   body { padding: 8px; }
-  .app { height: auto; min-height: calc(100vh - 16px); padding: 14px; }
+  .app { min-height: calc(100vh - 16px); padding: 14px; }
   .header { flex-wrap: wrap; }
-  .table-wrap { max-height: 70vh; }
 }
 @media (max-width: 760px) {
   .col-eissn { display: none; }
