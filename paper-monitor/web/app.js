@@ -2,7 +2,7 @@
 "use strict";
 
 const PAGE_SIZE = 50;
-const MAX_ITEMS = 1000;
+const MAX_ITEMS = 5000;
 
 let papers = [];
 let previousDoi = new Set();
