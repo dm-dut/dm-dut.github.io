@@ -70,75 +70,6 @@
   },
   {
     "type": "Journal Article",
-    "language": "en",
-    "year": "2027",
-    "title": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
-    "title_en": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
-    "title_zh": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
-    "authors": [
-      "Gao, Yuan",
-      "Zhang, Zhen*",
-      "Chen, Yu-wang",
-      "Kadziński, Miłosz"
-    ],
-    "authors_en": [
-      "Gao, Yuan",
-      "Zhang, Zhen*",
-      "Chen, Yu-wang",
-      "Kadziński, Miłosz"
-    ],
-    "authors_zh": [
-      "Gao, Yuan",
-      "Zhang, Zhen*",
-      "Chen, Yu-wang",
-      "Kadziński, Miłosz"
-    ],
-    "corresponding_author_en": "Zhang, Zhen",
-    "corresponding_author_cn": "Zhang, Zhen",
-    "first_author_en": "Gao, Yuan",
-    "first_author_cn": "Gao, Yuan",
-    "first_authors_en": [
-      "Gao, Yuan"
-    ],
-    "first_authors_zh": [
-      "Gao, Yuan"
-    ],
-    "venue": "European Journal of Operational Research",
-    "venue_en": "European Journal of Operational Research",
-    "venue_zh": "European Journal of Operational Research",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "doi": "10.1016/j.ejor.2026.09.009",
-    "link": "https://doi.org/10.1016/j.ejor.2026.09.009",
-    "indexes": [
-      "SCI",
-      "EI",
-      "FMS A",
-      "ABS 4",
-      "2025 IF=7.0"
-    ],
-    "labels": [],
-    "note": "",
-    "note_en": "",
-    "note_zh": "",
-    "isbn": "",
-    "address": "",
-    "conference_date": "",
-    "conference_address": "",
-    "database_id": 32,
-    "google_scholar_citations": "1",
-    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:OU6Ihb5iCvQC",
-    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:OU6Ihb5iCvQC",
-    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3135029422699485915",
-    "citation_updated": "2026-12-09",
-    "citation_match_score": 1.0,
-    "citation_matched_title": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
-    "citation_source": "author_profile",
-    "source_row": 33
-  },
-  {
-    "type": "Journal Article",
     "language": "zh",
     "year": "2027",
     "title": "A multi-criteria sorting method considering confidence levels under heterogeneous preference information",
@@ -199,6 +130,75 @@
     "citation_matched_title": "异构偏好信息下考虑自信水平的多准则分类方法",
     "citation_source": "author_profile",
     "source_row": 32
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2027",
+    "title": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
+    "title_en": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
+    "title_zh": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
+    "authors": [
+      "Gao, Yuan",
+      "Zhang, Zhen*",
+      "Chen, Yu-wang",
+      "Kadziński, Miłosz"
+    ],
+    "authors_en": [
+      "Gao, Yuan",
+      "Zhang, Zhen*",
+      "Chen, Yu-wang",
+      "Kadziński, Miłosz"
+    ],
+    "authors_zh": [
+      "Gao, Yuan",
+      "Zhang, Zhen*",
+      "Chen, Yu-wang",
+      "Kadziński, Miłosz"
+    ],
+    "corresponding_author_en": "Zhang, Zhen",
+    "corresponding_author_cn": "Zhang, Zhen",
+    "first_author_en": "Gao, Yuan",
+    "first_author_cn": "Gao, Yuan",
+    "first_authors_en": [
+      "Gao, Yuan"
+    ],
+    "first_authors_zh": [
+      "Gao, Yuan"
+    ],
+    "venue": "European Journal of Operational Research",
+    "venue_en": "European Journal of Operational Research",
+    "venue_zh": "European Journal of Operational Research",
+    "volume": "337",
+    "issue": "3, Part A",
+    "pages": "2618-2638",
+    "doi": "10.1016/j.ejor.2026.09.009",
+    "link": "https://doi.org/10.1016/j.ejor.2026.09.009",
+    "indexes": [
+      "SCI",
+      "EI",
+      "FMS A",
+      "ABS 4",
+      "2025 IF=7.0"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 32,
+    "google_scholar_citations": "1",
+    "google_scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:OU6Ihb5iCvQC",
+    "google_scholar_link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vBSJplMAAAAJ&pagesize=100&citation_for_view=vBSJplMAAAAJ:OU6Ihb5iCvQC",
+    "google_scholar_cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3135029422699485915",
+    "citation_updated": "2026-12-09",
+    "citation_match_score": 1.0,
+    "citation_matched_title": "Sorting under multiple eyes: A multi-view preference learning framework for multi-criteria decision aiding",
+    "citation_source": "author_profile",
+    "source_row": 33
   },
   {
     "type": "Journal Article",
