@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-16",
+    "category": "Award",
+    "content": "I was selected as an outstanding reviewer of Journal of the Operational Research Society for the fourth time.",
+    "link": "https://credsverse.com/credentials/e83f1414-ecbb-422c-8ac4-7201c67fb7c4?preview=1",
+    "link_text": "↗",
+    "show_on_home": "yes",
+    "links": [
+      "https://credsverse.com/credentials/e83f1414-ecbb-422c-8ac4-7201c67fb7c4?preview=1"
+    ]
+  },
+  {
     "date": "2026-12-06",
     "category": "Talk",
     "content": "I was invited to deliver a talk entitled \"Multi-View Evidential Preference Learning for Multi-Criteria Sorting\" at the 7th National Conference on Supply Chain and Operation Management (ISCOM 2026).",
@@ -94,7 +105,7 @@
     "content": "Congratulations to Yuan Gao on successfully completing her Ph.D. thesis defense.",
     "link": "https://mp.weixin.qq.com/s/-vdbxzv1_OTD8MBa-xZcvw",
     "link_text": "↗",
-    "show_on_home": "yes",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/-vdbxzv1_OTD8MBa-xZcvw"
     ]
