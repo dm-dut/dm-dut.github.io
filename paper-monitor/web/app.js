@@ -1,8 +1,8 @@
 (() => {
 "use strict";
 
-const PAGE_SIZE = 50;
-const MAX_ITEMS = 5000;
+let pageSize = 50;
+const MAX_ITEMS = 1000;
 
 let papers = [];
 let previousDoi = new Set();
@@ -899,7 +899,7 @@ function renderPaperCard(p) {
 function render() {
   const data = getFilteredSortedData();
   const total = data.length;
-  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  const totalPages = Math.max(1, Math.ceil(total / pageSize));
 
   if (currentPage > totalPages) currentPage = 1;
 
@@ -907,15 +907,15 @@ function render() {
     summary.textContent = "No matching papers.";
     paperList.innerHTML =
       '<div class="empty">No papers match the current filters.</div>';
-    pagination.innerHTML = "";
+    renderPagination(totalPages);
     return;
   }
 
-  const start = (currentPage - 1) * PAGE_SIZE;
-  const pageData = data.slice(start, start + PAGE_SIZE);
+  const start = (currentPage - 1) * pageSize;
+  const pageData = data.slice(start, start + pageSize);
 
   summary.textContent =
-    `Showing ${start + 1}–${Math.min(start + PAGE_SIZE, total)} of ${total} papers`;
+    `Showing ${start + 1}–${Math.min(start + pageSize, total)} of ${total} papers`;
 
   const journalGroups = groupPageDataByJournal(pageData);
   const renderedPapers = [];
@@ -952,16 +952,35 @@ function render() {
 function renderPagination(totalPages) {
   pagination.innerHTML = "";
 
-  if (totalPages <= 1) return;
-
   const row = document.createElement("div");
   row.className = "pagination-buttons";
 
-  const addButton = (label, target, active = false) => {
+  const sizeLabel = document.createElement("label");
+  sizeLabel.textContent = "Per page ";
+  const selector = document.createElement("select");
+  for (const size of [10, 20, 50, 100]) {
+    const option = document.createElement("option");
+    option.value = size;
+    option.textContent = size;
+    option.selected = size === pageSize;
+    selector.appendChild(option);
+  }
+  selector.addEventListener("change", () => {
+    pageSize = Number(selector.value);
+    currentPage = 1;
+    render();
+    pagination.querySelector("select")?.focus();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  sizeLabel.appendChild(selector);
+  row.appendChild(sizeLabel);
+
+  const addButton = (label, target, active = false, disabled = false) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "page-btn" + (active ? " active" : "");
     button.textContent = label;
+    button.disabled = disabled;
 
     button.addEventListener("click", () => {
       currentPage = target;
@@ -979,9 +998,8 @@ function renderPagination(totalPages) {
     row.appendChild(span);
   };
 
-  if (currentPage > 1) {
-    addButton("Previous", currentPage - 1);
-  }
+  addButton("First", 1, false, currentPage === 1);
+  addButton("Previous", currentPage - 1, false, currentPage === 1);
 
   const startPage = Math.max(1, currentPage - 2);
   const endPage = Math.min(totalPages, currentPage + 2);
@@ -1000,9 +1018,8 @@ function renderPagination(totalPages) {
     addButton(String(totalPages), totalPages);
   }
 
-  if (currentPage < totalPages) {
-    addButton("Next", currentPage + 1);
-  }
+  addButton("Next", currentPage + 1, false, currentPage === totalPages);
+  addButton("Last", totalPages, false, currentPage === totalPages);
 
   const info = document.createElement("div");
   info.className = "page-info";

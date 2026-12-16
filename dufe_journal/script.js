@@ -1,6 +1,6 @@
 let currentTab = "cn";
 let page = 1;
-const pageSize = 50;
+let pageSize = 50;
 let years = {dufe_cn:2025,dufe_en:2025};
 
 let allData = {
@@ -135,9 +135,16 @@ function bindEvents() {
     const form = document.getElementById("dufe-controls");
     form.addEventListener("submit",event=>{event.preventDefault();filter();});
     form.addEventListener("reset",()=>setTimeout(filter,0));
-    for (const [id, movement] of [["prevPage",-1],["nextPage",1]]) {
+    document.getElementById("dufePageSize").addEventListener("change",event=>{
+        pageSize = Number(event.target.value);
+        filter();
+    });
+    for (const [id, destination] of [
+        ["firstPage",()=>1], ["prevPage",()=>page-1], ["nextPage",()=>page+1],
+        ["lastPage",()=>Number(document.getElementById("lastPage").dataset.page)]
+    ]) {
         document.getElementById(id).addEventListener("click",()=>{
-            page += movement;
+            page = destination();
             applyFilters();
             document.getElementById("tableScroll").scrollIntoView({block:"start"});
         });
@@ -221,8 +228,10 @@ function renderCurrentTable(data) {
     page = Math.min(Math.max(1,page),total);
     document.getElementById("resultInfo").textContent = `匹配 ${data.length} 条，共 ${allData[currentTab].length} 条`;
     document.getElementById("pageInfo").textContent = `第 ${page} / ${total} 页`;
-    document.getElementById("prevPage").disabled = page===1;
-    document.getElementById("nextPage").disabled = page===total;
+    document.getElementById("firstPage").disabled = document.getElementById("prevPage").disabled = page===1;
+    const lastPage = document.getElementById("lastPage");
+    lastPage.dataset.page = total;
+    lastPage.disabled = document.getElementById("nextPage").disabled = page===total;
 
     if (!data.length) {
         tbody.innerHTML = `

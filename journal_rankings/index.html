@@ -380,6 +380,7 @@
             display: flex;
             gap: 6px;
             align-items: center;
+            flex-wrap: wrap;
         }
 
         .page-pagination button {
@@ -555,9 +556,12 @@
             <div class="page-info-bar">
                 <div id="ajgResultInfo">数据加载中...</div>
                 <div class="page-pagination">
+                    <label>每页 <select id="ajgPageSize" onchange="changePageSize('ajg',this.value)"><option>10</option><option>20</option><option selected>50</option><option>100</option></select> 条</label>
+                    <button id="ajgFirstBtn" type="button" onclick="goToPage('ajg', 1)">首页</button>
                     <button id="ajgPrevBtn" onclick="changePage('ajg', -1)">上一页</button>
                     <span id="ajgPageInfo">第 1 / 1 页</span>
                     <button id="ajgNextBtn" onclick="changePage('ajg', 1)">下一页</button>
+                    <button id="ajgLastBtn" type="button" onclick="goToPage('ajg', Infinity)">末页</button>
                 </div>
             </div>
 
@@ -598,9 +602,12 @@
             <div class="page-info-bar">
                 <div id="ccfResultInfo">数据加载中...</div>
                 <div class="page-pagination">
+                    <label>每页 <select id="ccfPageSize" onchange="changePageSize('ccf',this.value)"><option>10</option><option>20</option><option selected>50</option><option>100</option></select> 条</label>
+                    <button id="ccfFirstBtn" type="button" onclick="goToPage('ccf', 1)">首页</button>
                     <button id="ccfPrevBtn" onclick="changePage('ccf', -1)">上一页</button>
                     <span id="ccfPageInfo">第 1 / 1 页</span>
                     <button id="ccfNextBtn" onclick="changePage('ccf', 1)">下一页</button>
+                    <button id="ccfLastBtn" type="button" onclick="goToPage('ccf', Infinity)">末页</button>
                 </div>
             </div>
 
@@ -641,9 +648,12 @@
             <div class="page-info-bar">
                 <div id="fmsResultInfo">数据加载中...</div>
                 <div class="page-pagination">
+                    <label>每页 <select id="fmsPageSize" onchange="changePageSize('fms',this.value)"><option>10</option><option>20</option><option selected>50</option><option>100</option></select> 条</label>
+                    <button id="fmsFirstBtn" type="button" onclick="goToPage('fms', 1)">首页</button>
                     <button id="fmsPrevBtn" onclick="changePage('fms', -1)">上一页</button>
                     <span id="fmsPageInfo">第 1 / 1 页</span>
                     <button id="fmsNextBtn" onclick="changePage('fms', 1)">下一页</button>
+                    <button id="fmsLastBtn" type="button" onclick="goToPage('fms', Infinity)">末页</button>
                 </div>
             </div>
 
@@ -688,9 +698,12 @@
             <div class="page-info-bar">
                 <div id="jcrResultInfo">可直接输入期刊名 / ISSN / eISSN 进行全局查询，也可选择 JCR Category 浏览分类</div>
                 <div class="page-pagination">
+                    <label>每页 <select id="jcrPageSize" onchange="changePageSize('jcr',this.value)"><option>10</option><option>20</option><option selected>50</option><option>100</option></select> 条</label>
+                    <button id="jcrFirstBtn" type="button" onclick="goToPage('jcr', 1)">首页</button>
                     <button id="jcrPrevBtn" onclick="changePage('jcr', -1)">上一页</button>
                     <span id="jcrPageInfo">第 1 / 1 页</span>
                     <button id="jcrNextBtn" onclick="changePage('jcr', 1)">下一页</button>
+                    <button id="jcrLastBtn" type="button" onclick="goToPage('jcr', Infinity)">末页</button>
                 </div>
             </div>
 
@@ -732,10 +745,10 @@ let currentPageNo = {
 };
 
 const PAGE_SIZE = {
-    ajg: 200,
-    ccf: 200,
-    fms: 200,
-    jcr: 200
+    ajg: 50,
+    ccf: 50,
+    fms: 50,
+    jcr: 50
 };
 
 let filterTimers = {};
@@ -1088,7 +1101,7 @@ function renderPagedTable(type, data, page = 1) {
     currentPageData[type] = data || [];
 
     const total = currentPageData[type].length;
-    const pageSize = PAGE_SIZE[type] || 200;
+    const pageSize = PAGE_SIZE[type] || 50;
     const totalPages = Math.max(1, Math.ceil(total / pageSize));
 
     currentPageNo[type] = Math.min(Math.max(1, page), totalPages);
@@ -1119,6 +1132,9 @@ function updatePageInfo(type, total, start, end, totalPages) {
         pageInfo.textContent = `第 ${currentPageNo[type]} / ${totalPages} 页`;
     }
 
+    document.getElementById(`${type}FirstBtn`).disabled = currentPageNo[type] <= 1;
+    document.getElementById(`${type}LastBtn`).disabled = currentPageNo[type] >= totalPages;
+
     if (prevBtn) {
         prevBtn.disabled = currentPageNo[type] <= 1;
     }
@@ -1128,8 +1144,17 @@ function updatePageInfo(type, total, start, end, totalPages) {
     }
 }
 
+function goToPage(type, page) {
+    renderPagedTable(type, currentPageData[type], page);
+}
+
 function changePage(type, delta) {
-    renderPagedTable(type, currentPageData[type], currentPageNo[type] + delta);
+    goToPage(type, currentPageNo[type] + delta);
+}
+
+function changePageSize(type, size) {
+    PAGE_SIZE[type] = Number(size);
+    goToPage(type, 1);
 }
 
 async function filterTable(type) {
