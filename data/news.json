@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-17",
+    "category": "Call for Papers",
+    "content": "The 27th International Conference on Group Decision and Negotiation (GDN 2027) is planned to be held in Chengdu, China, 6–9 June 2027. The Preliminary Call for Papers has been released.",
+    "link": "https://gdn2027.github.io/",
+    "link_text": "↗",
+    "show_on_home": "yes",
+    "links": [
+      "https://gdn2027.github.io/"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "category": "Award",
     "content": "I was selected as an outstanding reviewer of Journal of the Operational Research Society for the fourth time.",
@@ -96,7 +107,7 @@
     "content": "I was invited to deliver an online talk entitled \"Data-Driven Preference Learning for Multi-Criteria Sorting Considering Criteria Interactions\" at Shanghai Maritime University.",
     "link": "",
     "link_text": "",
-    "show_on_home": "yes",
+    "show_on_home": "no",
     "links": []
   },
   {
