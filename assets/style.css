@@ -388,3 +388,10 @@ body.dark .news-body .mini-link{background:rgba(30,41,59,.75);border-color:rgba(
   color: #fff;
   border-color: var(--accent, #2f5fa7);
 }
+
+#awards-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.award-card{grid-template-columns:72px minmax(0,1fr);padding:24px;border-radius:20px;background:linear-gradient(#fff,#fffefa);box-shadow:0 2px 6px #18294608;align-content:start}
+.award-year{color:#aa580a;font-size:22px;font-weight:800}
+.award-title{font-size:18px;line-height:1.55}
+.award-org{font-size:14px;color:#7c8495;line-height:1.6;margin-top:9px}
+@media(max-width:700px){#awards-list{grid-template-columns:1fr}.award-card{grid-template-columns:60px minmax(0,1fr);padding:18px}}
