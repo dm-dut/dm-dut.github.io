@@ -2,7 +2,7 @@
 "use strict";
 
 let pageSize = 50;
-const MAX_ITEMS = 1000;
+const MAX_ITEMS = 5000;
 
 let papers = [];
 let previousDoi = new Set();
@@ -666,65 +666,22 @@ function getFilteredSortedData() {
   });
 
   data.sort((a, b) => {
-
-    // NEW papers always come first, regardless of the selected sort mode.
-    const newA = isNew(a) ? 0 : 1;
-    const newB = isNew(b) ? 0 : 1;
-
-    if (newA !== newB) {
-      return newA - newB;
+    // Only default mode puts NEW papers before all other papers.
+    if (sortBox.value !== "journal") {
+      const newCompare = Number(isNew(b)) - Number(isNew(a));
+      if (newCompare !== 0) return newCompare;
     }
 
-    if (sortBox.value === "journal") {
-
-      // Journal mode:
-      // NEW -> Journal -> Online Date
-      // then non-NEW -> Journal -> Online Date
-      const orderA = getJournalOrder(a);
-      const orderB = getJournalOrder(b);
-
-      if (orderA !== orderB) {
-        return orderA - orderB;
-      }
-
-      const journalCompare =
-        (a.journal || "").localeCompare(b.journal || "");
-
-      if (journalCompare !== 0) {
-        return journalCompare;
-      }
-
-      const dateCompare = compareOnlineDateDesc(a, b);
-
-      if (dateCompare !== 0) {
-        return dateCompare;
-      }
-
-      return (a.title || "").localeCompare(b.title || "");
-    }
-
-    // Date mode:
-    // NEW -> Online Date -> Journal
-    // then non-NEW -> Online Date -> Journal
-    const dateCompare = compareOnlineDateDesc(a, b);
-
-    if (dateCompare !== 0) {
-      return dateCompare;
-    }
-
-    const orderA = getJournalOrder(a);
-    const orderB = getJournalOrder(b);
-
-    if (orderA !== orderB) {
-      return orderA - orderB;
-    }
+    // Both modes use the same journal ranking and fallback as the dropdown.
+    const orderCompare = getJournalOrder(a) - getJournalOrder(b);
+    if (orderCompare !== 0) return orderCompare;
 
     const journalCompare =
       (a.journal || "").localeCompare(b.journal || "");
+    if (journalCompare !== 0) return journalCompare;
 
-    if (journalCompare !== 0) {
-      return journalCompare;
-    }
+    const dateCompare = compareFetchedDateDesc(a, b);
+    if (dateCompare !== 0) return dateCompare;
 
     return (a.title || "").localeCompare(b.title || "");
   });
@@ -732,9 +689,9 @@ function getFilteredSortedData() {
   return data.slice(0, MAX_ITEMS);
 }
 
-function compareOnlineDateDesc(a, b) {
-  return normalizeDate(b.online_date)
-    .localeCompare(normalizeDate(a.online_date));
+function compareFetchedDateDesc(a, b) {
+  return normalizeDate(b.fetched_date)
+    .localeCompare(normalizeDate(a.fetched_date));
 }
 
 function normalizeDate(value) {
@@ -817,25 +774,24 @@ function buildPublicationInfo(paper) {
 }
 
 function groupPageDataByJournal(items) {
-  const groups = new Map();
+  const groups = [];
 
   items.forEach((paper) => {
     const journal = String(
       paper.journal || "Unknown Journal"
     ).trim() || "Unknown Journal";
+    const lastGroup = groups[groups.length - 1];
 
-    if (!groups.has(journal)) {
-      groups.set(journal, []);
+    // Group adjacent papers only, preserving the exact sorted page order.
+    // In default mode a journal can appear again in the non-NEW section.
+    if (!lastGroup || lastGroup[0] !== journal) {
+      groups.push([journal, [paper]]);
+    } else {
+      lastGroup[1].push(paper);
     }
-
-    groups.get(journal).push(paper);
   });
 
-  // Map preserves the first appearance order from the already
-  // filtered/sorted page data. Therefore:
-  // - Date sort: journal groups follow the first/latest appearance.
-  // - Journal sort: journal groups follow the configured journal order.
-  return [...groups.entries()];
+  return groups;
 }
 
 
