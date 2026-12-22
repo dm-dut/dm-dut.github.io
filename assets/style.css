@@ -395,3 +395,6 @@ body.dark .news-body .mini-link{background:rgba(30,41,59,.75);border-color:rgba(
 .award-title{font-size:18px;line-height:1.55}
 .award-org{font-size:14px;color:#7c8495;line-height:1.6;margin-top:9px}
 @media(max-width:700px){#awards-list{grid-template-columns:1fr}.award-card{grid-template-columns:60px minmax(0,1fr);padding:18px}}
+
+/* Preserve editor line breaks and blank lines in public news. */
+.news-text{white-space:pre-wrap}
