@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-22",
+    "category": "Call for Papers",
+    "content": "Call For Papers & Abstracts for the Stream: Responsible, Trustworthy and Agentic Intelligence to Support Group Decision Making and Consensus in GDN 2027, Chengdu, China, June 6 – 9, 2027.",
+    "link": "https://gdn2027.github.io/#streams",
+    "link_text": "↗",
+    "show_on_home": "yes",
+    "links": [
+      "https://gdn2027.github.io/#streams"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "category": "Call for Papers",
     "content": "The 27th International Conference on Group Decision and Negotiation (GDN 2027) will be held in Chengdu, China, from 6 to 9 June 2027. I will serve as Co-Program Chair. The Preliminary Call for Papers is now available.",
@@ -80,12 +91,23 @@
     "links": []
   },
   {
+    "date": "2026-10-15",
+    "category": "Award",
+    "content": "Our paper, \"A Unified Framework for Clustering-Oriented Granular-Ball Quality Assessment Based on Fuzzy Information Granules,\" has received the Best Paper Award at the 2026 International Conference on Granular-Ball Computing.\n\nCongratulations to Zihang, and many thanks to the conference organizers and reviewers for their recognition and support!",
+    "link": "https://mp.weixin.qq.com/s/8wqu-frdwogpkN5-pmXNrg",
+    "link_text": "↗",
+    "show_on_home": "yes",
+    "links": [
+      "https://mp.weixin.qq.com/s/8wqu-frdwogpkN5-pmXNrg"
+    ]
+  },
+  {
     "date": "2026-10-12",
     "category": "Publication",
     "content": "A new paper was accepted by Chinese Journal of Management Science (CSSCI, FMS-T1).",
     "link": "https://doi.org/10.16381/j.cnki.issn1003-207x.2026.0674",
     "link_text": "↗",
-    "show_on_home": "yes",
+    "show_on_home": "no",
     "links": [
       "https://doi.org/10.16381/j.cnki.issn1003-207x.2026.0674"
     ]
@@ -93,10 +115,10 @@
   {
     "date": "2026-10-08",
     "category": "Award",
-    "content": "A new milestone: selected for the first time to Stanford University’s World’s Top 2% Scientists career-long impact list and again to the single-year impact list.",
+    "content": "A new milestone: selected for the first time to Stanford University's World's Top 2% Scientists career-long impact list and again to the single-year impact list.",
     "link": "https://topscinet.com/scientist_profile/Zhang,%20Zhen/2011/?stype=career_data",
     "link_text": "↗",
-    "show_on_home": "yes",
+    "show_on_home": "no",
     "links": [
       "https://topscinet.com/scientist_profile/Zhang,%20Zhen/2011/?stype=career_data"
     ]
