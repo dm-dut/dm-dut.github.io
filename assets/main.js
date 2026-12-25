@@ -703,12 +703,9 @@ function renderGrants(){
   }).join("");
 }
 function renderAwards(){
-  const items = (DATA.awards||[]).slice().sort((a,b)=>{
-    const ay = parseInt(String(a.year||"").match(/\d{4}/)?.[0] || "0", 10);
-    const by = parseInt(String(b.year||"").match(/\d{4}/)?.[0] || "0", 10);
-    if (by !== ay) return by - ay;
-    return String(a.title||"").localeCompare(String(b.title||""));
-  });
+  // awards.json already follows the manager's saved category and record order.
+  // Render it as-is so manual ordering remains authoritative on the public page.
+  const items = DATA.awards || [];
 
   $("#awards-list").innerHTML = items.map(a => {
     const org = a.organization ? `<div class="award-org">${esc(a.organization)}</div>` : "";
