@@ -52,8 +52,8 @@
     "category": "Editorial Boards",
     "role": "Associate Editor",
     "organization": "Frontiers in Big Data (ESCI)",
-    "item": "Associate Editor of Frontiers in Big Data (ESCI), since May 2023; Review Editor, Jan. 2019-May 2023",
-    "period": "since May 2023; Review Editor, Jan. 2019-May 2023"
+    "item": "Associate Editor of Frontiers in Big Data (ESCI), since May 2023; Review Editor, Jan. 2019 - May 2023",
+    "period": "since May 2023; Review Editor, Jan. 2019 - May 2023"
   },
   {
     "category": "Editorial Boards",
@@ -66,8 +66,8 @@
     "category": "Editorial Boards",
     "role": "Editorial Board Member",
     "organization": "Systems (SSCI)",
-    "item": "Editorial Board Member of Systems (SSCI), since Feb. 2026; Topical Advisory Panel Member, Aug. 2021 - Feb. 2026; Topics Board Editor, Mar. 2021-Aug. 2021",
-    "period": "since Feb. 2026; Topical Advisory Panel Member, Aug. 2021 - Feb. 2026; Topics Board Editor, Mar. 2021-Aug. 2021"
+    "item": "Editorial Board Member of Systems (SSCI), since Feb. 2026; Topical Advisory Panel Member, Aug. 2021 - Feb. 2026; Topics Board Editor, Mar. 2021 - Aug. 2021",
+    "period": "since Feb. 2026; Topical Advisory Panel Member, Aug. 2021 - Feb. 2026; Topics Board Editor, Mar. 2021 - Aug. 2021"
   },
   {
     "category": "Editorial Boards",
@@ -94,36 +94,36 @@
     "category": "Editorial Boards",
     "role": "Guest Editor",
     "organization": "Group Decision and Negotiation (ABS 2, FMS-B, SSCI)",
-    "item": "Guest Editor of Group Decision and Negotiation (ABS 2, FMS-B, SSCI), Nov. 2022-Mar. 2024",
-    "period": "Nov. 2022-Mar. 2024"
+    "item": "Guest Editor of Group Decision and Negotiation (ABS 2, FMS-B, SSCI), Nov. 2022 - Mar. 2024",
+    "period": "Nov. 2022 - Mar. 2024"
   },
   {
     "category": "Editorial Boards",
     "role": "Guest Editor",
     "organization": "Systems (SSCI)",
-    "item": "Guest Editor of Systems (SSCI), Nov. 2022-Dec. 2023; May 2024-Dec. 2024",
-    "period": "Nov. 2022-Dec. 2023; May 2024-Dec. 2024"
+    "item": "Guest Editor of Systems (SSCI), Nov. 2022 - Dec. 2023; May 2024 - Dec. 2024",
+    "period": "Nov. 2022 - Dec. 2023; May 2024 - Dec. 2024"
   },
   {
     "category": "Editorial Boards",
     "role": "Guest Editor",
     "organization": "Applied Sciences (SCI, IF: 2.5)",
-    "item": "Guest Editor of Applied Sciences (SCI, IF: 2.5), Sep. 2024-Sep. 2025",
-    "period": "Sep. 2024-Sep. 2025"
+    "item": "Guest Editor of Applied Sciences (SCI, IF: 2.5), Sep. 2024 - Sep. 2025",
+    "period": "Sep. 2024 - Sep. 2025"
   },
   {
     "category": "Editorial Boards",
     "role": "Topical Advisory Panel Member",
     "organization": "Mathematics (SCI)",
-    "item": "Topical Advisory Panel Member of Mathematics (SCI), since Jun. 2022",
-    "period": "since Jun. 2022"
+    "item": "Topical Advisory Panel Member of Mathematics (SCI), Jun. 2022 - Dec. 2026",
+    "period": "Jun. 2022 - Dec. 2026"
   },
   {
     "category": "Editorial Boards",
     "role": "Topical Advisory Panel Member",
     "organization": "Information (ESCI)",
-    "item": "Topical Advisory Panel Member of Information (ESCI), since May 2022",
-    "period": "since May 2022"
+    "item": "Topical Advisory Panel Member of Information (ESCI), May 2022 - Dec. 2026",
+    "period": "May 2022 - Dec. 2026"
   },
   {
     "category": "Editorial Boards",
@@ -149,8 +149,8 @@
   {
     "category": "Editorial Boards",
     "role": "Secretary",
-    "organization": "Big Data and Knowledge Management Branch Editorial Board, Management Science and Engineering Volume, Encyclopedia of China (The 3rd edition)",
-    "item": "Secretary of Big Data and Knowledge Management Branch Editorial Board, Management Science and Engineering Volume, Encyclopedia of China (The 3rd edition)",
+    "organization": "Knowledge Management and Big Data Branch Editorial Board, Management Science and Engineering Volume, Encyclopedia of China (The 3rd edition)",
+    "item": "Secretary of Knowledge Management and Big Data Branch Editorial Board, Management Science and Engineering Volume, Encyclopedia of China (The 3rd edition)",
     "period": ""
   },
   {
@@ -158,6 +158,13 @@
     "role": "",
     "organization": "",
     "item": "Senior Member, Institute of Electrical and Electronics Engineers (IEEE)",
+    "period": ""
+  },
+  {
+    "category": "Professional Memberships",
+    "role": "",
+    "organization": "",
+    "item": "Member, INFORMS, INFORMS-GDN Section",
     "period": ""
   },
   {
@@ -248,7 +255,7 @@
     "category": "Professional Memberships",
     "role": "",
     "organization": "",
-    "item": "Board member, Uncertain Systems, ORSC",
+    "item": "Board member, Uncertain Systems Branch, ORSC",
     "period": ""
   },
   {
@@ -256,7 +263,21 @@
     "role": "",
     "organization": "",
     "item": "Vice secretary-general, Business Intelligence Professional Committee of the Chinese Society for Management Modernization (CSMM)",
+    "period": "Since 2016"
+  },
+  {
+    "category": "Professional Memberships",
+    "role": "",
+    "organization": "",
+    "item": "广西高校数字赋能经济发展重点实验室学术委员会委员",
     "period": ""
+  },
+  {
+    "category": "Professional Memberships",
+    "role": "",
+    "organization": "",
+    "item": "Reviewer for the National Nature Science Foundation of China (NSFC)",
+    "period": "Since 2018"
   },
   {
     "category": "Selected Journal Reviewers",
@@ -577,7 +598,7 @@
     "category": "Selected Journal Reviewers",
     "role": "",
     "organization": "",
-    "item": "Patterns (SCI)",
+    "item": "Patterns (ESCI)",
     "period": ""
   },
   {
@@ -682,28 +703,28 @@
     "category": "PC Members & Conference Reviewers",
     "role": "",
     "organization": "",
-    "item": "The International Conference on Distributed Computing and Artificial Intelligence (DCAI, 2020-2024, 2026)",
+    "item": "The International Conference on Distributed Computing and Artificial Intelligence (DCAI, 2020 - 2024, 2026)",
     "period": ""
   },
   {
     "category": "PC Members & Conference Reviewers",
     "role": "",
     "organization": "",
-    "item": "The IEEE International Conference on Fuzzy Systems (FUZZ-IEEE, 2017, 2019, 2021-2023)",
+    "item": "The IEEE International Conference on Fuzzy Systems (FUZZ-IEEE, 2017, 2019, 2021 - 2023)",
     "period": ""
   },
   {
     "category": "PC Members & Conference Reviewers",
     "role": "",
     "organization": "",
-    "item": "The International Conference on Group Decision and Negotiation (GDN, 2018, 2020-2023, 2025, 2026)",
+    "item": "The International Conference on Group Decision and Negotiation (GDN, 2018, 2020 - 2023, 2025, 2026)",
     "period": ""
   },
   {
     "category": "PC Members & Conference Reviewers",
     "role": "",
     "organization": "",
-    "item": "The International Symposium on Knowledge and Systems Sciences (KSS, 2015-2019, 2024-2025)",
+    "item": "The International Symposium on Knowledge and Systems Sciences (KSS, 2015 - 2019, 2024 - 2025)",
     "period": ""
   },
   {
@@ -816,6 +837,13 @@
     "role": "",
     "organization": "",
     "item": "The 12th International Workshop on Meta-synthesis & Complex Systems (MCS 2012)",
+    "period": ""
+  },
+  {
+    "category": "Special Session Organizers",
+    "role": "",
+    "organization": "",
+    "item": "\"Responsible, Trustworthy and Agentic Intelligence to Support Group Decision Making and Consensus\", in GDN 2027, co-organized by Zhen Zhang, Haiming Liang, Quanbo Zha and Yucheng Dong.",
     "period": ""
   },
   {
