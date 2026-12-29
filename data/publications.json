@@ -3,6 +3,65 @@
     "type": "Journal Article",
     "language": "en",
     "year": "2027",
+    "title": "Non-additive information integration for portfolio selection under incomplete preferences: A Choquet framework with Bayesian optimization",
+    "title_en": "Non-additive information integration for portfolio selection under incomplete preferences: A Choquet framework with Bayesian optimization",
+    "title_zh": "Non-additive information integration for portfolio selection under incomplete preferences: A Choquet framework with Bayesian optimization",
+    "authors": [
+      "Huang, Jin-Ming",
+      "Lu, Xiao-Yun*",
+      "Cao, Yu-Lin",
+      "Zhang, Zhen*"
+    ],
+    "authors_en": [
+      "Huang, Jin-Ming",
+      "Lu, Xiao-Yun*",
+      "Cao, Yu-Lin",
+      "Zhang, Zhen*"
+    ],
+    "authors_zh": [
+      "Huang, Jin-Ming",
+      "Lu, Xiao-Yun*",
+      "Cao, Yu-Lin",
+      "Zhang, Zhen*"
+    ],
+    "corresponding_author_en": "Lu, Xiao-Yun; Zhang, Zhen",
+    "corresponding_author_cn": "Lu, Xiao-Yun; Zhang, Zhen",
+    "first_author_en": "Huang, Jin-Ming",
+    "first_author_cn": "Huang, Jin-Ming",
+    "first_authors_en": [
+      "Huang, Jin-Ming"
+    ],
+    "first_authors_zh": [
+      "Huang, Jin-Ming"
+    ],
+    "venue": "Computers & Industrial Engineering",
+    "venue_en": "Computers & Industrial Engineering",
+    "venue_zh": "Computers & Industrial Engineering",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.1016/j.cie.2026.112634",
+    "link": "https://doi.org/10.1016/j.cie.2026.112634",
+    "indexes": [
+      "SCI",
+      "EI",
+      "FMS B",
+      "2025 IF=7.3"
+    ],
+    "labels": [],
+    "note": "",
+    "note_en": "",
+    "note_zh": "",
+    "isbn": "",
+    "address": "",
+    "conference_date": "",
+    "conference_address": "",
+    "database_id": 22
+  },
+  {
+    "type": "Journal Article",
+    "language": "en",
+    "year": "2027",
     "title": "Preference learning augmented by graph structure for multiple criteria sorting with varying interactions",
     "title_en": "Preference learning augmented by graph structure for multiple criteria sorting with varying interactions",
     "title_zh": "Preference learning augmented by graph structure for multiple criteria sorting with varying interactions",
