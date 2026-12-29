@@ -665,11 +665,14 @@ function getFilteredSortedData() {
     return true;
   });
 
+  const byJournal = sortBox.value === "journal";
   data.sort((a, b) => {
-    // Only default mode puts NEW papers before all other papers.
-    if (sortBox.value !== "journal") {
+    // Date mode puts NEW papers first, then sorts by fetched date (newest first).
+    if (!byJournal) {
       const newCompare = Number(isNew(b)) - Number(isNew(a));
       if (newCompare !== 0) return newCompare;
+      const dateCompare = compareFetchedDateDesc(a, b);
+      if (dateCompare !== 0) return dateCompare;
     }
 
     // Both modes use the same journal ranking and fallback as the dropdown.
@@ -680,8 +683,10 @@ function getFilteredSortedData() {
       (a.journal || "").localeCompare(b.journal || "");
     if (journalCompare !== 0) return journalCompare;
 
-    const dateCompare = compareFetchedDateDesc(a, b);
-    if (dateCompare !== 0) return dateCompare;
+    if (byJournal) {
+      const dateCompare = compareFetchedDateDesc(a, b);
+      if (dateCompare !== 0) return dateCompare;
+    }
 
     return (a.title || "").localeCompare(b.title || "");
   });
