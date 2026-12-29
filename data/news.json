@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "category": "Publication",
+    "content": "A new paper entitled \"Non-additive information integration for portfolio selection under incomplete preferences: A Choquet framework with Bayesian optimization\" was accepted by Computers & Industrial Engineering (IF: 7.3).",
+    "link": "https://doi.org/10.1016/j.cie.2026.112634",
+    "link_text": "↗",
+    "show_on_home": "yes",
+    "links": [
+      "https://doi.org/10.1016/j.cie.2026.112634"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "category": "Call for Papers",
     "content": "Call For Papers & Abstracts for the Stream: Responsible, Trustworthy and Agentic Intelligence to Support Group Decision Making and Consensus in GDN 2027, Chengdu, China, June 6 – 9, 2027.",
@@ -96,7 +107,7 @@
     "content": "Our paper, \"A Unified Framework for Clustering-Oriented Granular-Ball Quality Assessment Based on Fuzzy Information Granules,\" has received the Best Paper Award at the 2026 International Conference of Granular-Ball Computing (ICGBC 2026).\n\nCongratulations to Zihang, and many thanks to the conference organizers and reviewers for their recognition and support!",
     "link": "https://mp.weixin.qq.com/s/8wqu-frdwogpkN5-pmXNrg",
     "link_text": "↗",
-    "show_on_home": "yes",
+    "show_on_home": "no",
     "links": [
       "https://mp.weixin.qq.com/s/8wqu-frdwogpkN5-pmXNrg"
     ]
