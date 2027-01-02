@@ -1,5 +1,47 @@
 [
   {
+    "doi": "10.1080/00207721.2026.2784358",
+    "title": "Output feedback control of fractional-order time-delay systems: a new event-triggered mechanism approach",
+    "authors": "Vu Thi Huong Giang; Le Van Hien; Le Huy Hoang",
+    "journal": "International Journal of Systems Science",
+    "category": "Wiley/Taylor",
+    "publisher": "",
+    "online_date": "2027-01-01",
+    "volume": "",
+    "number": "",
+    "pages": "1-12",
+    "article_number": "",
+    "fetched_date": "2027-01-02"
+  },
+  {
+    "doi": "10.1080/00207721.2026.2787149",
+    "title": "Correction",
+    "authors": "",
+    "journal": "International Journal of Systems Science",
+    "category": "Wiley/Taylor",
+    "publisher": "",
+    "online_date": "2027-01-01",
+    "volume": "",
+    "number": "",
+    "pages": "1-1",
+    "article_number": "",
+    "fetched_date": "2027-01-02"
+  },
+  {
+    "doi": "10.1016/j.ress.2026.114225",
+    "title": "Investigating the dynamic evolution of emergency scenarios in ship fires using a data-augmented Bayesian network approach",
+    "authors": "Laihao Ma; Xiaoxue Ma; Ting Wang",
+    "journal": "Reliability Engineering & System Safety",
+    "category": "Elsevier",
+    "publisher": "",
+    "online_date": "2027-01-01",
+    "volume": "",
+    "number": "",
+    "pages": "114225",
+    "article_number": "114225",
+    "fetched_date": "2027-01-02"
+  },
+  {
     "doi": "10.1109/mis.2026.3749844",
     "title": "Table of Contents",
     "authors": "",
@@ -69955,48 +69997,6 @@
     "number": "",
     "pages": "117415",
     "article_number": "117415",
-    "fetched_date": "2026-12-05"
-  },
-  {
-    "doi": "10.1016/s0950-7051(26)02197-0",
-    "title": "Editorial Board",
-    "authors": "",
-    "journal": "Knowledge-Based Systems",
-    "category": "Elsevier",
-    "publisher": "",
-    "online_date": "2026-12-05",
-    "volume": "356",
-    "number": "",
-    "pages": "117471",
-    "article_number": "117471",
-    "fetched_date": "2026-12-05"
-  },
-  {
-    "doi": "10.1016/j.knosys.2026.117493",
-    "title": "Adaptive Multi-scale Dynamic Filtering Network for Few-Shot Hyperspectral Image Classification",
-    "authors": "Zhuangzhuang Zheng; Jinrong He; Danxia Li; Xiangqing Zhang",
-    "journal": "Knowledge-Based Systems",
-    "category": "Elsevier",
-    "publisher": "",
-    "online_date": "2026-12-05",
-    "volume": "",
-    "number": "",
-    "pages": "117493",
-    "article_number": "117493",
-    "fetched_date": "2026-12-05"
-  },
-  {
-    "doi": "10.1016/j.knosys.2026.117447",
-    "title": "Trajectory-Aware Representative–Diversity Query for label-efficient active source-free domain adaptation in SAR recognition",
-    "authors": "Xunbin Deng; Xiaobo Li; Chaoyu Wang; Dingzhao Li; Wei Hong; Haixin Sun",
-    "journal": "Knowledge-Based Systems",
-    "category": "Elsevier",
-    "publisher": "",
-    "online_date": "2026-12-05",
-    "volume": "",
-    "number": "",
-    "pages": "117447",
-    "article_number": "117447",
     "fetched_date": "2026-12-05"
   }
 ]
